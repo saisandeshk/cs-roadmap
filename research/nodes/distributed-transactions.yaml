@@ -21,7 +21,7 @@ resources:
   edition_or_term: 2nd edition (O'Reilly, March 2026, 670 pages)
   access: paid
   use: Only the 'Distributed Transactions' sections of Chapter 8 (atomic commit, two-phase commit, its failure modes, exactly-once processing). ACID and isolation levels are read in transactions-and-recovery.
-  why: The clearest single account of how partitioning and transactions interact and where distributed transactions break; it frames every system in the course (Spanner, Calvin, FoundationDB, Percolator) as a point in the same design space.
+  why: The clearest practitioner account of atomic commit and where distributed transactions break (coordinator failure, in-doubt participants, exactly-once processing); it gives the vocabulary for comparing Spanner, Calvin, FoundationDB and Percolator below.
   verified: true
 - id: mit-6824-txn
   role: primary-course
@@ -32,7 +32,7 @@ resources:
   edition_or_term: Spring 2026
   access: free
   use: 'Spring 2026 Lecture 11 (distributed transactions, 2PC), Lecture 12 (Spanner), Lecture 14 (FaRM, optimistic concurrency control). Video mapping to the Spring 2020 playlist: 2026 L11 = 2020 L12, 2026 L12 = 2020 L13, 2026 L14 = 2020 L14.'
-  why: Paper-driven lectures with the best public explanation of 2PC and Spanner's TrueTime, and a sharded-KV lab that makes you implement shard movement on top of Raft. 2026 lectures are not recorded publicly; the 2020 videos cover the same papers.
+  why: Paper-driven lectures with the best public explanation of 2PC and Spanner's TrueTime, plus FaRM for optimistic concurrency control. 2026 lectures are not recorded publicly; the 2020 videos cover the same papers.
   verified: true
   course:
     latest_term: Spring 2026
@@ -51,7 +51,7 @@ resources:
   edition_or_term: Current course branch (Go)
   access: free
   use: 'Project 4 (transactions: MVCC layer, KvGet, KvPrewrite, KvCommit in the Percolator style).'
-  why: 'Hidden gem: the only public course that takes you from Raft to sharding (regions) to Percolator-style distributed transactions in one codebase; the README says autograding for the original course moved to GitHub Classroom. Its last commit date was not visible, so check issues before starting.'
+  why: 'Hidden gem: the only public course that takes you from Raft to sharding (regions) to Percolator-style distributed transactions in one codebase; the README says autograding for the original course moved to GitHub Classroom.'
   verified: true
 - id: dslabs-4
   role: practice
@@ -73,7 +73,7 @@ resources:
   edition_or_term: Current
   access: free
   use: 'Challenges #6a (single-node), #6b (multi-node, read uncommitted) and #6c (read committed) with Maelstrom''s checker.'
-  why: 'Gap: a quick way to feel isolation-level trade-offs under partitions, in any language, before the heavy labs.'
+  why: 'Gap: a way to feel isolation-level trade-offs under partitions, in any language, before the heavy labs.'
   verified: true
 - id: cmu-15445-dist
   role: secondary
@@ -97,7 +97,7 @@ resources:
 - id: db-internals-2
   role: secondary
   kind: book
-  title: 'Database Internals: A Deep-Dive into How Distributed Data Systems Work (Part II and Ch. 13)'
+  title: 'Database Internals: A Deep-Dive into How Distributed Data Systems Work (Ch. 13)'
   by: Alex Petrov
   url: https://www.databass.dev/
   edition_or_term: O'Reilly, 2019

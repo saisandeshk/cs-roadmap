@@ -31,7 +31,7 @@ resources:
   url: https://cvg.cit.tum.de/teaching/ss2026/3dcv
   edition_or_term: Summer Semester 2026
   access: free
-  use: 'All lectures: Ch. 1-2 (linear algebra, Lie groups/rigid motion), 3 (perspective projection), 4 (point correspondences), 5 (two-view reconstruction: essential/fundamental matrix, eight-point), 6 (bundle adjustment and nonlinear optimization), 7 (direct methods for visual SLAM), 8-9 (3D CV in practice, recent developments incl. learned reconstruction). Do exercise sheets 1-7 with their solutions and the ''Practical'' coding tasks.'
+  use: 'All lectures: Ch. 1-2 (linear algebra, Lie groups/rigid motion), 3 (perspective projection), 4 (point correspondences), 5 (two-view reconstruction: essential/fundamental matrix, eight-point), 6 (bundle adjustment and nonlinear optimization), 7 (direct methods for visual SLAM), 8-9 (3D CV in practice, recent developments incl. learned reconstruction). Do exercise sheets 1-8 with their solutions and the practical coding tasks (posted for exercises 1-3 and 5).'
   why: A mathematically rigorous but compact course whose syllabus equals the node scope (calibration through bundle adjustment through direct SLAM), with public slides, exercise sheets, solutions, and a full public YouTube lecture playlist. Earlier years (SS2025) used the same structure.
   verified: true
   course:
@@ -43,7 +43,7 @@ resources:
 - id: foundations-ch38-45
   role: secondary
   kind: book
-  title: 'Foundations of Computer Vision, Part: Understanding Geometry (ch. 38-45) and Understanding Motion'
+  title: 'Foundations of Computer Vision, Part XI: Understanding Geometry (ch. 38-45)'
   by: Antonio Torralba, Phillip Isola, William T. Freeman
   url: https://visionbook.mit.edu/
   edition_or_term: MIT Press, 2024 (free web version)
@@ -82,7 +82,7 @@ resources:
   edition_or_term: Spring 2025
   access: free
   use: Problem Sets 2-3 (handout + code + LaTeX linked on the syllabus page); PS1 (camera models, calibration, single-view metrology) is done in vision-foundations, not here. By syllabus timing PS2 follows epipolar geometry and stereo, PS3 follows structure from motion; confirm the exact questions in each handout. Python/NumPy starter code is public.
-  why: Free, self-grading-ish (check against known outputs) implementation of the core algorithms; complements TUM's math-heavy exercises.
+  why: Free implementation exercises for the core algorithms, with outputs you can check against known results; complements TUM's math-heavy exercises.
   verified: true
   course:
     latest_term: Spring 2025
@@ -109,7 +109,7 @@ resources:
   url: https://asrl.utias.utoronto.ca/~tdb/bib/barfoot_ser24.pdf
   edition_or_term: Cambridge University Press, 2024 (free PDF from author)
   access: free
-  use: Ch. 6-7 (matrix Lie groups, rotations and poses, perturbations) and the batch/ nonlinear least-squares chapters, as a rigorous complement to TUM Ch. 2 and 6.
+  use: 'Ch. 7-8 (primer on 3D geometry and rotations; matrix Lie groups: geometry, kinematics, probability on Lie groups), Ch. 4 (nonlinear non-Gaussian estimation) and Ch. 10 (pose-and-point estimation: bundle adjustment, SLAM), as a rigorous complement to TUM Ch. 2 and 6.'
   why: Best treatment of SO(3)/SE(3) calculus and nonlinear least squares as used in BA/SLAM; fills the optimization-on-manifolds gap.
   verified: true
 - id: colmap-practice
@@ -150,6 +150,5 @@ split_proposal: null
 prereq_changes: null
 open_questions:
 - SLAM Handbook free PDF terms not stated on the repo page; Cambridge UP 2026 print publication.
-- H&Z chapter topics checked against the free Contents PDF; exact chapter numbers (e.g. ch. 18 n-view methods, Appendix 6) follow the 2nd edition numbering from memory.
 - CS231A problem-set PDFs not opened; topics inferred from syllabus timing.
 last_verified: 2026-11-18

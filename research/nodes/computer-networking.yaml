@@ -17,7 +17,7 @@ resources:
   title: 'Computer Networking: A Top-Down Approach'
   by: James F. Kurose, Keith W. Ross
   url: https://gaia.cs.umass.edu/kurose_ross/
-  edition_or_term: 9th edition (Pearson, published summer 2025; authors' site lists it as the 2026 copyright year in the video slides)
+  edition_or_term: 9th edition (Pearson, published summer 2025)
   access: paid
   use: 'Ch. 1 (Internet, layering, delay/loss/throughput), Ch. 2 (application layer: HTTP incl. HTTP/3 and QUIC, DNS, CDNs, socket programming), Ch. 3 (transport: reliable data transfer, TCP, congestion control), Ch. 4-5 (network layer data plane and control plane: IP, NAT, OSPF, BGP), Ch. 6 (link layer, Ethernet, ARP). Skim Ch. 7-8 (wireless, security) later.'
   why: The standard, best-paced first treatment of networking; the authors' site bundles free companion lectures, knowledge checks, interactive problems and Wireshark labs, and the 9th edition is current (HTTP/3, QUIC, datacenter and CDN material). Covers every item in the node scope including socket programming.
@@ -60,7 +60,7 @@ resources:
   edition_or_term: Companion to the 9th edition
   access: free
   use: Do the Getting Started, HTTP, DNS, TCP, UDP, IP, ICMP and Ethernet/ARP labs (one per chapter 1-6), using the supplied packet traces if you do not want to capture live.
-  why: 'Gap: reading about protocols is not enough; packet-level inspection of real HTTP, DNS, TCP and IP exchanges is the quickest way to make the layering model concrete.'
+  why: 'Gap: reading about protocols is not enough; packet-level inspection of real HTTP, DNS, TCP and IP exchanges is an effective way to make the layering model concrete.'
   verified: true
 - id: cs144
   role: practice
@@ -100,7 +100,7 @@ resources:
   url: https://hpbn.co/
   edition_or_term: O'Reilly 2013 (free online edition); predates HTTP/3
   access: free
-  use: Part I networking 101 (latency/bandwidth, building blocks of TCP, UDP, TLS) and Part II HTTP/1.1 and HTTP/2 chapters.
+  use: Part I Networking 101 (latency/bandwidth, building blocks of TCP, UDP, TLS) and the HTTP/1.1 and HTTP/2 chapters in Part III (HTTP).
   why: 'Hidden gem: connects TCP behaviour (slow start, head-of-line blocking, handshake cost) to what web developers see. Dated on HTTP/3 and QUIC, so read the 9th-edition Kurose chapter 2 section for those.'
   verified: true
 - id: systems-approach
@@ -145,7 +145,6 @@ notes: Primary text is Kurose and Ross (canonical, current edition, authors prov
 split_proposal: null
 prereq_changes: null
 open_questions:
-- 'Kurose 9th edition copyright year: the video slides say 2026, the Pearson page says published summer 2025; treat as the same 9th edition.'
 - 'CS 144 Fall 2026: only four lecture videos (congestion control) are linked on the course page; no full lecture recordings found. Public 2013 MOOC copies on YouTube are unofficial re-uploads.'
 - 'CS 168 lecture recordings: the playlist page loads, but individual youtu.be links were rate limited during verification, so each video was not opened.'
 last_verified: 2026-11-18

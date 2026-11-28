@@ -43,7 +43,7 @@ resources:
 - id: cs186-txn
   role: practice
   kind: course
-  title: UC Berkeley CS 186 RookieDB Projects 4 (Concurrency) and 5 (Recovery)
+  title: UC Berkeley CS 186 RookieDB Project 4 (Concurrency) and Project 5 (Recovery)
   by: UC Berkeley CS 186 staff
   url: https://cs186berkeley.net/projects/5/
   edition_or_term: Fall 2026 specs (public skeleton at github.com/berkeley-cs186/fa26-rookiedb)
@@ -171,7 +171,7 @@ considered:
 - title: MIT 6.5830 Database Systems (Spring 2026)
   url: https://dsg.csail.mit.edu/6.5830/
   reason: Paper-reading course with problem sets on transactions, GoDB labs; the recordings' public access is unverified.
-notes: CMU 15-445 lectures 17-22 are the spine, with R and G chapters 16-18 as the text and CS 186 Project 5 as the recovery exercise; use Hermitage to see isolation anomalies for real. If BusTub's MVCC project (Project 4) feels like too much, do CS 186 Project 4 (multigranularity locking) instead. The seed (owner's ai-atlas) draws the same CMU 15-445 sequence. DDIA ch. 8 is used here for isolation levels and serializability; distributed-transactions-and-storage uses only its 2PC/distributed-transaction sections. R and G is kept as primary for exposition clarity; the CMU lectures follow Silberschatz (DSC7 ch. 17-19), the primary of databases-intro.
+notes: CMU 15-445 lectures 17-22 are the spine, with R and G chapters 16-18 as the text and CS 186 Project 5 as the recovery exercise; use Hermitage to see isolation anomalies for real. If BusTub's MVCC project (Project 4) feels like too much, do CS 186 Project 4 (multigranularity locking) instead. The seed (owner's ai-atlas) draws the same CMU 15-445 sequence. DDIA ch. 8 is used here for isolation levels and serializability; distributed-transactions uses only its 2PC/distributed-transaction sections. R and G is kept as primary for exposition clarity; the CMU lectures follow Silberschatz (DSC7 ch. 17-19), the primary of databases-intro.
 split_proposal: null
 prereq_changes: null
 open_questions:

@@ -29,7 +29,7 @@ resources:
   url: https://15721.courses.cs.cmu.edu/spring2024/schedule.html
   edition_or_term: Fall 2025 is the latest term; Spring 2024 has public videos
   access: free
-  use: 'Spring 2024 lectures with the assigned papers: #1 Modern Analytical Database Systems, #2-3 Data Formats and Encoding, #4-5 Query Execution and Processing, #6 Vectorized Query Execution, #7 Code Generation and Compilation, #8 Scheduling and Coordination, #9-10 Hash and Multi-Way Joins, #13-16 Optimizer Implementation and Cost Models, #17-23 System Analysis (Dremel/BigQuery, Databricks/Spark, Snowflake, DuckDB, Yellowbrick, Redshift, Synapse). Skip the networking and UDF lectures on a first pass.'
+  use: 'Spring 2024 lectures with the assigned papers: #1 Modern Analytical Database Systems, #2-3 Data Formats and Encoding, #4-5 Query Execution and Processing, #6 Vectorized Query Execution, #7 Code Generation and Compilation, #8 Scheduling and Coordination, #9-10 Hash and Multi-Way Joins, #13-16 Optimizer Implementation and Cost Models, #17-22 System Analysis (Dremel/BigQuery, Databricks/Spark, Snowflake, DuckDB, Yellowbrick, Redshift). Skip the networking and UDF lectures on a first pass.'
   why: The only public graduate course focused on exactly this scope (columnar formats, vectorization vs compilation, OLAP and cloud-native systems), with slides, notes, papers and a public YouTube playlist. The Fall 2025 page (Jignesh Patel) lists the same paper-reading format but no public recordings; the paper directory is public. It has a research project but no public autograded assignments.
   verified: true
   course:
@@ -126,7 +126,7 @@ resources:
   edition_or_term: 2nd edition (O'Reilly, March 2026); Chapter 4
   access: paid
   use: 'Chapter 4 ''Storage and Retrieval'': the column-oriented storage, OLAP versus OLTP and vector-index sections, read before 15-721 lectures 2-6.'
-  why: 'Gap: a current (2026) textbook treatment of column storage and analytics that the 2015 Red Book lacks. Chapter 4 coverage follows reviewer R4''s study-notes check; not opened directly. Overlap note: db-storage-and-indexing uses this chapter for LSM/B-tree storage, so here read only the columnar and OLAP sections.'
+  why: 'Gap: a current (2026) textbook treatment of column storage and analytics that the 2015 Red Book lacks. Overlap note: db-storage-and-indexing uses this chapter for LSM/B-tree storage, so here read only the columnar and OLAP sections.'
   verified: true
 - id: pavlo-2025
   role: secondary
@@ -155,7 +155,7 @@ considered:
 - title: CMU Database Group seminar series
   url: https://db.cs.cmu.edu/seminar2025/
   reason: Public talks by system builders; good enrichment, no structured curriculum.
-notes: 'No single textbook covers this node. The Red Book (2015) gives background only; the core reading is the paper set (Kersten, Lakehouse, Snowflake, Dremel and the 15-721 papers), with DDIA 2e ch. 4 as a current text. Route: Red Book chapter introductions for the big picture, then CMU 15-721 lectures with their papers (columnar formats, vectorization vs compilation, cloud-native systems), and DuckDB for practice. 15-721 is a lectures-only course with no assignments (paper reviews and a research project only), so the hands-on practice is DuckDB. Fall 2025 15-721 is the latest run but publishes only paper lists and notes (a PR-based lecture notes repo), no videos found; Spring 2024 is the newest with videos. Also see the query-processing node (15-799 for optimizers) and distributed-transactions-and-storage (distributed databases).'
+notes: 'No single textbook covers this node. The Red Book (2015) gives background only; the core reading is the paper set (Kersten, Lakehouse, Snowflake, Dremel and the 15-721 papers), with DDIA 2e ch. 4 as a current text. Route: Red Book chapter introductions for the big picture, then CMU 15-721 lectures with their papers (columnar formats, vectorization vs compilation, cloud-native systems), and DuckDB for practice. 15-721 is a lectures-only course with no assignments (paper reviews and a research project only), so the hands-on practice is DuckDB. Fall 2025 15-721 is the latest run but publishes only paper lists and notes (a PR-based lecture notes repo), no videos found; Spring 2024 is the newest with videos. Also see the query-processing node (15-799 for optimizers) and the sharding-and-distributed-kv and distributed-transactions nodes (distributed databases).'
 split_proposal: null
 prereq_changes: null
 open_questions:

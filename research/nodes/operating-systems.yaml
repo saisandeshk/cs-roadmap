@@ -63,7 +63,7 @@ resources:
   url: https://github.com/remzi-arpacidusseau/ostep-homework
   edition_or_term: current master
   access: free
-  use: 'Do these in order with the chapters: cpu-intro (process-run.py), cpu-api (fork.py), cpu-sched, cpu-sched-mlfq, cpu-sched-lottery, vm-mechanism, vm-segmentation, vm-paging, vm-smalltables, vm-beyondphys-policy, threads-intro, threads-locks, threads-api (Helgrind), file-disks (disk.py), file-implementation (vsfs.py), file-journaling (fsck.py). The remaining file-* simulators (raid, ffs, lfs, ssd, integrity) are assigned in storage-and-file-systems.'
+  use: 'Do these in order with the chapters: cpu-intro (process-run.py), cpu-api (fork.py), cpu-sched, cpu-sched-mlfq, cpu-sched-lottery, vm-mechanism, vm-segmentation, vm-paging, vm-smalltables, vm-beyondphys-policy, threads-intro, threads-locks, threads-api (Helgrind), threads-cv, threads-sema, threads-bugs, file-disks (disk.py), file-implementation (vsfs.py), file-journaling (fsck.py). The remaining file-* simulators (raid, ffs, lfs, ssd, integrity) are assigned in storage-and-file-systems.'
   why: Generates unlimited randomized problems with solutions; the cheapest way to test whether the mechanisms were actually understood.
   verified: true
 - id: ostep-projects

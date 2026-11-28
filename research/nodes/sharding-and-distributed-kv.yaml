@@ -20,7 +20,7 @@ resources:
   edition_or_term: 2nd edition (O'Reilly, March 2026, 670 pages)
   access: paid
   use: Chapter 7 'Sharding' (key-range vs hash, secondary indexes, rebalancing, request routing).
-  why: The clearest single account of how partitioning and transactions interact and where distributed transactions break; it frames every system in the course (Spanner, Calvin, FoundationDB, Percolator) as a point in the same design space.
+  why: 'The clearest practitioner account of partitioning: key-range vs hash sharding, secondary indexes, rebalancing and request routing, with the trade-offs each choice brings; it is the base for the Dynamo-style and Raft-group-based systems in this node''s scope.'
   verified: true
 - id: mit-6824-txn
   role: primary-course
@@ -31,7 +31,7 @@ resources:
   edition_or_term: Spring 2026
   access: free
   use: Lab 5 sharded key/value service (https://pdos.csail.mit.edu/6.824/labs/lab-shard1.html) and Spring 2026 lecture 16 (memcached consistency at Facebook; video = 2020 L16).
-  why: Paper-driven lectures with the best public explanation of 2PC and Spanner's TrueTime, and a sharded-KV lab that makes you implement shard movement on top of Raft. 2026 lectures are not recorded publicly; the 2020 videos cover the same papers.
+  why: A sharded-KV lab that makes you implement shard movement on top of Raft groups, plus the Memcached-at-Facebook lecture on partitioned caching and consistency. 2026 lectures are not recorded publicly; the 2020 videos cover the same papers.
   verified: true
   course:
     latest_term: Spring 2026
@@ -50,18 +50,18 @@ resources:
   edition_or_term: Current course branch (Go)
   access: free
   use: 'Project 3 (multi-Raft KV: membership change, region split, scheduler). Projects 1-2 overlap MIT Labs 3-4 and can be skipped if those are done.'
-  why: 'Hidden gem: the only public course that takes you from Raft to sharding (regions) to Percolator-style distributed transactions in one codebase; the README says autograding for the original course moved to GitHub Classroom. Its last commit date was not visible, so check issues before starting.'
+  why: 'Hidden gem: the only public course that takes you from Raft to sharding (regions) to Percolator-style distributed transactions in one codebase; the README says autograding for the original course moved to GitHub Classroom.'
   verified: true
 - id: db-internals-2
   role: secondary
   kind: book
-  title: 'Database Internals: A Deep-Dive into How Distributed Data Systems Work (Part II and Ch. 13)'
+  title: 'Database Internals: A Deep-Dive into How Distributed Data Systems Work (Part II)'
   by: Alex Petrov
   url: https://www.databass.dev/
   edition_or_term: O'Reilly, 2019
   access: paid
-  use: Consistent hashing and partitioning sections, and Ch. 11-12 (replication, anti-entropy) as needed.
-  why: 'Gap: more mechanism-level detail on Calvin, Spanner and Percolator than DDIA, in a few clear pages per system.'
+  use: Ch. 13 sections on database partitioning and consistent hashing, and Ch. 11-12 (replication, anti-entropy) as needed.
+  why: 'Gap: more mechanism-level detail on consistent hashing, partitioning and anti-entropy than DDIA, in a few clear pages per topic.'
   verified: true
 - id: crdb-arch
   role: secondary
@@ -74,9 +74,20 @@ resources:
   use: Read the Overview, Distribution and Replication Layer pages.
   why: 'Gap: a readable production system that combines ranges, Raft groups, hybrid logical clocks and serializable transactions; bridges the papers to a real implementation.'
   verified: true
+- id: dynamo-paper
+  role: reference
+  kind: paper
+  title: 'Dynamo: Amazon''s Highly Available Key-value Store'
+  by: DeCandia, Hastorun, Jampani, Kakulapati, Lakshman, Pilchin, Sivasubramanian, Vosshall, Vogels (Amazon)
+  url: https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf
+  edition_or_term: SOSP 2007
+  access: free
+  use: 'Sections 4-6: consistent hashing with virtual nodes, preference lists and replication, vector clocks, sloppy quorums and hinted handoff, Merkle-tree anti-entropy, membership by gossip; read after the DDIA sharding chapter.'
+  why: The node scope names Dynamo-style stores; this is the primary source for the leaderless, consistent-hashing design that Cassandra, Riak and DynamoDB-era systems follow, which the Raft-group-based primary route does not cover.
+  verified: true
 considered: []
 notes: Created by splitting 'distributed-transactions-and-storage' (owner decision B5, 2026-11-19); resources reused from the researched node.
 split_proposal: null
 prereq_changes: null
 open_questions: []
-last_verified: 2026-11-18
+last_verified: '2026-11-28'

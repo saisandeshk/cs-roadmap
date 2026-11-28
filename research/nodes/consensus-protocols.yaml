@@ -28,7 +28,7 @@ resources:
   url: https://pdos.csail.mit.edu/6.824/
   edition_or_term: Spring 2026
   access: free
-  use: 'Spring 2026 lectures 6-7 (Raft), 9 (ZooKeeper) and 4 (Paxos) with their papers and FAQs; Lab 3 Raft (3A election, 3B log, 3C persistence, 3D snapshots) and Lab 4 fault-tolerant KV on Raft (https://pdos.csail.mit.edu/6.824/labs/lab-raft1.html). Video mapping to the Spring 2020 playlist: 2026 L6-7 = 2020 L6-7; 2026 L9 (ZooKeeper) = 2020 L8. Paxos (2026 L4) has no MIT video; use Kleppmann lecture 7.'
+  use: 'Spring 2026 lectures 6-7 (Raft), 9 (ZooKeeper) and 4 (Paxos) with their papers and FAQs; Lab 3 Raft (3A election, 3B log, 3C persistence, 3D snapshots; https://pdos.csail.mit.edu/6.824/labs/lab-raft1.html) and Lab 4 fault-tolerant KV on Raft (https://pdos.csail.mit.edu/6.824/labs/lab-kvraft1.html). Video mapping to the Spring 2020 playlist: 2026 L6-7 = 2020 L6-7; 2026 L9 (ZooKeeper) = 2020 L8. Paxos (2026 L4) has no MIT video; read Paxos Made Simple (below) and use Kleppmann lecture 6 for consensus and Raft.'
   why: 'The reference course for this node: the Raft lab is the standard way to actually learn consensus, tests are public and thorough (they catch real protocol bugs), and the paper-driven lectures cover linearizability, ZooKeeper and chain replication. 2026 lectures are not recorded publicly, so the 2020 videos fill in for Raft, ZooKeeper and chain replication only.'
   verified: true
   course:
@@ -48,7 +48,7 @@ resources:
   edition_or_term: 2nd edition (O'Reilly, March 2026, 670 pages)
   access: paid
   use: Chapter 10 consensus sections (total order broadcast, consensus, coordination services).
-  why: Best integrated explanation of replication styles and consistency models for practitioners, honest about trade-offs (quorum edge cases, CAP misuse), and it links to the primary literature. Readable before tackling the Raft paper.
+  why: 'Gap: the practitioner view of consensus (total order broadcast, consensus as the basis of coordination services, and the linearizability link), honest about trade-offs, with pointers to the primary literature. Readable before tackling the Raft paper.'
   verified: true
 - id: kleppmann-notes-consensus
   role: secondary
@@ -58,8 +58,8 @@ resources:
   url: https://www.cl.cam.ac.uk/teaching/2526/ConcDisSys/dist-sys-notes.pdf
   edition_or_term: 2025-26 version (93 pages)
   access: free
-  use: Lecture notes ch. 7 (consensus, Raft) with lecture 7 of the 2020 YouTube series.
-  why: 'Gap: a rigorous, compact formal treatment (state machine replication from total-order broadcast, linearizability proofs) to pair with DDIA''s informal one; includes exercises.'
+  use: Lecture notes ch. 7 (consensus, Raft) with lecture 6 of the 2020 YouTube series.
+  why: 'Gap: a rigorous, compact formal treatment (consensus and total-order broadcast, the Raft algorithm) to pair with DDIA''s informal one; includes exercises.'
   verified: true
 - id: ongaro-thesis
   role: reference
@@ -100,7 +100,7 @@ considered:
   reason: Autumn 2026 term with DSLabs, lectures captured but enrolled-only; DSLabs used as practice instead.
 - title: Database Internals, Part II (Petrov)
   url: https://www.databass.dev/
-  reason: Clear chapters on failure detection, replication, consistency, consensus; used instead as primary text of the distributed-transactions node and the storage node.
+  reason: Clear chapters on failure detection, replication, consistency, consensus; used instead as a secondary in sharding-and-distributed-kv and distributed-transactions, and as the primary text of db-storage-and-indexing.
 - title: Distributed Systems, 4th edition (van Steen and Tanenbaum)
   url: https://www.distributed-systems.net/index.php/books/ds4/
   reason: Free and broad (Ch. 7 consistency and replication, Ch. 8 fault tolerance) but less rigorous and less practical than DDIA plus Raft.

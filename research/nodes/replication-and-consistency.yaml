@@ -28,7 +28,7 @@ resources:
   url: https://www.cl.cam.ac.uk/teaching/2526/ConcDisSys/
   edition_or_term: 2025-26 delivered; 2026-27 page published
   access: free
-  use: Lectures 5-6 and 8 of the 2020 8-lecture YouTube series (replication, quorums, linearizability, conflict resolution and CRDTs) alongside notes ch. 5, 6 and 8; lecture 7 (consensus) belongs to consensus-protocols.
+  use: 'Lectures 5, 7 and 8 of the 2020 8-lecture YouTube series (5: replication, quorums, state machine replication; 7: two-phase commit, linearizability, eventual consistency; 8: collaboration software and CRDTs) alongside notes ch. 5, 6 and 8; lecture 6 (consensus, Raft) belongs to consensus-protocols.'
   why: Compact, public, and exactly aligned with the primary text. The 2020 YouTube recordings are the newest public ones; recordings of the current Cambridge run are on Panopto behind the student login.
   verified: true
   course:
@@ -102,8 +102,8 @@ resources:
   url: https://pdos.csail.mit.edu/6.824/
   edition_or_term: Spring 2026
   access: free
-  use: Spring 2026 lecture 13 (chain replication; video = 2020 L9 CRAQ) and lecture 8 (linearizability; no MIT video, use the Herlihy-Wing reading and Kleppmann lecture 6).
-  why: 'The reference course for this node: the Raft lab is the standard way to actually learn consensus, tests are public and thorough (they catch real protocol bugs), and the paper-driven lectures cover linearizability, ZooKeeper and chain replication. 2026 lectures are not recorded publicly, so the 2020 videos fill in for Raft, ZooKeeper and chain replication only.'
+  use: Spring 2026 lecture 13 (chain replication; video = 2020 L9 CRAQ) and lecture 8 (linearizability; no MIT video, use the Herlihy-Wing reading and Kleppmann lecture 7.2).
+  why: 'Gap: the paper-driven lectures add chain replication (CRAQ) and the Herlihy-Wing linearizability reading, which the book and notes treat lightly; the Raft labs belong to consensus-protocols. 2026 lectures are not recorded publicly; the 2020 videos cover chain replication (CRAQ).'
   verified: true
   course:
     latest_term: Spring 2026

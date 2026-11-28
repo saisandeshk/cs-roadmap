@@ -19,7 +19,7 @@ resources:
   url: https://dataintensive.net/
   edition_or_term: 2nd edition (O'Reilly, March 2026, 670 pages)
   access: paid
-  use: Chapter 11 'Batch Processing' (Unix tools, MapReduce, dataflow engines like Spark, joins and shuffles, fault tolerance) Chapter 12 'Stream Processing' (message brokers vs logs, change data capture, event sourcing, event time and windows, stream joins, fault tolerance and exactly-once, idempotence) and Chapter 13 'A Philosophy of Streaming Systems' (derived data, unbundling databases, end-to-end correctness; chapter titles confirmed from O'Reilly previews).
+  use: Chapter 11 'Batch Processing' (Unix tools, MapReduce, dataflow engines like Spark, joins and shuffles, fault tolerance); Chapter 12 'Stream Processing' (message brokers vs logs, change data capture, event sourcing, event time and windows, stream joins, fault tolerance and exactly-once, idempotence); and Chapter 13 'A Philosophy of Streaming Systems' (derived data, unbundling databases, end-to-end correctness).
   why: Covers the whole scope in one coherent argument (logs as the unifying abstraction, batch and stream as the same dataflow problem), is current to 2026, and is the best prerequisite for reading Kafka and Flink docs.
   verified: true
 - id: cs451
@@ -48,8 +48,8 @@ resources:
   edition_or_term: O'Reilly, 2018
   access: paid
   use: Ch. 1-2 (event time vs processing time, windowing), Ch. 3 (watermarks), Ch. 4 (advanced windowing and triggers), Ch. 5 (exactly-once and side effects), Ch. 6 (streams and tables), later chapters on state and joins as needed.
-  why: 'Gap: DDIA treats stream semantics in a few pages; this is the definitive deep treatment of event time, watermarks and triggers by the Dataflow/Beam authors. Free taster: the two Streaming 101 and 102 articles that the book expands. Authors'' page (http only, opens): http://streamingsystems.net/.'
-  verified: false
+  why: 'Gap: DDIA treats stream semantics in a few pages; this is the definitive deep treatment of event time, watermarks and triggers by the Dataflow/Beam authors. Free taster: the two Streaming 101 and 102 articles that the book expands. The authors'' page is at http://streamingsystems.net/ (plain HTTP only).'
+  verified: true
 - id: streaming-101
   role: secondary
   kind: article
@@ -64,10 +64,10 @@ resources:
 - id: kafka-docs
   role: secondary
   kind: docs
-  title: 'Apache Kafka 4.3 documentation: Design (log, replication, consumer groups, transactions)'
+  title: 'Apache Kafka 4.4 documentation: Design (log, replication, consumer groups, transactions)'
   by: Apache Software Foundation
-  url: https://kafka.apache.org/43/design/design/
-  edition_or_term: Kafka 4.3
+  url: https://kafka.apache.org/44/design/design/
+  edition_or_term: Kafka 4.4
   access: free
   use: Read Design (motivation, persistence, efficiency, the producer/consumer, message delivery semantics, replication) plus the Consumer Rebalance Protocol and Transaction Protocol pages; run the quickstart (https://kafka.apache.org/quickstart).
   why: 'Gap: the authoritative description of log-based messaging and Kafka''s exactly-once (idempotent producers and transactions); the confluent ''Kafka 101'' course (https://developer.confluent.io/courses/apache-kafka/events/) gives a gentler entry.'
@@ -179,14 +179,12 @@ considered:
 - title: 'Confluent blog: Exactly-once semantics are possible'
   url: https://www.confluent.io/blog/exactly-once-semantics-are-possible-heres-how-apache-kafka-does-it/
   reason: Good vendor explanation of idempotent producers and transactions; the Kafka docs pages cover the same.
-- title: Jay Kreps, The Log (LinkedIn Engineering)
-  url: https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
-  reason: Classic essay on the log abstraction; the old URL returned 404 during verification, so it is not listed as a resource.
-notes: 'No single strong public university course covers both batch and streaming: Waterloo CS 451/651 (Fall 2025) is the best public one for Spark and data-platform context, while Flink, Kafka and Streaming Systems cover streaming depth. Practice is Gossip Glomers #5 plus Confluent/Flink exercises and CS 451 assignments. Spark and Kafka docs are versioned (4.3), so re-check version numbers. CS 451/651 is a slides-and-assignments course (no lecture videos; two sections exist and only Section 002 material is public); the video track is the Confluent Flink 101, Flink SQL and Kafka Streams 101 courses listed under practice.'
+- title: Jay Kreps, The Log (LinkedIn Engineering essay, 2013), expanded as I Heart Logs (O'Reilly, 2014)
+  url: https://www.oreilly.com/library/view/i-heart-logs/9781491909379/
+  reason: Classic essay on the log abstraction behind Kafka; the original LinkedIn URL returns 404 (checked 2026-11-28), so the book version is linked here and it is not listed as a resource.
+notes: 'No single strong public university course covers both batch and streaming: Waterloo CS 451/651 (Fall 2025) is the best public one for Spark and data-platform context, while Flink, Kafka and Streaming Systems cover streaming depth. Practice is Gossip Glomers #5 plus Confluent/Flink exercises and CS 451 assignments. Spark and Kafka docs are versioned (Spark 4.3, Kafka 4.4), so re-check version numbers. CS 451/651 is a slides-and-assignments course (no lecture videos; two sections exist and only Section 002 material is public); the video track is the Confluent Flink 101, Flink SQL and Kafka Streams 101 courses listed under practice.'
 split_proposal: null
 prereq_changes: null
 open_questions:
-- 'DDIA 2nd edition: Ch. 11 ''Batch Processing'' was confirmed from a Waterloo syllabus; the exact numbers and titles of the stream-processing chapters (seed says Ch. 11-13) could not be confirmed since O''Reilly pages return 403.'
-- 'Streaming Systems: the authors'' site (http://streamingsystems.net/) opened over plain HTTP only (HTTPS failed), and the O''Reilly book page returned 403 to my fetches, so the listed O''Reilly URL is confirmed only via search results (verified false).'
 - 'CS 451/651 Fall 2025: I found no lecture recordings; the Section 001 instructor may have separate materials.'
-last_verified: 2026-11-18
+last_verified: '2026-11-28'

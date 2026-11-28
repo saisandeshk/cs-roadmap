@@ -27,10 +27,10 @@ resources:
   title: First Principles of Computer Vision (lecture series)
   by: Shree K. Nayar (Columbia University, CAVE Lab)
   url: https://fpcv.cs.columbia.edu/
-  edition_or_term: Self-paced lecture series; monographs dated 2022
+  edition_or_term: Lecture series; monographs dated 2022
   access: free
-  use: Imaging, Image Sensing, Binary Images, Image Processing I and II, Edge Detection, Boundary Detection, SIFT Detector, Image Stitching, Face Detection (Haar/integral image), Camera Calibration, Uncalibrated Stereo, Optical Flow, Structure from Motion, Object Tracking, Image Segmentation, Appearance Matching. Radiometry/photometric stereo/shape-from-shading modules are optional depth. Read the matching PDF monographs (https://fpcv.cs.columbia.edu/Monographs).
-  why: Free, no-prerequisite, 100+ short modules that map almost one-to-one onto this node's scope (image formation, filtering, features, optical flow, classical recognition) and onto Foundations of Computer Vision; no equivalent university course has fully public video AND matches the scope this cleanly. It has no graded assignments, so pair with the practice items.
+  use: Image Formation, Image Sensing, Binary Images, Image Processing I and II, Edge Detection, Boundary Detection, SIFT Detector, Image Stitching, Face Detection (Haar/integral image), Camera Calibration, Uncalibrated Stereo, Optical Flow, Structure from Motion, Object Tracking, Image Segmentation, Appearance Matching. Radiometry/photometric stereo/shape-from-shading modules are optional depth. Read the matching PDF monographs (https://fpcv.cs.columbia.edu/Monographs).
+  why: Free, no-prerequisite, 23 topic modules (about 145 short videos) that map almost one-to-one onto this node's scope (image formation, filtering, features, optical flow, classical recognition) and onto Foundations of Computer Vision; no equivalent university course has fully public video AND matches the scope this cleanly. It has no graded assignments, so pair with the practice items.
   verified: true
 - id: szeliski-2e
   role: reference
@@ -51,7 +51,7 @@ resources:
   url: https://cal-cs180.github.io/fa25
   edition_or_term: Fall 2025
   access: free
-  use: 'Do Project 0 (camera/pinhole), Project 1 (Prokudin-Gorskii colorization = alignment), Project 2 (filters and frequencies, pyramids, blending), Project 3 (auto-stitching and mosaics: Harris, descriptors, RANSAC homography). Weekly discussion worksheets and solutions (image formation, filtering/frequencies, warping, homography, correspondence) are public. Projects 4-5 (NeRF, diffusion) are used in later nodes.'
+  use: 'Do Project 0 (camera/pinhole), Project 1 (Prokudin-Gorskii colorization = alignment), Project 2 (filters and frequencies, pyramids, blending), Project 3 (auto-stitching and mosaics: Harris, descriptors, RANSAC homography). Discussion worksheets and solutions (image formation, filtering/frequencies, warping, homography, correspondence) are public. Projects 4-5 (NeRF, diffusion) are used in later nodes.'
   why: The best-designed public from-scratch project sequence for exactly this material (each project implements a method from this node), with solutions to discussion sheets. Complements FPCV (no assignments). Lecture videos for the 2025 run were not found public, so it is a practice source not the primary course.
   verified: true
   course:
@@ -115,7 +115,7 @@ split_proposal: null
 prereq_changes: null
 open_questions:
 - Michigan EECS 442/498 Johnson-hosted pages (web.eecs.umich.edu/~justincj/...) returned 404 during this research although search results list them; re-check before relying on them.
-- FPCV lecture dates / current recording year not stated on the site; treated as a self-paced series.
+- FPCV lecture dates / current recording year not stated on the site; treated as a standing lecture series.
 - CS231A canonical host web.stanford.edu/class/cs231a over https returned 503/connection errors; the https alias cs231a.stanford.edu redirects to the http page and was verified live (Spring 2025 page; no Spring 2026 page found).
 - 'Berkeley CS180 lecture videos and MIT 6.S058 recordings: public status not confirmed.'
 last_verified: 2026-11-18

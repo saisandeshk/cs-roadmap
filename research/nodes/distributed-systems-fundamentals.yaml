@@ -20,7 +20,7 @@ resources:
   url: https://www.cl.cam.ac.uk/teaching/2526/ConcDisSys/dist-sys-notes.pdf
   edition_or_term: 2025-26 version of the notes (93 pages, opened); the course page publishes each year's version
   access: free
-  use: Ch. 1 (RPC, distributed systems vs networking), Ch. 2 (two generals, Byzantine generals, system models, failure detectors), Ch. 3 (physical clocks, NTP, Lamport and vector clocks, happens-before), Ch. 4 (broadcast protocols and logical time). Do the numbered exercises (solutions are for supervisors, so discuss them or check against the lectures). Ch. 5-8 (replication, replica consistency, consensus and Raft, eventual consistency and CRDTs) are reused by the consensus and distributed-transactions nodes.
+  use: Ch. 1 (RPC, distributed systems vs networking), Ch. 2 (two generals, Byzantine generals, system models, failure detectors), Ch. 3 (physical clocks, NTP, Lamport and vector clocks, happens-before), Ch. 4 (delivery orders and broadcast protocols). Do the numbered exercises (solutions are for supervisors, so discuss them or check against the lectures). Ch. 5-8 (replication, replica consistency, consensus and Raft, eventual consistency and CRDTs) are used by the replication-and-consistency and consensus-protocols nodes.
   why: The most rigorous short treatment of system models, failures, time and causality in print, written for strong second-year students; free, and the same author wrote DDIA so the two complement each other. Covers every item in the node scope except MapReduce (taken from MIT 6.5840).
   verified: true
 - id: kleppmann-lectures
@@ -31,7 +31,7 @@ resources:
   url: https://www.cl.cam.ac.uk/teaching/2526/ConcDisSys/
   edition_or_term: 2025-26 delivered; 2026-27 page published
   access: free
-  use: Watch lectures 1-4 of the 8-lecture YouTube series (introduction/RPC, system models, time/clocks, broadcast and logical time) alongside notes chapters 1-4; lectures 5-8 (replication, consensus, consistency, case studies) belong to the next two nodes.
+  use: 'Watch lectures 1-4 of the 8-lecture YouTube series (1: introduction, networking, RPC; 2: two generals, Byzantine generals, system models, fault tolerance; 3: physical time, clock synchronisation, causality; 4: logical time, broadcast) alongside notes chapters 1-4; lectures 5-8 (replication and quorums; consensus and Raft; 2PC, linearizability and eventual consistency; CRDTs and Spanner) belong to the next two nodes.'
   why: Compact, public, and exactly aligned with the primary text. The 2020 YouTube recordings are the newest public ones; recordings of the current Cambridge run are on Panopto behind the student login.
   verified: true
   course:
@@ -70,7 +70,7 @@ resources:
   edition_or_term: Current
   access: free
   use: 'Challenges #1 Echo, #2 Unique ID Generation, #3a-#3e Broadcast (single-node, multi-node, fault-tolerant, efficient I and II), #4 Grow-Only Counter. Use any language; Maelstrom (github.com/jepsen-io/maelstrom) runs and checks your nodes under simulated partitions and delays.'
-  why: Hidden gem and the fastest hands-on way to feel network partitions, retries and gossip with an automated checker; language-agnostic, so it works if you have not learned Go.
+  why: Hidden gem and a hands-on way to feel network partitions, retries and gossip with an automated checker; language-agnostic, so it works if you have not learned Go.
   verified: true
 - id: ddia2-trouble
   role: secondary
@@ -124,7 +124,7 @@ resources:
   url: https://cs.brown.edu/courses/csci1380/
   edition_or_term: Spring 2026
   access: free
-  use: 'Public milestone handouts: M1 Serialization/Deserialization, M2 Actors and RPCs, M3 Node Groups and Gossip; later milestones (distributed storage, distributed processing) are reused by the batch-processing node.'
+  use: 'Public milestone handouts: M1 Serialization/Deserialization, M2 Actors and RPCs, M3 Node Groups and Gossip; later milestones (distributed storage, distributed processing, cloud deployment) go beyond this node.'
   why: 'Hidden gem: a staged build-a-distributed-runtime project (RPC layer, gossip membership) in JavaScript, useful if you want a non-Go alternative to MIT''s labs. Autograding is not public.'
   verified: true
   course:
@@ -161,7 +161,6 @@ notes: 'Course is intentionally split: Kleppmann (rigorous models, time, causali
 split_proposal: null
 prereq_changes: null
 open_questions:
-- 'DDIA 2nd edition chapter numbers: Ch. 1, 3, 4, 5, 6, 7 and 11 were confirmed from the Waterloo CS 451 syllabus; Ch. 9 for The Trouble with Distributed Systems follows the owner''s seed; reviewer R4 confirmed ch. 6-8, 10 and 11 from the O''Reilly preview and judged ch. 9 almost certainly correct (not seen directly).'
 - The Kleppmann lecture playlist is the 2020 recording; the notes linked are now the 2025-26 version (opened; TOC checked). I did not open each of the 8 videos.
 - Cambridge 2025-26 recordings page says to check Panopto via Moodle, so I treat the latest term as enrolled-only.
 last_verified: 2026-11-18

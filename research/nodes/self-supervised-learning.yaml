@@ -16,7 +16,7 @@ resources:
   role: primary-text
   kind: paper
   title: A Cookbook of Self-Supervised Learning
-  by: Randall Balestriero, Mark Ibrahim, Vlad Sobal, Ari Morcos,... Yann LeCun, Micah Goldblum (Meta FAIR et al.)
+  by: Randall Balestriero, Mark Ibrahim, Vlad Sobal, Ari Morcos et al., including Yann LeCun and Micah Goldblum (Meta FAIR and others)
   url: https://arxiv.org/abs/2304.12210
   edition_or_term: arXiv 2304.12210v2 (June 2023)
   access: free
@@ -31,8 +31,8 @@ resources:
   url: https://scenerepresentations.org/courses/2026/spring/advances-in-cv/
   edition_or_term: Spring 2026
   access: free
-  use: 'Lectures: Introduction to Representation Learning and Generative Modeling (Mar 31), Image Representation Learning (Apr 21), Video Representation Learning (Apr 23), guest lecture by Mathilde Caron (DINO author, Apr 28). Pset 5 (module 2). Spring 2025 equivalents on OCW.'
-  why: Graduate-level, taught by the people behind MoCo/MAE; frames SSL via contrastive and masking-based methods and ties it to generative modeling. Recordings are linked from the page (Panopto, publicly deliverable); psets are public on GitHub (github.com/6-8300) with student autograder files. It is a broad course, so only the module-2 lectures are used here.
+  use: 'Lectures: Introduction to Representation Learning and Generative Modeling (Mar 31), Image Representation Learning (Apr 21), Video Representation Learning (Apr 23), guest lecture by Mathilde Caron (DINO author, Apr 28). Pset 5 (module 2; no public link on the Spring 2026 page). Spring 2025 equivalents on OCW.'
+  why: Graduate-level, taught by the people behind MoCo/MAE; frames SSL via contrastive and masking-based methods and ties it to generative modeling. Recordings are linked from the page (Panopto, publicly deliverable); problem sets 2 and 3 are public on GitHub (github.com/6-8300) with student autograder files, but the module-2 pset 5 has no public link on the Spring 2026 page. It is a broad course, so only the module-2 lectures are used here.
   verified: true
   course:
     latest_term: Spring 2026
@@ -40,8 +40,8 @@ resources:
     videos: public
     public_videos_term: Spring 2025 (also on OCW)
     public_videos_url: https://ocw.mit.edu/courses/6-8300-advances-in-computer-vision-spring-2025/
-    assignments: public-with-autograder
-    assignments_url: https://github.com/6-8300/pset-2-2026
+    assignments: partial
+    assignments_url: https://scenerepresentations.org/courses/2026/spring/advances-in-cv/
 - id: cs231n-a3-ssl
   role: practice
   kind: course
@@ -50,7 +50,7 @@ resources:
   url: https://cs231n.github.io/assignments2026/assignment3/
   edition_or_term: Spring 2026 (due May 28, 2026)
   access: free
-  use: 'Q2: self-supervised learning for image classification (learn representations from unlabeled images, then evaluate on classification). Q4: CLIP and DINO models (the exact tasks are in the assignment handout; check them before starting).'
+  use: 'Q2: self-supervised learning for image classification (learn representations from unlabeled images, then evaluate on classification). Q4: implement CLIP and DINO, two methods that learn visual representations from large amounts of unlabeled data.'
   why: A free, Colab-based implementation exercise on the SSL, CLIP and DINO objectives; nothing else public is this compact. Lecture 12 (Self-supervised Learning) of the course gives the context.
   verified: true
   course:

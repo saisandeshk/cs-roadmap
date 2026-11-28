@@ -82,7 +82,7 @@ resources:
   edition_or_term: 2nd edition (O'Reilly, March 2026); Chapter 4
   access: paid
   use: 'Chapter 4 ''Storage and Retrieval'': log-structured vs update-in-place storage, SSTables and LSM-trees, B-trees, comparing them, OLTP vs analytic storage (column storage appears in the advanced node).'
-  why: 'Gap: a 40-page overview to read first as a map of the design space before Petrov''s depth.'
+  why: 'Gap: a short overview to read first as a map of the design space before Petrov''s depth.'
   verified: true
 - id: mini-lsm
   role: practice
@@ -90,7 +90,7 @@ resources:
   title: 'Mini-LSM: build an LSM-tree storage engine in Rust'
   by: Alex Chi Z (skyzh)
   url: https://skyzh.github.io/mini-lsm/
-  edition_or_term: Current (three-week course, with an optional coding-agent track)
+  edition_or_term: Current (Weeks 1-3 chapters, with an optional coding-agent track)
   access: free
   use: Week 1 (memtable, SST format, block cache, merge iterators, compaction basics) is enough for this node; weeks 2-3 (durability, compaction strategies, MVCC, transactions) can be reused in the transactions node.
   why: 'Hidden gem: a polished step-by-step course whose result is a working LSM engine, complementing BusTub''s B+tree-centred projects. Requires Rust.'
@@ -104,7 +104,7 @@ resources:
   edition_or_term: Tutorial, parts 1-13
   access: free
   use: 'Parts 1-13: REPL, in-memory table, persistence to a file with pages and a pager, cursor abstraction, B-tree leaf and internal node formats, splitting.'
-  why: 'Gap: a small, quick C walkthrough of pages, a pager and a B-tree on disk if BusTub''s C++ or Mini-LSM''s Rust is too heavy; it stops before concurrency and deletion.'
+  why: 'Gap: a small C walkthrough of pages, a pager and a B-tree on disk if BusTub''s C++ or Mini-LSM''s Rust is too heavy; it stops before concurrency and deletion.'
   verified: true
 - id: interdb-bufmgr
   role: reference

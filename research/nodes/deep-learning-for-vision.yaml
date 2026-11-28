@@ -30,7 +30,7 @@ resources:
   url: https://cs231n.stanford.edu/
   edition_or_term: Spring 2026
   access: free
-  use: Lectures 5-11 (numbering from the Spring 2026 schedule; it may be offset by a lecture or two in the Spring 2025 public playlist, so match by title) (CNNs, CNN architectures, RNNs, attention/transformers, detection/segmentation/visualization, video understanding, large-scale distributed training); Assignment 1 and 2 (kNN/softmax/FC nets, batchnorm, dropout, ConvNets, network visualization) and Assignment 3 Q1 (captioning with transformers). Self-supervised, generative, 3D and VLM lectures are used in later nodes.
+  use: Lectures 5-11 (numbering from the Spring 2026 schedule; it may be offset by a lecture or two in the Spring 2025 public playlist, so match by title) (CNNs, CNN architectures, RNNs, attention/transformers, detection/segmentation/visualization, video understanding, large-scale distributed training); Assignment 3 Q1 (captioning with transformers). Assignments 1-2 (kNN, softmax, fully-connected nets, batchnorm, dropout, ConvNets, PyTorch on CIFAR-10) are done in deep-learning-fundamentals; redo the ConvNet parts only if you skipped that node. Self-supervised, generative, 3D and VLM lectures are used in later nodes.
   why: The standard deep-vision course, refreshed every spring; public Colab assignments and (for 2025) public videos. 2026 schedule adds video understanding, distributed training and world models.
   verified: true
   course:
@@ -50,7 +50,7 @@ resources:
   edition_or_term: Continuously updated; Spring 2026 assignments linked
   access: free
   use: Convolutional Networks, Transfer Learning, Neural Networks 1-3 (initialization, batchnorm, babysitting the learning process, hyperparameter search), Visualizing/Understanding CNNs.
-  why: Concise, still-excellent written treatment of conv-net mechanics and training diagnostics; fills the practical training-recipe gap that d2l treats lightly.
+  why: Concise, still-excellent written treatment of conv-net mechanics and training diagnostics; adds the initialization, batchnorm and babysitting-the-learning-process diagnostics and compact conv-net notes that complement the longer d2l chapters.
   verified: true
 - id: cv3dst
   role: secondary
@@ -118,7 +118,7 @@ considered:
 - title: Berkeley CS 198-126 Modern Computer Vision (Fall 2022)
   url: https://www.youtube.com/playlist?list=PLzWRmD0Vi2KVsrCqA4VnztE4t71KnTnP5
   reason: Student-run, public videos; useful but CS231n is more authoritative.
-notes: No single book covers CNNs through ViTs, detection, segmentation and video; d2l (2nd edition since 2026-11-28) is chosen for executable coverage; its ch. 7 now covers training recipes and ConvNeXt, while CS231n and the secondaries cover modern detection, segmentation, ViT variants and video. The Spring 2026 CS231n run is enrolled-only on video, but its schedule (video understanding, distributed training, SSL, generative, 3D, VLM, world models) is a good map of what a vision node should cover; the Spring 2025 playlist is the public recording. CS231n Assignment 3 also contains SSL, DDPM and CLIP/DINO components that are used by later nodes.
+notes: No single book covers CNNs through ViTs, detection, segmentation and video; d2l (2nd edition since 2026-11-28) is chosen for executable coverage; its ch. 7 now covers training recipes and ConvNeXt, while CS231n and the secondaries cover modern detection, segmentation, ViT variants and video. The Spring 2026 CS231n run is enrolled-only on video, but its schedule (video understanding, distributed training, SSL, generative, 3D, VLM, world models) is a good map of what a vision node should cover; the Spring 2025 playlist is the public recording. CS231n Assignment 3 also contains SSL and CLIP/DINO questions that are used in self-supervised-learning (its DDPM question was left out of diffusion-and-flow-matching as a duplicate exercise).
 split_proposal: null
 prereq_changes: null
 open_questions:

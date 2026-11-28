@@ -17,7 +17,7 @@ resources:
   role: primary-text
   kind: paper
   title: An Introduction to Vision-Language Modeling
-  by: Florian Bordes, Richard Yuanzhe Pang,... Vikas Chandra (Meta FAIR and collaborators)
+  by: Florian Bordes, Richard Yuanzhe Pang, et al., Vikas Chandra (Meta FAIR and collaborators)
   url: https://arxiv.org/abs/2405.17247
   edition_or_term: arXiv 2405.17247 v1, 27 May 2024
   access: free
@@ -32,7 +32,7 @@ resources:
   url: https://mit-mi.github.io/mmai-course/spring2026/
   edition_or_term: Spring 2026
   access: free
-  use: 'Weeks 4.1-4.2 (multimodal fusion, alignment, contrastive/CLIP and the Platonic representation readings), 5.1-5.2 (large multimodal models; multimodal LLMs tutorial: fine-tuning, instruction tuning), 6.1-6.2 (multimodal generation, modern generative AI), 9.1 (multimodal reasoning). Videos are YouTube links on the schedule page; skim the early foundation weeks.'
+  use: 'Sessions 4.1-4.2 (more multimodal fusion, alignment, contrastive/CLIP and the Platonic representation readings), 5.1-5.2 (large multimodal models; multimodal LLMs tutorial: fine-tuning, instruction tuning; 5.2 has no recording), 6.1-6.2 (multimodal generation, modern generative AI), 9.1 (multimodal reasoning). Videos are YouTube links on the schedule page; skim the early foundation weeks.'
   why: The only 2026 university course with public lecture videos that treats multimodal LLMs, alignment (CLIP) and instruction tuning with a reading list; slides and tutorials are public. It is a broad multimodal course (fusion, interaction, ethics), not VLM-only, so only the listed weeks are used.
   verified: true
   course:
@@ -89,7 +89,7 @@ resources:
   url: https://github.com/huggingface/nanoVLM
   edition_or_term: Sept 2025 update (image splitting, multi-node); Apache-2.0
   access: free
-  use: Read the roughly 750 lines of PyTorch (vision backbone, language decoder, modality projection, VLM, train.py); train the default SigLIP-B/16 + SmolLM2-135M model or a shorter run, then evaluate with lmms-eval.
+  use: Read the roughly 750 lines of PyTorch (vision backbone, language decoder, modality projection, VLM, train.py); train the default SigLIP-B/16 + SmolLM2-135M model or a smaller configuration, then evaluate with lmms-eval.
   why: 'The best from-scratch exercise for the connector-based VLM design: you implement and train the whole LLaVA-style pipeline on a small budget.'
   verified: true
 - id: smol-vlm-finetune
@@ -98,7 +98,7 @@ resources:
   title: 'Hugging Face smol-course: Vision Language Models unit (fine-tune SmolVLM2)'
   by: Hugging Face
   url: https://huggingface.co/learn/smol-course/unit3/1
-  edition_or_term: Current (unit3/1 confirmed in R3 review as 'Introduction to Vision Language Models'; unit4/1 is Coming Soon)
+  edition_or_term: Current; the page at unit3/1 is 'Introduction to Vision Language Models' (unit4/1 is Coming Soon)
   access: free
   use: 'Unit on adapting VLMs: chat templates and image formatting, SFT with Transformers/TRL, quantization/PEFT, evaluation benchmarks (OpenVLM toolkit). Fine-tune SmolVLM2-2.2B on a custom image-QA dataset.'
   why: Fills the 'instruction tuning' scope item with a runnable, low-memory recipe.

@@ -30,7 +30,7 @@ resources:
   url: https://lamport.azurewebsites.net/video/videos.html
   edition_or_term: Page last modified 23 October 2021 (10 lectures, several in two parts, each with a script)
   access: free
-  use: 'Watch all lectures in order: Introduction, State Machines, Resources and Tools (install the Toolbox/TLC), Die Hard, Transaction Commit, Two-Phase Commit, Paxos Commit, the Alternating Bit Protocol (liveness and fairness, two parts) and Implementation with Refinement (two parts); read the scripts when a point is dense.'
+  use: 'Watch all lectures in order: Introduction, State Machines, Resources and Tools (install the Toolbox/TLC), Die Hard, Transaction Commit, Two-Phase Commit, Paxos Commit, Implementation (temporal formulas and what it means for one spec to implement another, two parts), the Alternating Bit Protocol (liveness and fairness, two parts) and Implementation with Refinement (two parts); read the scripts when a point is dense.'
   why: Written by TLA+'s creator, this is the authoritative teaching of the mathematical way of thinking about specifications (state machines, invariants, liveness, refinement). The Transaction Commit, Two-Phase Commit and Paxos Commit lectures map directly onto the distributed-systems nodes. It is a recorded course, not a live term, and is demanding by design.
   verified: true
   course:
@@ -47,7 +47,7 @@ resources:
   url: https://lamport.azurewebsites.net/tla/book.html
   edition_or_term: Addison-Wesley 2002; free PDF from the author (page last modified Jan 2022)
   access: free
-  use: 'First seven chapters (83 pages: simple math, clock, asynchronous interface, FIFO, caching memory) as the formal definition; Part II chapters on liveness and refinement later; exercises in the accompanying material.'
+  use: 'First seven chapters (83 pages: simple math, clock, asynchronous interface, FIFO, caching memory) as the formal definition; later chapters on liveness and fairness (Ch. 8) and composing specifications (Ch. 10); exercises in the accompanying material.'
   why: 'Gap: the complete language reference and the deeper theory; the free PDF is the standard citation when the video and Learn TLA+ are ambiguous.'
   verified: true
 - id: practical-tla

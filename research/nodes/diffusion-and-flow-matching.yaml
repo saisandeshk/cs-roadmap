@@ -27,12 +27,12 @@ resources:
   role: primary-course
   kind: course
   title: MIT 6.S184 Generative AI with Stochastic Differential Equations (Flow Matching and Diffusion Models)
-  by: Peter Holderrieth, Ezra Erives (MIT; advisor Tommi Jaakkola)
+  by: Peter Holderrieth (lectures); Ron Shprints, Ezra Erives (labs) (MIT)
   url: https://diffusion.csail.mit.edu/2026/index.html
   edition_or_term: 2026 (IAP, Jan 2026)
   access: free
-  use: 'Lectures 1-5 (flow and diffusion models; flow matching; score functions and score matching; classifier-free guidance; latent spaces and architectures; discrete diffusion) with the three labs: Lab 1 Working with ODEs and SDEs, Lab 2 Flow Matching and Score Matching, Lab 3 Conditional Image Generation (labs at github.com/eje24/iap-diffusion-labs, branch 2026; Colab-runnable). 2025 version (https://diffusion.csail.mit.edu/2025/index.html) adds guest lectures on robotics and protein design.'
-  why: The cleanest public treatment of the modern unified (SDE/ODE + flow matching) view, at the right depth; YouTube recordings, public slides, notes and labs; taught by the authors of the primary text. Short (5 lectures), so budget extra time for labs and the secondary resources.
+  use: 'Lectures 1-5 (flow and diffusion models; flow matching; score functions and score matching with classifier-free guidance as lecture 3-B; latent spaces and architectures; discrete diffusion) with the three labs: Lab 1 Working with ODEs and SDEs, Lab 2 Flow Matching and Score Matching, Lab 3 Diffusion Transformer and VAEs (labs at github.com/eje24/iap-diffusion-labs, branch 2026; Colab-runnable). 2025 version (https://diffusion.csail.mit.edu/2025/index.html) adds guest lectures on robotics and protein design.'
+  why: The cleanest public treatment of the modern unified (SDE/ODE + flow matching) view, at the right depth; YouTube recordings, public slides, notes and labs; taught by the authors of the notes (secondary text). Short (5 lectures), so the labs and the secondary resources carry the depth.
   verified: true
   course:
     latest_term: IAP 2026 (January 2026)
@@ -63,7 +63,7 @@ resources:
   why: 'Free, 2026-fresh, with public YouTube recordings and public homework: the best implementation-oriented complement to 6.S184 and the best public treatment of solvers (EDM-style design space); its distillation/flow-map lectures are used in generative-models-at-scale. Also see its curated resources page (https://kellyyutonghe.github.io/10799S26/resources).'
   verified: true
   course:
-    latest_term: Spring 2026 (7-week mini)
+    latest_term: Spring 2026 (Mini 3)
     latest_url: https://kellyyutonghe.github.io/10799S26
     videos: public
     assignments: public
@@ -146,7 +146,7 @@ resources:
   why: 'Library-level practice with diffusers; dated (2022: DDPM-era only, no flow matching), so supplementary.'
   verified: true
   course:
-    latest_term: 2022 (self-paced; no fixed term)
+    latest_term: 2022 (no fixed term)
     latest_url: https://huggingface.co/learn/diffusion-course/unit0/1
     videos: none
     assignments: partial
@@ -171,7 +171,7 @@ resources:
 considered:
 - title: CS231n Assignment 3 Q3 (DDPM) / Berkeley CS294-158 HW4 (Diffusion)
   url: https://cs231n.github.io/assignments2026/assignment3/
-  reason: 'Demoted after review: a third/fourth ''implement DDPM'' exercise; 6.S184 Labs 2-3 plus CMU 10799 HW1-2 are the implementation pair here (CS294-158 HW4 is used in generative-modeling-foundations).'
+  reason: 'Demoted after review: a third/fourth ''implement DDPM'' exercise; 6.S184 Labs 2-3 plus CMU 10799 HW1-2 are the implementation pair here (CS294-158 HW4 is not assigned in generative-modeling-foundations either).'
 - title: 'Lilian Weng: What are Diffusion Models? (and Diffusion Models for Video Generation)'
   url: https://lilianweng.github.io/posts/2021-07-11-diffusion-models/
   reason: 'Demoted after review: cheat-sheet duplicate of the tutorial role filled by Luo and Dieleman; pre-dates flow matching. Video post https://lilianweng.github.io/posts/2024-04-12-diffusion-video/ is for generative-models-at-scale.'
@@ -200,7 +200,7 @@ notes: 'Three layers of material are provided: (1) D2L 2nd ed. ch. 17 + 38.4-38.
 split_proposal: null
 prereq_changes: null
 open_questions:
-- Exact YouTube video list for 6.S184 2026 not enumerated; six youtube.com/embed ids appear on the 2026 page (5 lectures + one extra).
+- Exact YouTube video list for 6.S184 2026 not enumerated; six youtube.com/embed ids appear on the 2026 page (lectures 1, 2, 3-A, 3-B, 4, 5).
 - MIT 6.S184 labs repo (branch 2026) notebooks not individually opened; names come from the course page.
 - CMU 10799 homework 4 specifics not opened.
 last_verified: '2026-11-28'

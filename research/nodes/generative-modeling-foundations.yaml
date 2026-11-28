@@ -17,7 +17,7 @@ resources:
   title: Understanding Deep Learning
   by: Simon J.D. Prince
   url: https://udlbook.github.io/udlbook/
-  edition_or_term: MIT Press, Dec 2023 (free PDF and notebooks from the book site; the site is a JS app, so chapter numbers below follow the table of contents the owner's atlas also cites)
+  edition_or_term: MIT Press, Dec 2023 (free PDF and notebooks from the book site)
   access: free
   use: 'Ch. 14 (unsupervised learning: taxonomy of generative models and evaluation), 15 (GANs), 16 (normalizing flows), 17 (VAEs, ELBO, reparameterization), 18 (diffusion; previewed here, completed in diffusion-and-flow-matching). Autoregressive models via ch. 12 (decoder transformers) and 14. Do the end-of-chapter problems and the chapter notebooks.'
   why: Best intuition-first, derivation-complete and free treatment of the four model families in one coherent notation, with visuals and notebooks. Weak on energy-based models and on sample-quality evaluation details, which the secondary resources supply.
@@ -30,7 +30,7 @@ resources:
   url: https://sites.google.com/view/berkeley-cs294-158-sp24/home
   edition_or_term: Spring 2024
   access: free
-  use: Lectures on autoregressive models, latent variable models (VAE), GANs/implicit models, diffusion (HW4 used in the next node), self-supervised learning. Do HW1 (autoregressive models), HW2 (latent variable models), HW3 (GANs / implicit models); HW4 (diffusion) belongs to diffusion-and-flow-matching. Lecture videos are linked on the home page (YouTube).
+  use: Lectures on autoregressive models, latent variable models (VAE), GANs/implicit models, diffusion, self-supervised learning. Do HW1 (autoregressive models), HW2 (latent variable models), HW3 (GANs / implicit models); HW4 (diffusion) is not assigned here or in diffusion-and-flow-matching, which uses the 6.S184 labs and CMU 10-799 homework instead. Lecture videos are linked on the home page (YouTube).
   why: Public YouTube lectures AND public, notebook-style homeworks (github.com/rll/deepul) with a single course framework for AR, latent-variable, GAN and diffusion models; the best open pairing of lectures with coding labs. 2024 is the newest public run found.
   verified: true
   course:
@@ -76,7 +76,7 @@ resources:
   url: https://arxiv.org/abs/1906.02691
   edition_or_term: Foundations and Trends in ML, 2019 (arXiv 1906.02691)
   access: free
-  use: Sec. 2 (VAE derivation, reparameterization trick, ELBO), Sec. 3 (beyond Gaussian, hierarchical latents), Sec. 4 (flows and IAF as posteriors).
+  use: 'Sec. 2 (VAE derivation, reparameterization trick, ELBO), Sec. 3 (beyond Gaussian posteriors: inverse autoregressive flows), Sec. 4 (deeper generative models: hierarchical latents, autoregressive models, invertible transformations).'
   why: Canonical, short derivation of VAEs by the inventors; use after the UDL chapter to nail the math.
   verified: true
 - id: weng-vae-flows
@@ -110,7 +110,7 @@ resources:
   edition_or_term: 2nd edition, version 2026.11.26 (released 26 Nov 2026); free online, with a PyTorch PDF and a notebook per section
   access: free
   use: '16.1-16.4 (the optimal critic and the JS link, the non-saturating loss, f-divergences, relativistic losses, gradient penalties and convergence: WGAN-GP, R1/R2), 16.5.4 (FID, KID and precision-recall in code); 17.6.1 and 36.7 for the ELBO.'
-  why: A more rigorous and current GAN treatment than UDL ch. 15, plus runnable generative-model metrics that fill the evaluation gap. D2L has no VAE, flow or autoregressive chapters, so UDL stays primary.
+  why: A more rigorous and current GAN treatment than UDL ch. 15, plus runnable generative-model metrics that fill the evaluation gap. D2L has no dedicated chapter on VAEs, normalizing flows or autoregressive image models, so UDL stays primary.
   verified: true
 - id: ar-gan-flow-papers
   role: reference

@@ -16,11 +16,11 @@ resources:
   role: primary-text
   kind: paper
   title: Scaling Rectified Flow Transformers for High-Resolution Image Synthesis (Stable Diffusion 3)
-  by: Patrick Esser, Sumith Kulal, Andreas Blattmann,... Robin Rombach (Stability AI)
+  by: Patrick Esser, Sumith Kulal, Andreas Blattmann et al., last author Robin Rombach (Stability AI)
   url: https://arxiv.org/abs/2403.03206
   edition_or_term: ICML 2024, arXiv 2403.03206
   access: free
-  use: 'Read Dieleman''s ''Generative modelling in latent space'' (dieleman-latents below) first as the conceptual text, then read in full as the case study: rectified-flow training with logit-normal timestep sampling (Sec. 2-3), the MM-DiT architecture with separate text/image weights (Sec. 4), scaling studies, text encoders, and the autoencoder latent-channel ablation. Read the two ancestor papers first: Latent Diffusion Models (arXiv 2112.10752) and DiT (arXiv 2212.09748).'
+  use: 'First read the two ancestor papers, Latent Diffusion Models (arXiv 2112.10752) and DiT (arXiv 2212.09748), and Dieleman''s ''Generative modelling in latent space'' (dieleman-latents below) as the conceptual text. Then read this paper in full as the case study: rectified-flow training with logit-normal timestep sampling (Sec. 2-3), the MM-DiT architecture with separate text/image weights (Sec. 4), scaling studies, text encoders, and the autoencoder latent-channel ablation.'
   why: No textbook covers frontier-scale generative systems; this is the most complete public engineering and ablation record of a modern text-to-image model, and it unifies latent diffusion (LDM), transformer backbones (DiT) and flow matching (previous node). Pair with the CME296 lectures for the broader landscape.
   verified: true
 - id: cme296
@@ -171,10 +171,7 @@ considered:
   reason: Good applied topics (conditioning, guidance, inverse problems, 3D) but short and pset-light; used in diffusion-and-flow-matching.
 - title: Karras et al. EDM2 (Analyzing and Improving the Training Dynamics of Diffusion Models)
   url: https://www.practical-diffusion.org/lectures/
-  reason: Recommended by 6.S183; arXiv id not checked; a training-stability companion to SD3.
-- title: Lilian Weng and Sander Dieleman blogs (general)
-  url: https://sander.ai/
-  reason: Used above as secondary articles.
+  reason: Recommended by 6.S183 (arXiv 2312.02696); a training-stability companion to SD3.
 - title: Hugging Face Open-Source AI Cookbook and diffusers docs overview
   url: https://huggingface.co/docs/diffusers/en/training/overview
   reason: Library docs; only the training guides are used.
@@ -186,6 +183,5 @@ split_proposal: null
 prereq_changes: null
 open_questions:
 - 'CME296 lecture videos: playlist title verified via oembed and per-lecture links on the syllabus page; each video''s accessibility not individually opened.'
-- Authors of SD3 (Stability AI) listed partly from memory of the paper; abbreviated.
-- Sora/Veo reports and EDM2 arXiv id not verified.
+- Sora/Veo reports not verified.
 last_verified: '2026-11-28'

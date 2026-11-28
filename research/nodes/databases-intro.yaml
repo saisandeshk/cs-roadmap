@@ -79,7 +79,7 @@ resources:
   url: https://pgexercises.com/
   edition_or_term: Current
   access: free
-  use: 'Do all sections: Simple SQL Queries, Joins and Subqueries, Modifying Data, Aggregates, Working with Timestamps, String Operations, Recursive Queries (about 80 problems on one club-facilities schema).'
+  use: 'Do all sections: Basic, Joins and Subqueries, Modifying data, Aggregates, Date, String, Recursive (graded problems on one club-facilities schema).'
   why: 'Gap: graded, in-browser SQL practice with hints and solutions on a single realistic schema; the best free ladder from basics to aggregates and recursion.'
   verified: true
 - id: sqlbolt
@@ -90,7 +90,7 @@ resources:
   url: https://sqlbolt.com/
   edition_or_term: Current
   access: free
-  use: Lessons 1-18 (SELECT, joins, aggregates, subqueries, set ops, CREATE/ALTER/DROP) as a one-evening warm-up before pgexercises.
+  use: Lessons 1-18 (SELECT, joins, aggregates, order of execution, INSERT/UPDATE/DELETE, CREATE/ALTER/DROP) plus the Subqueries and Unions, Intersections & Exceptions topics, as a warm-up before pgexercises.
   why: 'Gap: the gentlest interactive start for readers who have never typed a query; skip if already comfortable with SELECT and JOIN.'
   verified: true
 - id: selectstarsql
@@ -101,7 +101,7 @@ resources:
   url: https://selectstarsql.com/
   edition_or_term: Current
   access: free
-  use: Chapters 1-4 (aggregations, subqueries, joins and self-joins, case-study questions on the Texas Death Row dataset).
+  use: Chapters 1-4 (query structure and row operations, aggregating the whole table, grouped aggregations, joins and self-joins; each chapter is a case study on the Texas Death Row dataset).
   why: 'Hidden gem: teaches SQL by answering real analytic questions on one real dataset rather than toy tables; good for building query-writing judgement after the basics.'
   verified: true
 - id: use-the-index-luke
