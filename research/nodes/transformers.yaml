@@ -32,7 +32,7 @@ resources:
   url: https://www.youtube.com/watch?v=kCc8FmEb1nY
   edition_or_term: 'YouTube; part of Neural Networks: Zero to Hero (https://karpathy.ai/zero-to-hero.html)'
   access: free
-  use: 'Watch and code along (1h56m): bigram baseline, self-attention math trick, single head, multi-head, feed-forward, residuals, LayerNorm, training a character-level GPT on TinyShakespeare. Optionally the tokenizer lecture (2h13m, https://youtu.be/zduSFxRajkE) and the GPT-2 reproduction (see dl-engineering).'
+  use: 'Watch and code along: bigram baseline, self-attention math trick, single head, multi-head, feed-forward, residuals, LayerNorm, training a character-level GPT on TinyShakespeare. Optionally the tokenizer lecture (https://youtu.be/zduSFxRajkE) and the GPT-2 reproduction (see dl-engineering).'
   why: 'The best ''implement it yourself'' walkthrough: every component of a decoder transformer built and trained in one sitting.'
   verified: true
 - id: udl-ch12
@@ -142,7 +142,7 @@ considered:
 - title: Karpathy nanoGPT
   url: https://github.com/karpathy/nanoGPT
   reason: Deprecated by the author in Nov 2025 (points to nanochat); the video + build-nanogpt remains valid.
-notes: 'D2L 2nd ed. ch. 10-11 as primary text (UDL ch. 12 as the short on-ramp), Karpathy''s video as the primary hands-on course (no university course isolates transformers). Transformer node is shared across ML-foundations, LLM, vision and generative paths, so keep it conceptually complete but short; deeper pretraining/systems material lives in LLM and ML-systems nodes. 2026-11-28: D2L 2nd edition (version 2026.11.26) adopted after a section-by-section review. The text was two days old, with no reader errata yet, and the author says AI agents helped revise it; spot checks found no substantive errors.'
+notes: 'D2L 2nd ed. ch. 10-11 as primary text (UDL ch. 12 as the short on-ramp), Karpathy''s video as the primary hands-on course (no university course isolates transformers). Transformer node is shared across ML-foundations, LLM, vision and generative paths, so keep it conceptually complete but short; deeper pretraining/systems material lives in LLM and ML-systems nodes. 2026-11-28: D2L 2nd edition (version 2026.11.26) adopted after a section-by-section review. It was reviewed right after its release, before any reader errata existed, and the author says AI agents helped revise it; spot checks found no substantive errors.'
 split_proposal: null
 prereq_changes: null
 open_questions:

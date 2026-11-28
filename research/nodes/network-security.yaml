@@ -122,7 +122,7 @@ resources:
   url: https://seedsecuritylabs.org/Labs_20.04/Networking/
   edition_or_term: SEED Labs 2.0 (Ubuntu 20.04 VM, container-based setup)
   access: free
-  use: Packet Sniffing and Spoofing; ARP Cache Poisoning Attack; ICMP Redirect Attack; TCP Attacks (SYN flooding, RST, session hijacking); The Mitnick Attack; the DNS labs (5 labs listed); Firewall Exploration; Firewall Evasion; VPN Tunneling. The full VPN Lab (about a month) is a stretch project.
+  use: Packet Sniffing and Spoofing; ARP Cache Poisoning Attack; ICMP Redirect Attack; TCP Attacks (SYN flooding, RST, session hijacking); The Mitnick Attack; the DNS labs (5 labs listed); Firewall Exploration; Firewall Evasion; VPN Tunneling. The full VPN Lab is a stretch project.
   why: 'Fills the attacks-and-defenses practice gap: free VM labs that cover TCP, DNS, firewall and VPN work, beyond what pwn.college or CS 155 Project 3 offer.'
   verified: true
 - id: wireshark

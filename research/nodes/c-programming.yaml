@@ -125,7 +125,7 @@ resources:
   url: https://viewsourcecode.org/snaptoken/kilo/
   edition_or_term: Online tutorials
   access: free
-  use: 'Kilo: build a terminal text editor in about 1000 lines of C (all steps); then Build Your Own Lisp (https://www.buildyourownlisp.com/) chapters 1-12 as a second project; also Stephen Brennan Write a Shell in C (https://brennan.io/2015/01/16/write-a-shell-in-c/) in an afternoon.'
+  use: 'Kilo: build a terminal text editor in about 1000 lines of C (all steps); then Build Your Own Lisp (https://www.buildyourownlisp.com/) chapters 1-12 as a second project; also Stephen Brennan Write a Shell in C (https://brennan.io/2015/01/16/write-a-shell-in-c/).'
   why: Real, finishable C projects that force structs, dynamic memory and the toolchain to be used together; hidden-gem practice.
   verified: true
 - id: exercism-c

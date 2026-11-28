@@ -60,7 +60,7 @@ resources:
   url: https://operating-system-in-1000-lines.vercel.app/en/
   edition_or_term: current
   access: free
-  use: 'Build a tiny RISC-V kernel from scratch in one weekend: booting, console I/O, memory allocation, processes and context switching, page tables, user mode, system calls, a disk driver and a file system. Do after chapters 1-4 of the xv6 book.'
+  use: 'Build a tiny RISC-V kernel from scratch: booting, console I/O, memory allocation, processes and context switching, page tables, user mode, system calls, a disk driver and a file system. Do after chapters 1-4 of the xv6 book.'
   why: 'Fills the ''build it from an empty directory'' gap: MIT labs start from a finished kernel, this starts from nothing; short enough to finish and RISC-V so it ports to xv6 knowledge.'
   verified: true
 - id: phil-opp

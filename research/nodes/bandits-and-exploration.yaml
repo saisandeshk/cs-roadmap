@@ -92,7 +92,7 @@ resources:
   url: https://incompleteideas.net/book/the-book-2nd.html
   access: free
   use: 'Implement the 10-armed testbed: epsilon-greedy, optimistic initial values, UCB and gradient bandit; reproduce Figures 2.2-2.6; do Exercises 2.5 (non-stationary), 2.11 (parameter study). Then add Thompson sampling and a LinUCB contextual variant on a synthetic linear-reward environment and plot cumulative regret.'
-  why: Specific, runnable regret experiments in an afternoon; makes the UCB/TS analysis concrete.
+  why: Specific, short, runnable regret experiments; makes the UCB/TS analysis concrete.
   verified: true
 - id: arena-2-1
   role: practice

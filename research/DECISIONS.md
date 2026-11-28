@@ -71,7 +71,7 @@ llm-inference-and-serving, model-parallelism.
 ## G. Dive into Deep Learning, 2nd edition (2026-11-28)
 D2L 2nd edition (https://d2l.ai/, version 2026.11.26, Smola; RL and diffusion chapters by Rasool Fakoor) was reviewed
 section by section against every ML node (chapters 1-20 and 32-39 read; about 100 derivations and numbers spot-checked,
-no substantive errors). Caveats: the text was two days old with no reader errata, the author says AI agents helped revise
+no substantive errors). Caveats: it was reviewed right after release, before any reader errata, the author says AI agents helped revise
 it, chapters 21-31 (Language Models part) are one-page outlines, and ch. 32 (vision) is a 1st-edition carryover.
 The owner prefers one broad resource where quality is comparable, so close calls went to D2L.
 - **D2L becomes the primary text** (old primary in brackets, now secondary unless noted): deep-learning-fundamentals

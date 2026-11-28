@@ -46,7 +46,7 @@ resources:
   url: https://www.neelnanda.io/mechanistic-interpretability/getting-started
   edition_or_term: Updated 2 Sep 2025
   access: free
-  use: 'Read in full (updated Sep 2025): the three-stage plan (learn the ropes in about a month, mini-projects, full projects) with concrete tutorials and reading lists.'
+  use: 'Read in full (updated Sep 2025): the three-stage plan (learn the ropes, mini-projects, full projects) with concrete tutorials and reading lists.'
   why: Best opinionated roadmap by the leading practitioner-educator; gives mindset and project-selection guidance that exercise sets omit.
   verified: true
 - id: nanda-glossary

@@ -91,7 +91,7 @@ resources:
   edition_or_term: Rolling online book (checked 2026-11-18)
   access: free
   use: The Symbolic Fuzzing chapter as an executable Python introduction to symbolic execution, constraint solving with Z3 and path exploration.
-  why: Hands-on, code-first introduction to symbolic execution with working Python; short enough to complete in an afternoon.
+  why: Hands-on, code-first introduction to symbolic execution with working Python; short and self-contained.
   verified: true
 - id: baldoni-symexec
   role: reference

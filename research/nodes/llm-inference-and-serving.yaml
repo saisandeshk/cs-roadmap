@@ -22,7 +22,7 @@ resources:
   edition_or_term: 29 Aug 2025 (analyzes vLLM V1 engine, commit 42172ad of 9 Aug 2025)
   access: free
   use: 'Whole post: engine and engine-core, scheduler and KV-cache manager, forward pass; advanced features (chunked prefill, prefix caching, guided decoding, speculative decoding, disaggregated P/D); multi-process and distributed serving; benchmarking and auto-tuning. Read with the vLLM source open.'
-  why: Only long-form walk-through of a modern serving engine from request to kernel, covering every item in the scope; written by an engineer who builds from first principles. Engine details are as of Aug 2025 (vLLM V1, 15 months old on 2026-11-19); vLLM, SGLang, Dynamo and llm-d change monthly, so check specifics against the current docs listed below.
+  why: Only long-form walk-through of a modern serving engine from request to kernel, covering every item in the scope; written by an engineer who builds from first principles. Engine details are as of Aug 2025 (vLLM V1); vLLM, SGLang, Dynamo and llm-d change monthly, so check specifics against the current docs listed below.
   verified: true
 - id: cs336-inference
   role: primary-course
@@ -196,7 +196,7 @@ resources:
   edition_or_term: Nano-vLLM about 1,200 lines Python; Mini-SGLang about 5,000 lines (https://github.com/sgl-project/mini-sglang)
   access: free
   use: 'Read Nano-vLLM end to end (scheduler, block manager, model runner with CUDA graphs and tensor parallel), then Mini-SGLang''s radix cache, chunked prefill and overlap scheduler; exercise: add a feature (e.g. prefix-cache eviction policy or chunked prefill) and benchmark.'
-  why: Engines small enough to read in a day; pairs with the Inside vLLM post and maps each scope item to code.
+  why: Engines small enough to read end to end; pairs with the Inside vLLM post and maps each scope item to code.
   verified: true
 - id: vllm-bench
   role: practice

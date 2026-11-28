@@ -111,7 +111,7 @@ resources:
   url: https://arxiv.org/abs/2407.21783
   edition_or_term: '2024'
   access: free
-  use: 'Section 3.3: 4D parallelism config, pipeline schedule changes, collective library (NCCLX), reliability and interruption statistics over 54 days.'
+  use: 'Section 3.3: 4D parallelism config, pipeline schedule changes, collective library (NCCLX), reliability and interruption statistics from the production run.'
   why: Rare public numbers on failures and parallelism choices at 16K GPUs.
   verified: true
 - id: stas-chronicles

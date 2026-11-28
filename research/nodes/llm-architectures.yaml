@@ -178,7 +178,7 @@ considered:
 - title: A Visual Guide to Mixture of Experts / to Mamba and State Space Models
   url: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mixture-of-experts
   reason: Intuition-level blog posts; D2L 2nd ed. ch. 12 and 11.7 cover the same mechanics with derivations and code (2026-11-28).
-notes: 'Primary route: read Raschka''s comparison alongside CS336 L3-4, then reimplement 2-3 variants from the LLMs-from-scratch bonus code (GQA, MLA, MoE, sliding window). The field moves fast: Raschka''s article and gallery are updated every 1-3 months (latest edit 2026-04-02 adds Gemma 4); revisit before use. Currency caveat: the article''s last update is 2026-04-02, so models released after April 2026 are not covered; the refresh path is the live gallery plus the Smol Training Playbook and the models'' own tech reports. The ''numerics'' scope item is covered thinly here (DeepSeek-V3 FP8, CS336 L2/L5, nanochat); mixed-precision detail is better in dl-engineering/ML-systems nodes.'
+notes: 'Primary route: read Raschka''s comparison alongside CS336 L3-4, then reimplement 2-3 variants from the LLMs-from-scratch bonus code (GQA, MLA, MoE, sliding window). The field moves fast: Raschka''s article and gallery are updated regularly (latest edit 2026-04-02 adds Gemma 4); revisit before use. Currency caveat: the article''s last update is 2026-04-02, so models released after April 2026 are not covered; the refresh path is the live gallery plus the Smol Training Playbook and the models'' own tech reports. The ''numerics'' scope item is covered thinly here (DeepSeek-V3 FP8, CS336 L2/L5, nanochat); mixed-precision detail is better in dl-engineering/ML-systems nodes.'
 split_proposal: null
 prereq_changes: null
 open_questions:
