@@ -92,9 +92,11 @@
   function soft(n) { return (n.soft || []).filter(has); }
   function pick(n, role) { for (var i = 0; i < n.resources.length; i++) if (n.resources[i].role === role) return n.resources[i]; return null; }
   function urlKey(u) { return String(u || '').toLowerCase().replace(/^https?:\/\/(www\.)?/, '').replace(/#.*$/, '').replace(/\/+$/, ''); }
+  // a video series without course facts (YouTube lectures such as Karpathy's) is public by definition
+  function openSeries(r) { return !!r && !r.course && r.kind === 'video-series' && r.access !== 'paid'; }
   function publicLectures(n) {
     var r = pick(n, 'primary-course'); var c = r && r.course;
-    return !!c && (c.videos === 'public' || !!c.public_videos_url);
+    return openSeries(r) || (!!c && (c.videos === 'public' || !!c.public_videos_url));
   }
   function ancestors(id) {
     if (ix.anc[id]) return ix.anc[id];
@@ -802,7 +804,7 @@
     var c = pick(n, 'primary-course');
     if (!c) return '<span class="lect is-closed">' + icon('book') + 'Text only</span>';
     var co = c.course || {};
-    if (co.videos === 'public') return '<span class="lect is-public">' + icon('play') + 'Public</span>';
+    if (co.videos === 'public' || openSeries(c)) return '<span class="lect is-public">' + icon('play') + 'Public</span>';
     if (co.public_videos_url) return '<span class="lect is-public">' + icon('play') + (termish(co.public_videos_term) ? 'Public (' + esc(shortTerm(co.public_videos_term)) + ')' : 'Older public recordings') + '</span>';
     return '<span class="lect is-closed">' + icon('lock') + esc(VIDEOS[co.videos] || VIDEOS.unknown) + '</span>';
   }
