@@ -65,6 +65,17 @@ resources:
   use: 'Whole article: Tensor, Storage, strides, views, dispatch and autograd internals; useful before writing custom ops or debugging in-place/view errors.'
   why: Explains how PyTorch actually works, which makes debugging shape/stride/in-place errors tractable.
   verified: true
+- id: d2l-engineering
+  role: secondary
+  kind: book
+  title: Dive into Deep Learning (2nd edition), Ch. 5 Computation with 13.1 and 13.4
+  by: Alexander J. Smola (2nd ed.; 1st ed. with Aston Zhang, Zachary C. Lipton, Mu Li)
+  url: https://d2l.ai/chapter_builders-guide/index.html
+  edition_or_term: 2nd edition, version 2026.11.26 (released 26 Nov 2026); free online, with a PyTorch PDF and a notebook per section
+  access: free
+  use: 5.5 numerical formats and mixed precision, 5.6 saving and loading (pickle vs safetensors), 5.7 GPUs, devices and memory (sync points, memory during training), 5.8 reproducibility and inspection (seeds, GPU nondeterminism, hooks, a NaN finder); 13.1.4 profiling; 13.4 memory and precision (activation checkpointing, gradient accumulation, mixed precision).
+  why: Explains why the PyTorch practices work, with measurements, where the official docs say how; 13.1 covers the ground of 'Making Deep Learning go Brrrr' with exercises.
+  verified: true
 - id: dlwpt
   role: reference
   kind: book
@@ -130,4 +141,4 @@ split_proposal: null
 prereq_changes: null
 open_questions:
 - Karpathy GPT-2 video verified via YouTube oEmbed (title and author), not by watching.
-last_verified: 2026-11-18
+last_verified: '2026-11-28'

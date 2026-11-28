@@ -137,16 +137,16 @@ resources:
   use: Mamba-2 sections 1-5 (state-space duality, link to linear attention); read with Raschka 'Beyond Standard LLMs' (https://magazine.sebastianraschka.com/p/beyond-standard-llms) for linear/hybrid/diffusion alternatives in 2025-26 models.
   why: Covers the 'attention alternatives (SSMs)' scope item and shows why hybrids (Qwen3-Next, Kimi Linear) are now common.
   verified: true
-- id: visual-guides
+- id: d2l-architectures
   role: secondary
-  kind: article
-  title: A Visual Guide to Mixture of Experts / to Mamba and State Space Models
-  by: Maarten Grootendorst
-  url: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mixture-of-experts
-  edition_or_term: '2024'
+  kind: book
+  title: Dive into Deep Learning (2nd edition), Ch. 12 State Space Models with 10.4, 10.6, 11.3 and 11.7
+  by: Alexander J. Smola (2nd ed.; 1st ed. with Aston Zhang, Zachary C. Lipton, Mu Li)
+  url: https://d2l.ai/chapter_recurrent-modern/index.html
+  edition_or_term: 2nd edition, version 2026.11.26 (released 26 Nov 2026); free online, with a PyTorch PDF and a notebook per section
   access: free
-  use: Read before the MoE/SSM papers; Mamba guide at https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mamba-and-state
-  why: Fast visual on-ramp that makes the papers readable; fills the intuition gap for routing and selective state spaces.
+  use: 12.3-12.8 (linear recurrences and parallel scans, S4-style SSMs, selective SSMs and the Mamba layer, matrix-state recurrences and the Mamba-2 dual form, the delta rule and Gated DeltaNet in chunked form, hybrid architectures and the recall limits of a fixed state); 10.4 positional information (RoPE, ALiBi, NoPE); 10.6 windowed and linear attention; 11.3 the KV cache and cache reduction (GQA/MQA, low-rank KV, attention sinks); 11.7 mixture of experts and load balancing; Table 11.2 for model configurations.
+  why: The best single text for the mechanics of SSMs, linear attention and the delta rule, derived and implemented; it replaces the visual blog guides. MLA gets one paragraph, and D2L ch. 31 (advanced architectures) is still an outline, so the architecture survey stays primary.
   verified: true
 - id: glu-rmsnorm
   role: reference
@@ -175,10 +175,14 @@ considered:
 - title: How to Scale Your Model (JAX scaling book)
   url: https://jax-ml.github.io/scaling-book/
   reason: Transformer math and sharding for TPUs; belongs to ML-systems nodes, useful for architecture FLOP/memory accounting.
+- title: A Visual Guide to Mixture of Experts / to Mamba and State Space Models
+  url: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mixture-of-experts
+  reason: Intuition-level blog posts; D2L 2nd ed. ch. 12 and 11.7 cover the same mechanics with derivations and code (2026-11-28).
 notes: 'Primary route: read Raschka''s comparison alongside CS336 L3-4, then reimplement 2-3 variants from the LLMs-from-scratch bonus code (GQA, MLA, MoE, sliding window). The field moves fast: Raschka''s article and gallery are updated every 1-3 months (latest edit 2026-04-02 adds Gemma 4); revisit before use. Currency caveat: the article''s last update is 2026-04-02, so models released after April 2026 are not covered; the refresh path is the live gallery plus the Smol Training Playbook and the models'' own tech reports. The ''numerics'' scope item is covered thinly here (DeepSeek-V3 FP8, CS336 L2/L5, nanochat); mixed-precision detail is better in dl-engineering/ML-systems nodes.'
 split_proposal: null
 prereq_changes: null
 open_questions:
 - CS336 lecture_03/04 PDFs are on GitHub (not reachable by curl from sandbox); the course page lists them for Spring 2026.
 - Raschka's article is a Substack post updated in place; the 2026-04-02 update date was re-read from the page on 2026-11-19, later additions (e.g. DeepSeek V4) may exist.
-last_verified: 2026-11-18
+- Re-check D2L ch. 31 Advanced Architectures when written (MoE at scale, latent attention and cross-layer KV sharing, softmax attention refinements, learned sparse attention, hybrids at scale, the residual stream); it could take over parts of the primary.
+last_verified: '2026-11-28'

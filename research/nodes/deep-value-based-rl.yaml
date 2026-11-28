@@ -10,16 +10,16 @@ soft: []
 scope: DQN and extensions, replay, target networks, stability, distributional RL.
 level: intermediate
 resources:
-- id: plaat-drl
+- id: d2l-dqn
   role: primary-text
   kind: book
-  title: Deep Reinforcement Learning (textbook)
-  by: Aske Plaat
-  url: https://arxiv.org/abs/2201.02135
-  edition_or_term: Springer 2022; free arXiv preprint v5 (Apr 2023); course site https://deep-reinforcement-learning.net/
+  title: Dive into Deep Learning (2nd edition), 15.4 Deep Q-Networks (with 14.3 TD learning)
+  by: Rasool Fakoor and Alexander J. Smola (Dive into Deep Learning, 2nd ed.)
+  url: https://d2l.ai/chapter_deep-reinforcement-learning/dqn.html
+  edition_or_term: 2nd edition, version 2026.11.26 (released 26 Nov 2026); free online, with a PyTorch PDF and a notebook per section
   access: free
-  use: 'Ch. 2 (tabular value-based RL, as a refresher) and Ch. 3 (Deep Value-based Reinforcement Learning: DQN, replay, target networks, stability, extensions) with its worked examples; read alongside Sutton-Barto Ch. 9-11 for the function-approximation theory. Later chapters (policy-based, model-based, two-agent self-play, multi-agent) also serve the sibling RL nodes.'
-  why: A real teaching text (graduate textbook behind a Leiden course; free preprint) that builds DQN and its extensions with examples, in place of a terse survey. Predates 2023-25 agents, so use Murphy Ch. 2 for current notation.
+  use: 14.3 temporal-difference learning (Q-learning, SARSA, maximization bias) as the refresher, then 15.4 (instability and the deadly triad, Baird's counterexample, experience replay, target networks, Double DQN) and 15.9.2 (dueling, prioritized replay, n-step returns, distributional RL and Rainbow, in prose). Do the problems.
+  why: A rigorous, evidence-backed account of why DQN works (semi-gradient vs double-sampling analysis, Baird's counterexample reproduced in code); spot-checked targets and numbers were correct. Extensions are prose only and there is no Atari-scale experiment, so the extension papers, the distributional RL book and the CleanRL/Hugging Face Atari practice stay.
   verified: true
 - id: cs285
   role: primary-course
@@ -159,10 +159,13 @@ considered:
 - title: David Silver lecture 6 (value function approximation)
   url: https://davidstarsilver.wordpress.com/teaching/
   reason: Pre-deep-RL; useful theory refresher only.
-notes: Primary text is Plaat Ch. 3 (arXiv preprint of the Springer book; TOC confirmed on deep-reinforcement-learning.net); Murphy Ch. 2 is the current-notation reference and does not cover distributional RL (that is Murphy Sec. 7.3 plus the Bellemare book). Mnih et al. Nature paper (2015) is not linked because nature.com returned HTTP 429 to the sandbox; the arXiv 2013 paper is the free substitute. Spring 2026 CS 285 lectures are described as streamed and recorded but archive links were not posted at check time.
+- title: Deep Reinforcement Learning (textbook)
+  url: https://arxiv.org/abs/2201.02135
+  reason: Was the primary text until 2026-11-28; replaced by D2L 2nd ed. 15.4, which is more rigorous and current. Still a good teaching text for DQN extensions with worked examples (Ch. 3).
+notes: 'Primary text is D2L 2nd ed. 15.4 (since 2026-11-28; Plaat Ch. 3 moved to considered); Murphy Ch. 2 is the current-notation reference and does not cover distributional RL (that is Murphy Sec. 7.3 plus the Bellemare book). Mnih et al. Nature paper (2015) is not linked because nature.com returned HTTP 429 to the sandbox; the arXiv 2013 paper is the free substitute. Spring 2026 CS 285 lectures are described as streamed and recorded but archive links were not posted at check time. 2026-11-28: D2L 2nd edition (version 2026.11.26) adopted after a section-by-section review. The text was two days old, with no reader errata yet, and the author says AI agents helped revise it; spot checks found no substantive errors.'
 split_proposal: null
 prereq_changes: null
 open_questions:
 - 'CS285 Spring 2026 recordings: will a public YouTube playlist appear? Not linked on 2026-11-18.'
 - Exact mapping of Fall 2023 lecture numbers for value-function lectures was not opened video by video.
-last_verified: '2026-11-18'
+last_verified: '2026-11-28'

@@ -10,16 +10,16 @@ soft: []
 scope: Derivatives of vector/matrix functions, Jacobians, vector chain rule, forward vs reverse mode differentiation.
 level: intermediate
 resources:
-- id: bej-notes
+- id: d2l-calculus
   role: primary-text
   kind: book
-  title: Matrix Calculus (for Machine Learning and Beyond)
-  by: Paige Bright, Alan Edelman, Steven G. Johnson
-  url: https://arxiv.org/abs/2501.14787
-  edition_or_term: arXiv 2501.14787 (submitted 7 Jan 2025); lecture notes of MIT 18.063, based on the January 2023 run; the 2026 course keeps a newer PDF
+  title: Dive into Deep Learning (2nd edition), Ch. 34 Calculus and Automatic Differentiation
+  by: Alexander J. Smola (2nd ed.; 1st ed. with Aston Zhang, Zachary C. Lipton, Mu Li)
+  url: https://d2l.ai/chapter_mdl-calculus/index.html
+  edition_or_term: 2nd edition, version 2026.11.26 (released 26 Nov 2026); free online, with a PyTorch PDF and a notebook per section
   access: free
-  use: Chapters 1-2 (derivatives as linear operators), then the chapters on gradients and Jacobians of matrix functions, Kronecker products/vectorization, forward- and reverse-mode differentiation (vJp/pullbacks), Hessians and second derivatives; skip adjoint-ODE and stochastic derivative chapters on first pass.
-  why: 'Current definitive text for the topic: teaches derivatives as linearizations (f(x+dx)-f(x)=f''(x)[dx]) so matrix inverse, determinant and factorization derivatives follow without index gymnastics, and explains why reverse mode is backpropagation.'
+  use: 34.2 multivariable calculus refresher, 34.3 the chain rule on computational graphs, 34.4 matrix calculus (the Jacobian as the best linear map, the differential method, backward rules for layers), 34.5 automatic differentiation (VJP and JVP, forward vs reverse mode, Hessian-vector products, a dual-number engine and a tape built from scratch), 34.7 expectations and their gradients (score-function vs pathwise). Do the exercises.
+  why: Covers the node scope in an ML-oriented, proof-based treatment with runnable code; correct on spot checks. Weaker than the MIT notes on Kronecker products and vectorization and on derivatives of matrix functions (inverse, determinant, eigenvalues), so those notes stay as a secondary.
   verified: true
 - id: mit-18-s096
   role: primary-course
@@ -40,6 +40,17 @@ resources:
     public_videos_url: https://www.youtube.com/playlist?list=PLUl4u3cNGP62EaLLH92E_VCN4izBKK6OE
     assignments: public
     assignments_url: https://ocw.mit.edu/courses/18-s096-matrix-calculus-for-machine-learning-and-beyond-january-iap-2023/pages/problem-sets/
+- id: bej-notes
+  role: secondary
+  kind: book
+  title: Matrix Calculus (for Machine Learning and Beyond)
+  by: Paige Bright, Alan Edelman, Steven G. Johnson
+  url: https://arxiv.org/abs/2501.14787
+  edition_or_term: arXiv 2501.14787 (submitted 7 Jan 2025); lecture notes of MIT 18.063, based on the January 2023 run; the 2026 course keeps a newer PDF
+  access: free
+  use: The chapters on Kronecker products and vectorization and on derivatives of matrix functions (inverse, determinant, factorizations), plus the course-order chapters when following the MIT lectures; adjoint-ODE and stochastic-derivative chapters as optional depth.
+  why: 'The notes behind the primary course: they treat derivatives of matrix functions and Kronecker/vec more fully than D2L, from the derivative-as-linear-operator view.'
+  verified: true
 - id: parr-howard
   role: secondary
   kind: article
@@ -133,11 +144,11 @@ considered:
 - title: MIT 18.02SC Multivariable Calculus Unit 2 (refresher)
   url: https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/pages/2.-partial-derivatives/
   reason: Prerequisite refresher already covered in the calculus node.
-notes: 'This is a short, high-leverage node. The MIT notes/course are the primary because they derive everything from ''derivative = linear operator'', which transfers to any framework. Julia is used in the MIT psets; the same ideas can be done in Python with JAX/PyTorch, so the practice items are Python. The Spring 2026 run (18.063) is the newest I found: it has a course page (README, notes PDF link, two problem sets) but I could not confirm public video; public recordings are IAP 2023. The OCW 18.S096 IAP 2023 course page is the best complete public package (notes, videos, psets with solutions).'
+notes: 'This is a short, high-leverage node. D2L 2nd ed. ch. 34 is the primary text since 2026-11-28 (ML-oriented, with autodiff built from scratch); the MIT course stays as the primary course, and its notes, which derive everything from ''derivative = linear operator'', cover matrix-function derivatives in more depth. Julia is used in the MIT psets; the same ideas can be done in Python with JAX/PyTorch, so the practice items are Python. The Spring 2026 run (18.063) is the newest I found: it has a course page (README, notes PDF link, two problem sets) but I could not confirm public video; public recordings are IAP 2023. The OCW 18.S096 IAP 2023 course page is the best complete public package (notes, videos, psets with solutions). 2026-11-28: D2L 2nd edition (version 2026.11.26) adopted after a section-by-section review. The text was two days old, with no reader errata yet, and the author says AI agents helped revise it; spot checks found no substantive errors.'
 split_proposal: null
 prereq_changes: null
 open_questions:
 - 'Newer IAP runs (2024, 2025, 2026): whether video recordings are public (README for 2025 says recordings on YouTube but links to the 2023 playlist).'
 - Karpathy micrograd lecture on YouTube not opened (HTTP 429 from the research environment); the GitHub README was opened via raw.githubusercontent.com.
 - mitmath/matrixcalc is on github.com, which returns 403 to automated clients; content was read from raw.githubusercontent.com.
-last_verified: 2026-11-18
+last_verified: '2026-11-28'

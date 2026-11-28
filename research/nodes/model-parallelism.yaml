@@ -183,4 +183,5 @@ prereq_changes: null
 open_questions:
 - Whether CMU 15-442 Spring 2026 lectures are recorded publicly.
 - TorchFeather repo could not be opened (403).
-last_verified: 2026-11-18
+- Re-check D2L ch. 23 Parallelism Beyond One Node when written (tensor/sequence, pipeline, context and expert parallelism, composed parallelism, checkpoints and failures); its outline matches this node.
+last_verified: '2026-11-28'

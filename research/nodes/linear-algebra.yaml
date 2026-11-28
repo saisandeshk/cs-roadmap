@@ -90,6 +90,17 @@ resources:
   use: Chapters 1-13 (vectors, norms, clustering, matrices, least squares, classification, constrained least squares) with the Python/Julia language companions; do the extra exercises from the book site.
   why: Applications-first, code-first treatment (least squares, k-means, classification) that makes the computations concrete; no eigenvalues/SVD, so it complements rather than replaces Strang.
   verified: false
+- id: d2l-linalg
+  role: secondary
+  kind: book
+  title: Dive into Deep Learning (2nd edition), Ch. 33 Linear Algebra (33.3-33.5)
+  by: Alexander J. Smola (2nd ed.; 1st ed. with Aston Zhang, Zachary C. Lipton, Mu Li)
+  url: https://d2l.ai/chapter_mdl-linear-algebra/index.html
+  edition_or_term: 2nd edition, version 2026.11.26 (released 26 Nov 2026); free online, with a PyTorch PDF and a notebook per section
+  access: free
+  use: 'After the course: 33.3 eigendecompositions, 33.4 spectra in practice, 33.5 singular value decomposition and low-rank approximation (Eckart-Young-Mirsky with proof, PCA, pseudoinverse, low-rank adapters).'
+  why: 'The ML-oriented companion: shows where SVD, spectra and low-rank structure appear in deep learning, with proofs and code. Not a replacement for Strang (elimination, LU and vector spaces are thin).'
+  verified: true
 - id: ila-gatech
   role: reference
   kind: book
@@ -134,4 +145,4 @@ prereq_changes: null
 open_questions:
 - 'VMLS page (web.stanford.edu) not reachable from the research environment; content known from the book but URL not opened (verified: false).'
 - Latest MIT 18.06 terms (Fall 2025, Spring 2026) not found; Spring 2025 info comes from the mitmath/1806 README.
-last_verified: 2026-11-18
+last_verified: '2026-11-28'

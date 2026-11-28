@@ -72,6 +72,17 @@ resources:
   use: Ch. 1-8 (basic concepts, Bellman equation and optimality, value/policy iteration, Monte Carlo, stochastic approximation, TD, value-function methods); watch the matching 54-lecture English playlist https://www.youtube.com/playlist?list=PLEhdbSEZZbDaFWPX4gehhwB9vJZJ1DNm8. Use when a proof or the contraction-mapping / stochastic-approximation argument in Sutton-Barto is too terse.
   why: 'Hidden gem: a rigorous but friendly grid-world-based treatment with the convergence proofs Sutton-Barto skips (Bellman contraction, Robbins-Monro stochastic approximation behind TD). Free PDF on GitHub; Springer print edition. Strong with its lecture videos.'
   verified: true
+- id: d2l-rl
+  role: secondary
+  kind: book
+  title: Dive into Deep Learning (2nd edition), 14.1-14.3 MDPs, dynamic programming and TD learning
+  by: Rasool Fakoor and Alexander J. Smola (Dive into Deep Learning, 2nd ed.)
+  url: https://d2l.ai/chapter_reinforcement-learning/index.html
+  edition_or_term: 2nd edition, version 2026.11.26 (released 26 Nov 2026); free online, with a PyTorch PDF and a notebook per section
+  access: free
+  use: 14.1 Markov decision processes, 14.2 dynamic programming (with the contraction proof for value iteration), 14.3 temporal-difference learning (SARSA, Q-learning, maximization bias); run the FrozenLake code and do the problems.
+  why: A proof-heavy, executable companion to Sutton-Barto, with exercises adapted from it; it lacks Monte Carlo control, eligibility traces and tile coding, so Sutton-Barto stays primary.
+  verified: true
 - id: gymnasium-train-agent
   role: practice
   kind: docs
@@ -146,4 +157,4 @@ open_questions:
 - sutton-barto https URL could not be opened from the research sandbox (https connection failed); the same page opened fine over http://incompleteideas.net/book/the-book-2nd.html. Published URL is the canonical https one.
 - CS234 pages were opened over http (https to web.stanford.edu was blocked in the sandbox); content confirmed Winter 2026, videos via Canvas only.
 - Is there a Winter 2025 CS234 public playlist newer than Spring 2024? Search did not surface one.
-last_verified: '2026-11-18'
+last_verified: '2026-11-28'

@@ -74,6 +74,17 @@ resources:
   use: 'Lecture 9 slides (https://davidstarsilver.wordpress.com/wp-content/uploads/2025/04/lecture-9-exploration-and-exploitation.pdf) and the matching video in the UCL playlist: epsilon-greedy, optimism, probability matching, information-state search.'
   why: Compact one-lecture overview that frames bandits inside RL; quick refresher before the formal text.
   verified: true
+- id: d2l-exploration
+  role: secondary
+  kind: book
+  title: Dive into Deep Learning (2nd edition), 14.4 Exploration
+  by: Rasool Fakoor and Alexander J. Smola (Dive into Deep Learning, 2nd ed.)
+  url: https://d2l.ai/chapter_reinforcement-learning/exploration.html
+  edition_or_term: 2nd edition, version 2026.11.26 (released 26 Nov 2026); free online, with a PyTorch PDF and a notebook per section
+  access: free
+  use: 14.4.1-14.4.2 (regret, epsilon-greedy, UCB with a Hoeffding derivation, Thompson sampling, the Lai-Robbins lower bound) with runnable experiments.
+  why: A short executable on-ramp before Lattimore-Szepesvari; no contextual or adversarial bandits.
+  verified: true
 - id: sb-ch2-testbed
   role: practice
   kind: book
@@ -126,4 +137,4 @@ split_proposal: null
 prereq_changes: null
 open_questions:
 - Which CS234 Spring 2024 lecture numbers map to Winter 2026 Lectures 9-12 was not checked video by video (Winter 2026 slide mapping was verified from the slide PDFs).
-last_verified: '2026-11-18'
+last_verified: '2026-11-28'

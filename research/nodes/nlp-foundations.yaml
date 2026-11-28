@@ -90,6 +90,17 @@ resources:
     latest_url: https://huggingface.co/learn/llm-course/chapter7/1
     videos: none
     assignments: none
+- id: d2l-embeddings
+  role: secondary
+  kind: book
+  title: Dive into Deep Learning (2nd edition), 19.1 Word Embeddings and 19.2 Pretrained Encoders
+  by: Alexander J. Smola (2nd ed.; 1st ed. with Aston Zhang, Zachary C. Lipton, Mu Li)
+  url: https://d2l.ai/chapter_lm-encoders/word-embeddings.html
+  edition_or_term: 2nd edition, version 2026.11.26 (released 26 Nov 2026); free online, with a PyTorch PDF and a notebook per section
+  access: free
+  use: 19.1 (word2vec skip-gram with negative sampling, with the shifted-PMI result derived and checked), 19.2.2-19.2.3 (fine-tuning pretrained encoders; evaluation with seeds and span F1).
+  why: A derivation-plus-code companion for word vectors and encoder fine-tuning; no parsing or linguistic structure, so SLP3 and CS224N stay.
+  verified: true
 - id: nltk-book
   role: reference
   kind: book
@@ -123,4 +134,4 @@ prereq_changes: null
 open_questions:
 - web.stanford.edu over HTTPS timed out from my sandbox (000); SLP3 and CS224N pages were opened over HTTP/redirect and via cs224n.stanford.edu, so the https URLs are believed correct but were not fetched directly.
 - Could not confirm whether Winter 2025 CS224N lecture videos are public; the course page lists Spring 2024 as the newest public playlist.
-last_verified: 2026-11-18
+last_verified: '2026-11-28'

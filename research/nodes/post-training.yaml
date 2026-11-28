@@ -227,4 +227,5 @@ open_questions:
 - Lambert course page does not list assignments; whether a graded problem set exists elsewhere is unknown.
 - 'smol-course: sidebar shows only units 0-4 (instruction tuning, preference alignment, VLMs, evaluation); the RL and synthetic-data units listed as planned for October/November have no content and the year is not stated.'
 - 'Whether the exact chapter numbers (e.g. ch. 8 direct alignment, ch. 11 preference data) match the print edition: URLs were opened on the web version.'
-last_verified: 2026-11-18
+- Re-check D2L ch. 24 Fine-Tuning and ch. 25 Preference Optimization and RL when written.
+last_verified: '2026-11-28'

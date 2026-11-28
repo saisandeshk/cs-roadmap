@@ -129,6 +129,17 @@ resources:
   use: Network and Orchestration chapters (inter-node bandwidth, benchmarking collectives with all_reduce_bench), Training chapters (debugging hangs, performance), SLURM.
   why: 'Hidden gem of hard-won practitioner knowledge from BLOOM/IDEFICS training: benchmarks, failure diagnosis, cluster setup; the practical side that the papers omit.'
   verified: true
+- id: d2l-data-parallel
+  role: secondary
+  kind: book
+  title: Dive into Deep Learning (2nd edition), 13.5-13.7 multi-GPU training, data parallelism and sharding
+  by: Alexander J. Smola (2nd ed.; 1st ed. with Aston Zhang, Zachary C. Lipton, Mu Li)
+  url: https://d2l.ai/chapter_computational-performance/multiple-gpus.html
+  edition_or_term: 2nd edition, version 2026.11.26 (released 26 Nov 2026); free online, with a PyTorch PDF and a notebook per section
+  access: free
+  use: 13.5 multi-GPU from first principles (data parallelism by hand, ring all-reduce derived and coded, a latency-bandwidth cost model), 13.6 data parallelism in practice (DDP buckets, torchrun, the BatchNorm trap), 13.7 sharding the training state (ZeRO-1/2/3 and FSDP2 on a real run, with memory tables); 39.6 for a distributed-training survey and its pipeline-schedule exercise.
+  why: Matches the Playbook's data-parallel and ZeRO core in rigor, with code and exercises. Measured on PCIe-only GPUs (the text also computes the NVLink case) on a single node, with no NCCL topology or overlap tuning, so the Playbook stays primary.
+  verified: true
 - id: cmu-15442-distributed
   role: practice
   kind: practice-site
@@ -181,10 +192,11 @@ considered:
 - title: TorchTitan paper (PyTorch-native LLM pre-training)
   url: https://arxiv.org/abs/2410.06511
   reason: Good reference implementation of composable parallelism with FSDP2; optional reading for model-parallelism node.
-notes: Playbook is the spine; CS336 gives lecture + graded DDP; CMU 15-442 assignment gives ZeRO-3 choreography without GPUs. A multi-GPU machine (2-8 GPUs) makes the Lambda/Picotron practice meaningful; CPU gloo works for correctness. The primary-text Playbook also covers model parallelism and is used again in model-parallelism with a different slice.
+notes: Playbook is the spine; CS336 gives lecture + graded DDP; CMU 15-442 assignment gives ZeRO-3 choreography without GPUs. A multi-GPU machine (2-8 GPUs) makes the Lambda/Picotron practice meaningful; CPU gloo works for correctness. The primary-text Playbook also covers model parallelism and is used again in model-parallelism with a different slice. D2L 13.4.1.1 and 39.6.1.2 count per-parameter training memory differently (18 vs 16 bytes with mixed precision); use the ZeRO paper's accounting as the reference.
 split_proposal: null
 prereq_changes: null
 open_questions:
 - CS336 Spring 2026 A2 section numbering was not read directly from the handout PDF (GitHub blob fetch failed); sections described from the course page and README.
 - stas00/ml-engineering folder names (network, orchestration, training) taken from the README section list.
-last_verified: 2026-11-18
+- 'Re-check D2L ch. 23 when written (23.1 multi-node jobs, 23.2 sharded data parallelism at scale, 23.8 profiling distributed runs): with those, D2L could become the primary text.'
+last_verified: '2026-11-28'

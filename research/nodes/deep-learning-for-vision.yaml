@@ -14,13 +14,13 @@ resources:
 - id: d2l
   role: primary-text
   kind: book
-  title: Dive into Deep Learning
-  by: Aston Zhang, Zachary C. Lipton, Mu Li, Alexander J. Smola
-  url: https://d2l.ai/
-  edition_or_term: Version 1.0.3 (online, PyTorch/JAX/TF/MXNet code)
+  title: Dive into Deep Learning (2nd edition)
+  by: Alexander J. Smola (2nd ed.; 1st ed. with Aston Zhang, Zachary C. Lipton, Mu Li)
+  url: https://d2l.ai/chapter_convolutional-neural-networks/index.html
+  edition_or_term: 2nd edition, version 2026.11.26 (released 26 Nov 2026); free online, with a PyTorch PDF and a notebook per section
   access: free
-  use: 'Ch. 7 (CNNs), 8 (modern CNNs: AlexNet, VGG, NiN, GoogLeNet, batch norm, ResNet/ResNeXt, DenseNet, RegNet-style design), 11.8 (Transformers for vision / ViT), 14 (computer vision: augmentation, fine-tuning, detection, SSD, R-CNN family, semantic segmentation, FCN). Run the notebooks.'
-  why: Executable, code-first coverage of exactly the CNN-to-detection-to-segmentation-to-ViT chain with runnable notebooks; free. Does not cover video models, modern detectors (DETR), promptable segmentation or large-scale training recipes, which is why the secondary items below exist.
+  use: 'Ch. 6 CNNs (convolution derived from locality and equivariance), Ch. 7 modern CNNs (7.3 normalization layers, 7.4 ResNets, 7.5 efficient convnets, 7.6 modern training recipes, 7.7 ConvNeXt, 7.8 design spaces/RegNet), 11.5 Vision Transformer, then Ch. 32 computer vision fundamentals: 32.1-32.2 augmentation and fine-tuning, 32.3-32.11 anchor boxes, SSD, the R-CNN family, semantic segmentation, transposed convolution and FCN. Run the notebooks.'
+  why: 'Executable, code-first coverage from convolutions through ConvNeXt and ViT, now with modern training recipes and design spaces; free. 11.5 is a small ViT only, and Ch. 32 is carried over from the 1st edition (to about 2017: no U-Net, Mask R-CNN, YOLO, DETR, SAM or video) and slated for a rewrite, so CS231n, CV3DST and the papers below cover ViT variants, modern detection and segmentation, and video.'
   verified: true
 - id: cs231n
   role: primary-course
@@ -118,10 +118,11 @@ considered:
 - title: Berkeley CS 198-126 Modern Computer Vision (Fall 2022)
   url: https://www.youtube.com/playlist?list=PLzWRmD0Vi2KVsrCqA4VnztE4t71KnTnP5
   reason: Student-run, public videos; useful but CS231n is more authoritative.
-notes: No single book covers CNNs through ViTs, detection, segmentation and video; d2l is chosen for executable coverage and CS231n notes/lectures fill training practice. The Spring 2026 CS231n run is enrolled-only on video, but its schedule (video understanding, distributed training, SSL, generative, 3D, VLM, world models) is a good map of what a vision node should cover; the Spring 2025 playlist is the public recording. CS231n Assignment 3 also contains SSL, DDPM and CLIP/DINO components that are used by later nodes.
+notes: No single book covers CNNs through ViTs, detection, segmentation and video; d2l (2nd edition since 2026-11-28) is chosen for executable coverage; its ch. 7 now covers training recipes and ConvNeXt, while CS231n and the secondaries cover modern detection, segmentation, ViT variants and video. The Spring 2026 CS231n run is enrolled-only on video, but its schedule (video understanding, distributed training, SSL, generative, 3D, VLM, world models) is a good map of what a vision node should cover; the Spring 2025 playlist is the public recording. CS231n Assignment 3 also contains SSL, DDPM and CLIP/DINO components that are used by later nodes.
 split_proposal: null
 prereq_changes: null
 open_questions:
 - CS231n 2026 assignments page does not state autograder status; handouts and Colab starter code are public at cs231n.github.io/assignments2026.
 - CS231n Spring 2026 lecture videos exist on Stanford Canvas (enrolled-only); a 2026 YouTube release has not been seen yet.
-last_verified: 2026-11-18
+- 'Re-check D2L ch. 32 (Image Models) when the 2nd-edition rewrite is published: if it covers modern detection and segmentation (DETR, Mask R-CNN, SAM) and video, it can replace some secondaries.'
+last_verified: '2026-11-28'

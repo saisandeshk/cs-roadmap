@@ -13,16 +13,16 @@ soft:
 scope: Gradient descent, SGD and its variance, momentum and adaptive methods (Adam), learning-rate schedules, convergence basics, nonconvex training.
 level: intermediate
 resources:
-- id: hazan-optml
+- id: d2l-optimization
   role: primary-text
-  kind: paper
-  title: 'Lecture Notes: Optimization for Machine Learning'
-  by: Elad Hazan
-  url: https://arxiv.org/abs/1909.03550
-  edition_or_term: arXiv 1909.03550 (2019, MLSS Buenos Aires notes)
+  kind: book
+  title: Dive into Deep Learning (2nd edition), Ch. 35 Optimization and Ch. 9 Optimization Algorithms
+  by: Alexander J. Smola (2nd ed.; 1st ed. with Aston Zhang, Zachary C. Lipton, Mu Li)
+  url: https://d2l.ai/chapter_mdl-optimization/index.html
+  edition_or_term: 2nd edition, version 2026.11.26 (released 26 Nov 2026); free online, with a PyTorch PDF and a notebook per section
   access: free
-  use: Chapters on gradient descent for smooth and strongly convex functions, stochastic gradient descent, regularization, acceleration, adaptive methods; use for the convergence proofs behind SGD and Adam-style methods.
-  why: Short, ML-oriented proofs for GD/SGD/accelerated/adaptive methods that the convex-optimization course glosses; fills the optimization-for-ML gap.
+  use: 'Theory: 35.1-35.5 (gradient descent and curvature, descent lemma and condition number, Newton and quasi-Newton, convexity, stochastic gradient methods with convergence proofs, adaptive methods including the Adam non-convergence example and AdamW) and 35.9 further reading. Practice: 9.1-9.10 (landscapes and the edge of stability, SGD noise, momentum and Nesterov, Adam and AdamW, Muon, schedules, batch size, muP and scaling up, practical recipes; https://d2l.ai/chapter_optimization/index.html). Run the notebooks and do the exercises (proofs and code).'
+  why: One free source for both the proofs (descent lemma, heavy-ball and Nesterov rates, SGD rates, PL condition, implicit bias) and the optimizers used today (AdamW, Muon, schedules); more current and more complete than the 2019 lecture notes, and the derivations checked were correct.
   verified: true
 - id: eecs127
   role: primary-course
@@ -43,6 +43,17 @@ resources:
     public_videos_url: https://www.youtube.com/playlist?list=PLnocShPlK-FvYcRd6us0okRTYKZtqe4B9
     assignments: public
     assignments_url: https://eecs127.github.io/
+- id: hazan-optml
+  role: reference
+  kind: paper
+  title: 'Lecture Notes: Optimization for Machine Learning'
+  by: Elad Hazan
+  url: https://arxiv.org/abs/1909.03550
+  edition_or_term: arXiv 1909.03550 (2019, MLSS Buenos Aires notes)
+  access: free
+  use: Compact alternative proofs in the online-convex-optimization style for gradient descent, SGD, acceleration and AdaGrad-type adaptive methods.
+  why: Short ML-oriented proofs; useful where D2L states a rate without proving it (for example Nesterov's general-convex rate).
+  verified: true
 - id: bottou-curtis-nocedal
   role: reference
   kind: paper
@@ -76,20 +87,9 @@ resources:
   use: Chapters on first-order methods, second-order methods, stochastic methods, constrained optimization and penalty/augmented Lagrangian when you want runnable implementations and visual explanations.
   why: 'Hidden gem: broad survey (including derivative-free and population methods) with every algorithm in code, good for implementing methods yourself.'
   verified: true
-- id: d2l-optimization
-  role: practice
-  kind: website
-  title: 'Dive into Deep Learning: Optimization Algorithms (chapter 12)'
-  by: Aston Zhang, Zachary Lipton, Mu Li, Alexander Smola
-  url: https://d2l.ai/chapter_optimization/
-  edition_or_term: d2l 1.0.3 web edition
-  access: free
-  use: Sections 12.1-12.10 (optimization and deep learning, convexity, gradient descent, SGD, minibatch SGD, momentum, Adagrad, RMSProp, Adadelta, Adam, learning rate scheduling); run the notebooks and exercises.
-  why: Code-level derivations of the optimizers used in training neural networks, with runnable PyTorch notebooks and exercises.
-  verified: true
 considered: []
-notes: Created by splitting 'optimization' (owner decision B1, 2026-11-19); resources reused from the researched node.
+notes: 'Created by splitting ''optimization'' (owner decision B1, 2026-11-19); resources reused from the researched node. 2026-11-28: D2L 2nd edition (version 2026.11.26) adopted after a section-by-section review. The text was two days old, with no reader errata yet, and the author says AI agents helped revise it; spot checks found no substantive errors. D2L ch. 35 (theory) with ch. 9 (practice) replaced Hazan''s notes as the primary text; the 1st-edition D2L optimizer chapter was merged into it.'
 split_proposal: null
 prereq_changes: null
 open_questions: []
-last_verified: 2026-11-18
+last_verified: '2026-11-28'

@@ -168,4 +168,5 @@ prereq_changes: null
 open_questions:
 - Fall 2026 Lab 1 GPU Basics / Lab 4 Quantization notebook specifics not opened; Colab links exist on the page.
 - Whether the Fall 2026 lecture videos stay public (live.efficientml.ai page redirects to the HAN Lab YouTube channel).
-last_verified: 2026-11-18
+- Re-check D2L ch. 28 Model Compression when written (quantization, outliers, reconstruction-based quantization, rotations, QAT, pruning); also check distillation (ch. 26) and on-device coverage.
+last_verified: '2026-11-28'

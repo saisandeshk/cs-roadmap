@@ -239,4 +239,5 @@ split_proposal: null
 prereq_changes: null
 open_questions:
 - Recording availability for CMU 15-442, 11-868 and UCSD 291A.
-last_verified: 2026-11-18
+- Re-check D2L ch. 29 Efficient Inference and ch. 30 Serving Systems when written; today 11.3 (KV cache) and 39.7 (serving survey) are good but thin.
+last_verified: '2026-11-28'

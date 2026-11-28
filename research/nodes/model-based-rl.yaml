@@ -149,6 +149,17 @@ resources:
     public_videos_url: https://www.youtube.com/playlist?list=PLoROMvodv4rPwxE0ONYRa_itZFdaKCylL
     assignments: public
     assignments_url: https://cs224r.stanford.edu/
+- id: d2l-mbrl
+  role: secondary
+  kind: book
+  title: Dive into Deep Learning (2nd edition), 14.6 Optimal Control and 15.6 Learned Models and Planning
+  by: Rasool Fakoor and Alexander J. Smola (Dive into Deep Learning, 2nd ed.)
+  url: https://d2l.ai/chapter_deep-reinforcement-learning/model-based.html
+  edition_or_term: 2nd edition, version 2026.11.26 (released 26 Nov 2026); free online, with a PyTorch PDF and a notebook per section
+  access: free
+  use: 14.6 (LQR, iLQR, model predictive control; https://d2l.ai/chapter_reinforcement-learning/optimal-control.html), 15.6 (learned dynamics, compounding model error, random-shooting MPC, distilling search into a policy, MBPO), 15.9.4 for pointers.
+  why: A worked on-ramp with the control-theory grounding the survey lacks; Dreamer, MuZero and TD-MPC2 get a paragraph each, so the survey and papers stay.
+  verified: true
 considered:
 - title: mbrl-lib (Facebook Research)
   url: https://github.com/facebookresearch/mbrl-lib
@@ -167,4 +178,4 @@ split_proposal: null
 prereq_changes: null
 open_questions:
 - Neither CS 285 nor CS 224R Spring 2026 videos were publicly linked.
-last_verified: '2026-11-18'
+last_verified: '2026-11-28'

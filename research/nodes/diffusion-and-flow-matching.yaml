@@ -12,16 +12,16 @@ soft:
 scope: Score matching, DDPM/DDIM, SDE/ODE view, flow matching and rectified flow, guidance.
 level: advanced
 resources:
-- id: mit-6s184-notes
+- id: d2l-diffusion
   role: primary-text
   kind: book
-  title: An Introduction to Flow Matching and Diffusion Models (MIT 6.S184 lecture notes)
-  by: Peter Holderrieth, Ezra Erives
-  url: https://diffusion.csail.mit.edu/2026/docs/lecture_notes.pdf
-  edition_or_term: '2026 version (arXiv 2506.02070: https://arxiv.org/abs/2506.02070)'
+  title: Dive into Deep Learning (2nd edition), Ch. 17 Diffusion Models with Ch. 38.4-38.7
+  by: Rasool Fakoor and Alexander J. Smola (Dive into Deep Learning, 2nd ed.)
+  url: https://d2l.ai/chapter_diffusion-models/index.html
+  edition_or_term: 2nd edition, version 2026.11.26 (released 26 Nov 2026); free online, with a PyTorch PDF and a notebook per section
   access: free
-  use: 'Whole notes in course order: flow and diffusion models as ODEs/SDEs, conditional and marginal probability paths and vector fields, flow matching objective, score functions and denoising score matching, classifier-free guidance, architectures (U-Net, DiT) and latent spaces; the 2026 version adds discrete diffusion (CTMCs).'
-  why: A self-contained, mathematically careful yet short text that derives DDPM-style diffusion as a special case of flow matching with Fokker-Planck and SDE background included; written to be the backbone of a course, so it pairs directly with the primary course and labs.
+  use: '17.1-17.6 (denoising and the score; Gaussian paths covering diffusion and flow matching; sampling by integration; diffusion for images; samplers, inversion, editing and guidance; likelihood, weighting and the design space), 17.8 (few-step generation: reflow, flow maps, consistency, MeanFlow, DMD) and 17.9 (discrete diffusion). For the math, 38.4-38.7 (SDEs, Fokker-Planck and the probability-flow ODE, score matching, flow matching and optimal transport; https://d2l.ai/chapter_mdl-dynamics/index.html). Note the time convention: D2L puts data at t=0 and noise at t=1, the reverse of the MIT notes and Lipman et al. (see the ''Clock'' box in 17.2).'
+  why: Covers every scope item with proofs and runnable code on exact 2D testbeds, and also the material this node took from secondaries (the ELBO-to-noise-loss bridge, EDM weightings and solvers, distillation and few-step samplers, discrete diffusion); spot-checked formulas (Tweedie, probability-flow ODE, classifier-free guidance, the consistency identity) were correct. Long and toy-scale, so the MIT course and labs stay as the guided route.
   verified: true
 - id: mit-6s184
   role: primary-course
@@ -40,6 +40,17 @@ resources:
     videos: public
     assignments: public
     assignments_url: https://github.com/eje24/iap-diffusion-labs/tree/2026
+- id: mit-6s184-notes
+  role: secondary
+  kind: book
+  title: An Introduction to Flow Matching and Diffusion Models (MIT 6.S184 lecture notes)
+  by: Peter Holderrieth, Ezra Erives
+  url: https://diffusion.csail.mit.edu/2026/docs/lecture_notes.pdf
+  edition_or_term: '2026 version (arXiv 2506.02070: https://arxiv.org/abs/2506.02070)'
+  access: free
+  use: 'Read with the MIT 6.S184 lectures: the notes follow the course order and notation (noise at t=0, data at t=1) and are the short version of the same theory; the 2026 version adds discrete diffusion (CTMCs).'
+  why: Matches the primary course's lectures and labs exactly and is short; D2L is the fuller text.
+  verified: true
 - id: cmu-10799
   role: secondary
   kind: course
@@ -185,11 +196,11 @@ considered:
 - title: Annotated Diffusion Model (Hugging Face)
   url: https://huggingface.co/blog/annotated-diffusion
   reason: Code walkthrough of DDPM; subsumed by course labs.
-notes: 'Three layers of material are provided: (1) 6.S184 text+course+labs for the unified flow/diffusion view, (2) CMU 10799 for implementation, solvers and distillation, (3) Luo and Dieleman for the ELBO bridge and intuition, plus primary papers. After review R3, the duplicate DDPM exercises (CS231n A3 Q3, CS294-158 HW4) and the Weng and Song blog posts were demoted to considered. The node is dense; Discrete diffusion (masked/absorbing) is only touched (6.S184 lecture 5, CMU lectures 12-13).'
+notes: 'Three layers of material are provided: (1) D2L 2nd ed. ch. 17 + 38.4-38.7 as the text, with the 6.S184 notes, course and labs for the unified flow/diffusion view, (2) CMU 10799 for implementation, solvers and distillation, (3) Luo and Dieleman for the ELBO bridge and intuition, plus primary papers. After review R3, the duplicate DDPM exercises (CS231n A3 Q3, CS294-158 HW4) and the Weng and Song blog posts were demoted to considered. The node is dense; Discrete diffusion (masked/absorbing) is only touched (6.S184 lecture 5, CMU lectures 12-13). 2026-11-28: D2L 2nd edition (version 2026.11.26) adopted after a section-by-section review. The text was two days old, with no reader errata yet, and the author says AI agents helped revise it; spot checks found no substantive errors. D2L also covers discrete diffusion (17.9), so that gap is closed.'
 split_proposal: null
 prereq_changes: null
 open_questions:
 - Exact YouTube video list for 6.S184 2026 not enumerated; six youtube.com/embed ids appear on the 2026 page (5 lectures + one extra).
 - MIT 6.S184 labs repo (branch 2026) notebooks not individually opened; names come from the course page.
 - CMU 10799 homework 4 specifics not opened.
-last_verified: 2026-11-18
+last_verified: '2026-11-28'

@@ -137,6 +137,17 @@ resources:
     public_videos_url: https://mlc.ai/summer22/schedule
     assignments: public-with-autograder
     assignments_url: https://mlsyscourse.org/schedule
+- id: d2l-compile
+  role: secondary
+  kind: book
+  title: Dive into Deep Learning (2nd edition), 13.3 Computation Graphs and Compilation
+  by: Alexander J. Smola (2nd ed.; 1st ed. with Aston Zhang, Zachary C. Lipton, Mu Li)
+  url: https://d2l.ai/chapter_computational-performance/compilation.html
+  edition_or_term: 2nd edition, version 2026.11.26 (released 26 Nov 2026); free online, with a PyTorch PDF and a notebook per section
+  access: free
+  use: 13.3 (Dynamo tracing, graph breaks and recompilation, a fusion byte count, CUDA graphs, when compilation pays off); read it before reading what torch.compile generates.
+  why: The practical on-ramp to torch.compile, with measurements; it has no IRs, TVM, MLIR or scheduling, so it does not replace the MLC course.
+  verified: true
 - id: inductor-output-code
   role: practice
   kind: tool
@@ -185,4 +196,4 @@ open_questions:
 - Whether CMU 15-442 Spring 2026 lectures are publicly recorded.
 - mlc.ai/summer22 notebooks live in github.com/mlc-ai/notebooks (403 to curl; links taken from the schedule page).
 - mlc.ai/chapter_* links on the summer22 schedule page are dead (404); the notes moved to book.mlc.ai.
-last_verified: 2026-11-18
+last_verified: '2026-11-28'

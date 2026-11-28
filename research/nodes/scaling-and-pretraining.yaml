@@ -129,6 +129,17 @@ resources:
   use: 'OLMo 2 sections on initialization, stability (z-loss, QK-norm, reordered norm), LR schedule and mid-training (annealing) recipe; Olmo 3: three-stage pretraining (pretrain, mid-train, long-context extension). Code: OLMo-core.'
   why: Fully open runs with intermediate checkpoints and code; the best 'real recipe' reading beside the Playbook.
   verified: true
+- id: d2l-scaling
+  role: secondary
+  kind: book
+  title: Dive into Deep Learning (2nd edition), 11.6 Scaling Laws with 9.8-9.9
+  by: Alexander J. Smola (2nd ed.; 1st ed. with Aston Zhang, Zachary C. Lipton, Mu Li)
+  url: https://d2l.ai/chapter_transformers/scaling-laws.html
+  edition_or_term: 2nd edition, version 2026.11.26 (released 26 Nov 2026); free online, with a PyTorch PDF and a notebook per section
+  access: free
+  use: 11.6 (a parameter and FLOP census checked against a FLOP counter, a small scaling grid, fitting the Chinchilla parametric law in code, Kaplan vs Hoffmann, over-training for inference); 9.8 batch size and the critical batch size; 9.9 scaling up and muP.
+  why: 'Fills the formal scaling-law gap with fits you run yourself. One simplification: it attributes the Kaplan-Hoffmann disagreement mainly to the learning-rate schedule; Porian et al. (listed here) give the fuller account.'
+  verified: true
 - id: llama3-herd
   role: reference
   kind: paper
@@ -209,4 +220,5 @@ prereq_changes: null
 open_questions:
 - Smol Playbook text beyond the first ~100k characters was not read; section names are from the contents I read and the intro's four-part outline.
 - Stanford's CS336 A3 hosted API is gated by an 8-digit student ID per the Spring 2026 README (confirmed 2026-11-19); the non-student route needs your own server.
-last_verified: 2026-11-18
+- Re-check D2L ch. 21 Pretraining when written (data path, reference run, low-precision training, mid-training, long-context training, budgets beyond compute-optimal).
+last_verified: '2026-11-28'

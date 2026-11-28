@@ -225,4 +225,5 @@ open_questions:
 - 11-768 assignments 2 and 3 are not confirmed public; GitHub org pages returned 403 to my sandbox, so I relied on WebFetch for repo A1.
 - YouTube playlist id on the 11-768 site (PLSN0qpDfUvTM) looks truncated; individual video links resolved via oEmbed (lectures 1 and 9 checked).
 - Only the first 100k characters of the AI Agents in Depth and Hitchhiker pages were read.
-last_verified: 2026-11-18
+- Re-check D2L ch. 27 Agents and Tool Use when written (tool calling, structured outputs, agent loops and harnesses, training agents with RL, evaluating and securing agents).
+last_verified: '2026-11-28'

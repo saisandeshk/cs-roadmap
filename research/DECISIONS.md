@@ -67,3 +67,31 @@ llm-inference-and-serving, model-parallelism.
   resource: method walkthroughs in ml-fundamentals; training, feature and model-checking chapters in applied-ml-practice.
 - **c-programming:** King, *C Programming: A Modern Approach* (2nd ed.) is now the primary text (best for learning C,
   exercises and projects every chapter); Gustedt, *Modern C* (C23) moves to secondary for C11-C23 and precise semantics.
+
+## G. Dive into Deep Learning, 2nd edition (2026-11-28)
+D2L 2nd edition (https://d2l.ai/, version 2026.11.26, Smola; RL and diffusion chapters by Rasool Fakoor) was reviewed
+section by section against every ML node (chapters 1-20 and 32-39 read; about 100 derivations and numbers spot-checked,
+no substantive errors). Caveats: the text was two days old with no reader errata, the author says AI agents helped revise
+it, chapters 21-31 (Language Models part) are one-page outlines, and ch. 32 (vision) is a 1st-edition carryover.
+The owner prefers one broad resource where quality is comparable, so close calls went to D2L.
+- **D2L becomes the primary text** (old primary in brackets, now secondary unless noted): deep-learning-fundamentals
+  (UDL), transformers (UDL ch. 12), optimization-for-ml (Hazan notes, now reference), diffusion-and-flow-matching
+  (MIT 6.S184 notes), policy-gradient-methods (Spinning Up, now reference), deep-value-based-rl (Plaat, now considered),
+  ml-performance-modeling (How to Scale Your Model), floating-point-and-low-precision (Goldberg), retrieval-and-rag
+  (IIR), pretraining-data (FineWeb blog/paper), matrix-calculus (MIT notes), information-theory (MacKay's book; his
+  lectures stay the primary course). deep-learning-for-vision keeps D2L, now cited by 2nd-edition sections.
+  Primary courses are unchanged everywhere.
+- **D2L added as a secondary:** linear-algebra, llm-architectures (replaces the visual blog guides, now considered),
+  scaling-and-pretraining, dl-engineering, distributed-training-fundamentals, ml-compilers, applied-ml-practice,
+  rl-foundations, bandits-and-exploration, model-based-rl, offline-rl-and-imitation, rl-for-llms,
+  generative-modeling-foundations, generative-models-at-scale, llm-evaluation, mechanistic-interpretability,
+  nlp-foundations.
+- **Kept as is:** calculus, probability, statistics, convex-optimization, bayesian-inference, numerical-methods,
+  ml-fundamentals, scientific-python, language-modeling, llm-applications, self-supervised-learning,
+  vision-language-models, dl-framework-internals, GPU nodes, intro-ai.
+- **Re-check when the outline chapters are written** (recorded in each node's open_questions): model-parallelism (ch. 23),
+  distributed-training-fundamentals (23.1, 23.2, 23.8), llm-inference-and-serving (29-30), model-compression (28),
+  floating-point-and-low-precision (28.1-28.5), post-training (24-25), rl-for-llms (25-26), llm-agents (27),
+  scaling-and-pretraining (21), llm-architectures (31), deep-learning-for-vision (ch. 32 rewrite).
+- All 1st-edition D2L entries and section numbers were replaced with 2nd-edition ones; the 1st edition stays online at
+  https://en-v2.d2l.ai/.

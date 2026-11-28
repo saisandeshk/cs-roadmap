@@ -13,16 +13,16 @@ soft:
 scope: Attention, transformer blocks, positional encodings, encoder/decoder variants; implementing and training a small transformer.
 level: intermediate
 resources:
-- id: udl-ch12
+- id: d2l-attention
   role: primary-text
   kind: book
-  title: 'Understanding Deep Learning, Chapter 12: Transformers'
-  by: Simon J.D. Prince
-  url: https://udlbook.github.io/udlbook/
-  edition_or_term: MIT Press 2023; free PDF (site lists update 09 Feb 2026)
+  title: Dive into Deep Learning (2nd edition), Ch. 10 Attention and Ch. 11 Transformers
+  by: Alexander J. Smola (2nd ed.; 1st ed. with Aston Zhang, Zachary C. Lipton, Mu Li)
+  url: https://d2l.ai/chapter_attention/index.html
+  edition_or_term: 2nd edition, version 2026.11.26 (released 26 Nov 2026); free online, with a PyTorch PDF and a notebook per section
   access: free
-  use: 'Ch. 12 in full: dot-product self-attention, scaled dot-product, multi-head attention, transformer layers, positional encodings, encoder (BERT), decoder (GPT-3), encoder-decoder, long-sequence variants, and extensions to images (ViT); do the chapter notebooks.'
-  why: The most coherent first-principles derivation of attention and transformer blocks with diagrams that make tensor shapes explicit; free and consistent with the DL fundamentals notation.
+  use: '10.1-10.4 (queries, keys and values; scoring and masking; self-attention and multiple heads; positional information: learned, sinusoidal, RoPE, ALiBi), 11.1 (the transformer block: pre/post-norm, SwiGLU), 11.2 (build and train a decoder-only GPT, then load GPT-2 weights), 11.4 (encoders, decoders, cross-attention, masked LM), 11.5 (ViT). Optional depth shared with llm-architectures: 10.5-10.6 (cost of attention, windowed and linear attention) and 11.3 (KV cache). Do the exercises.'
+  why: Covers the node scope more fully and more currently than UDL ch. 12, including implementing and training a small transformer, with every formula backed by runnable code and controlled experiments; spot-checked attention, masking, RoPE and KV-cache arithmetic were correct.
   verified: true
 - id: karpathy-gpt
   role: primary-course
@@ -34,6 +34,17 @@ resources:
   access: free
   use: 'Watch and code along (1h56m): bigram baseline, self-attention math trick, single head, multi-head, feed-forward, residuals, LayerNorm, training a character-level GPT on TinyShakespeare. Optionally the tokenizer lecture (2h13m, https://youtu.be/zduSFxRajkE) and the GPT-2 reproduction (see dl-engineering).'
   why: 'The best ''implement it yourself'' walkthrough: every component of a decoder transformer built and trained in one sitting.'
+  verified: true
+- id: udl-ch12
+  role: secondary
+  kind: book
+  title: 'Understanding Deep Learning, Chapter 12: Transformers'
+  by: Simon J.D. Prince
+  url: https://udlbook.github.io/udlbook/
+  edition_or_term: MIT Press 2023; free PDF (site lists update 09 Feb 2026)
+  access: free
+  use: Read Ch. 12 first or alongside as the short, diagram-led overview of self-attention, multi-head attention and the encoder/decoder variants; do the chapter notebooks.
+  why: 'Much shorter than D2L, with diagrams that make tensor shapes explicit: the quickest on-ramp before the longer D2L chapters.'
   verified: true
 - id: annotated-transformer
   role: secondary
@@ -54,7 +65,7 @@ resources:
   url: https://arxiv.org/abs/1706.03762
   edition_or_term: arXiv 1706.03762
   access: free
-  use: Read Sections 3-5 (model architecture, why self-attention, training) after UDL ch. 12; also the earlier additive attention paper (Bahdanau et al., https://arxiv.org/abs/1409.0473) for the origin of attention.
+  use: Read Sections 3-5 (model architecture, why self-attention, training) after D2L ch. 10-11 (or UDL ch. 12); also the earlier additive attention paper (Bahdanau et al., https://arxiv.org/abs/1409.0473) for the origin of attention.
   why: The primary source; short; every later variant is described relative to it.
   verified: true
 - id: formal-algorithms
@@ -78,17 +89,6 @@ resources:
   access: free
   use: Read first if the math is unclear; visual walk-through of self-attention, multi-head, positional encoding, and the encoder-decoder flow.
   why: Most widely used visual intuition; low effort.
-  verified: true
-- id: d2l-attention
-  role: secondary
-  kind: book
-  title: 'Dive into Deep Learning, Ch. 11: Attention Mechanisms and Transformers'
-  by: Aston Zhang, Zachary Lipton, Mu Li, Alex Smola
-  url: https://d2l.ai/chapter_attention-mechanisms-and-transformers/index.html
-  edition_or_term: d2l 1.0.3
-  access: free
-  use: Queries/keys/values, attention pooling, scoring functions, Bahdanau attention, multi-head attention, self-attention and positional encoding, The Transformer architecture (11.7), Transformers for vision (11.8), large-scale pretraining (11.9).
-  why: Executable code for each concept, including attention scoring variants and ViT.
   verified: true
 - id: positional-variants
   role: reference
@@ -139,16 +139,13 @@ considered:
 - title: 'Lil''Log: Attention? Attention!'
   url: https://lilianweng.github.io/posts/2018-06-24-attention/
   reason: Good survey of attention variants; secondary to the references chosen.
-- title: Dive into Deep Learning attention chapter
-  url: https://d2l.ai/chapter_attention-mechanisms-and-transformers/index.html
-  reason: Kept as secondary, not primary, because UDL ch. 12 is tighter.
 - title: Karpathy nanoGPT
   url: https://github.com/karpathy/nanoGPT
   reason: Deprecated by the author in Nov 2025 (points to nanochat); the video + build-nanogpt remains valid.
-notes: UDL Ch.12 as primary text, Karpathy's video as the primary hands-on course (no university course isolates transformers). Transformer node is shared across ML-foundations, LLM, vision and generative paths, so keep it conceptually complete but short; deeper pretraining/systems material lives in LLM and ML-systems nodes.
+notes: 'D2L 2nd ed. ch. 10-11 as primary text (UDL ch. 12 as the short on-ramp), Karpathy''s video as the primary hands-on course (no university course isolates transformers). Transformer node is shared across ML-foundations, LLM, vision and generative paths, so keep it conceptually complete but short; deeper pretraining/systems material lives in LLM and ML-systems nodes. 2026-11-28: D2L 2nd edition (version 2026.11.26) adopted after a section-by-section review. The text was two days old, with no reader errata yet, and the author says AI agents helped revise it; spot checks found no substantive errors.'
 split_proposal: null
 prereq_changes: null
 open_questions:
 - CS336 assignment repo reached via link on the course page; GitHub itself returned 403 to my fetcher, so the repo contents were not opened.
 - CS224N 2026 recording availability not verified.
-last_verified: 2026-11-18
+last_verified: '2026-11-28'

@@ -101,6 +101,17 @@ resources:
   use: Read Theis first (likelihood vs sample quality vs usefulness can disagree), then FID, then Rethinking FID for its critique, then precision/recall (fidelity vs diversity) and the large-scale GAN comparison for how to benchmark fairly.
   why: Evaluation is an explicit scope item and is covered thinly by books; these papers are the standard references.
   verified: true
+- id: d2l-gans
+  role: secondary
+  kind: book
+  title: Dive into Deep Learning (2nd edition), Ch. 16 Generative Adversarial Networks
+  by: Alexander J. Smola (2nd ed.; 1st ed. with Aston Zhang, Zachary C. Lipton, Mu Li)
+  url: https://d2l.ai/chapter_generative-adversarial-networks/index.html
+  edition_or_term: 2nd edition, version 2026.11.26 (released 26 Nov 2026); free online, with a PyTorch PDF and a notebook per section
+  access: free
+  use: '16.1-16.4 (the optimal critic and the JS link, the non-saturating loss, f-divergences, relativistic losses, gradient penalties and convergence: WGAN-GP, R1/R2), 16.5.4 (FID, KID and precision-recall in code); 17.6.1 and 36.7 for the ELBO.'
+  why: A more rigorous and current GAN treatment than UDL ch. 15, plus runnable generative-model metrics that fill the evaluation gap. D2L has no VAE, flow or autoregressive chapters, so UDL stays primary.
+  verified: true
 - id: ar-gan-flow-papers
   role: reference
   kind: paper
@@ -145,4 +156,4 @@ prereq_changes: null
 open_questions:
 - UDL site is a JS app; chapter titles for 14-18 taken from the owner's atlas notes and my memory of the TOC, not from the rendered page.
 - CS294-158 SP24 homework contents (hw1-hw4 folders) confirmed via GitHub repo listing only; notebooks not opened.
-last_verified: 2026-11-18
+last_verified: '2026-11-28'

@@ -128,6 +128,17 @@ resources:
   use: 'Full post: reward normalization, KL penalty handling, value head, padding/masking details when running PPO on language models.'
   why: 'Hidden gem: the LLM analogue of the 37 PPO details; essential for debugging PPO-based RLHF.'
   verified: true
+- id: d2l-rl-llm
+  role: secondary
+  kind: book
+  title: Dive into Deep Learning (2nd edition), 15.3 KL-Regularized Policy Optimization and 15.8 RL for Sequence Generation
+  by: Rasool Fakoor and Alexander J. Smola (Dive into Deep Learning, 2nd ed.)
+  url: https://d2l.ai/chapter_deep-reinforcement-learning/rl-sequences.html
+  edition_or_term: 2nd edition, version 2026.11.26 (released 26 Nov 2026); free online, with a PyTorch PDF and a notebook per section
+  access: free
+  use: 15.3 (Bradley-Terry preferences, the KL-regularized objective and its closed-form optimum, reward overoptimization; https://d2l.ai/chapter_deep-reinforcement-learning/regularized.html), 15.8 (the token-level MDP, GRPO and variants, RL with verifiable rewards and its loopholes, the DPO derivation) with the toy verifier task.
+  why: A derivation-first bridge from deep RL to LLM post-training, correct on spot checks; not RLHF-Book depth.
+  verified: true
 - id: trl-grpo
   role: practice
   kind: docs
@@ -202,4 +213,5 @@ prereq_changes: null
 open_questions:
 - 'CS336 A5 assignment autograder: the repo has pytest tests; whether a hosted autograder exists was not confirmed.'
 - 'CS 336 Spring 2026 playlist: only the playlist title and a video count were seen.'
-last_verified: '2026-11-18'
+- Re-check D2L ch. 25 Preference Optimization and RL and ch. 26 Distillation and Reasoning when written; their section titles map closely onto this node.
+last_verified: '2026-11-28'

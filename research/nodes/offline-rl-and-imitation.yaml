@@ -91,6 +91,17 @@ resources:
   use: 'The tutorial site: slides and recorded talk linked from the page.'
   why: The authors' own spoken version of the tutorial paper; fastest orientation.
   verified: true
+- id: d2l-offline
+  role: secondary
+  kind: book
+  title: Dive into Deep Learning (2nd edition), 14.5 Learning from Demonstrations and 15.7 Offline RL
+  by: Rasool Fakoor and Alexander J. Smola (Dive into Deep Learning, 2nd ed.)
+  url: https://d2l.ai/chapter_deep-reinforcement-learning/offline-rl.html
+  edition_or_term: 2nd edition, version 2026.11.26 (released 26 Nov 2026); free online, with a PyTorch PDF and a notebook per section
+  access: free
+  use: 14.5 (behavior cloning, a compounding-error theorem with proof, DAgger; https://d2l.ai/chapter_reinforcement-learning/imitation.html), 15.7 (pessimism, CQL, TD3+BC, Decision Transformer), 15.9.5 for pointers.
+  why: Fills the imitation side with proofs and runnable code; inverse RL is exercise-only and off-policy evaluation gets a paragraph, so the tutorial stays primary.
+  verified: true
 - id: corl-practice
   role: practice
   kind: tool
@@ -147,4 +158,4 @@ split_proposal: null
 prereq_changes: null
 open_questions:
 - No strong standalone OPE tutorial found; the Spring 2026 CS 285 lecture 17-18 content on OPE was not inspected in detail.
-last_verified: '2026-11-18'
+last_verified: '2026-11-28'
