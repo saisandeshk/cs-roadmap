@@ -40,7 +40,7 @@ resources:
     public_videos_term: Fall 2025
     public_videos_url: https://www.youtube.com/playlist?list=PLfBkt1-_BHX8kQZhisgrCLAnuAd3-Ek5U
     assignments: public
-    assignments_url: https://fa26.cs161.org/proj3/
+    assignments_url: https://fa26.cs161.org/
 - id: bulletproof-tls
   role: secondary
   kind: book
@@ -82,7 +82,7 @@ resources:
   url: https://css.csail.mit.edu/6.566/2026/
   edition_or_term: Spring 2026, lectures 12-16, 18, 20
   access: free
-  use: Lectures on network security, secure channels (TLS 1.3), certificates, user authentication (WebAuthn), messaging security (Signal), anonymous communication (Tor); Lab 5 HTTPS and WebAuthn.
+  use: Lectures on network security, secure channels (TLS 1.3), certificates, user authentication (WebAuthn), decentralized key management, messaging security (Signal), anonymous communication (Tor); Lab 5 HTTPS and WebAuthn.
   why: Paper-based second view on the same material with protocol analysis rigor; videos public.
   verified: true
   course:
@@ -145,7 +145,7 @@ considered:
   reason: Better placed in applied-cryptography.
 - title: Security Engineering 3e, network attack and defence chapter
   url: https://www.cl.cam.ac.uk/~rja14/book.html
-  reason: Strong survey but 3e not fully free.
+  reason: Strong survey (Ch. 21 Network Attack and Defence), but a single chapter in a broad book; the 3e chapters are free on the author's page.
 - title: Cloudflare Learning Center (DDoS, DNS, TLS)
   url: https://www.cloudflare.com/learning/
   reason: Good plain-language intros but marketing-flavored; site returned a bot challenge to curl so not verified.

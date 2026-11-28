@@ -30,7 +30,7 @@ resources:
   url: https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/
   edition_or_term: Fall 2020 (OCW videos); live page for Fall 2026
   access: free
-  use: All 25 or so video lectures with the slides (finite automata through P vs NP), lecture notes, problem sets with solutions and exams; follow the course's reading assignments in Sipser. Do each problem set before opening the posted solutions.
+  use: All the recorded lectures (numbered 1-26; no lecture 13 is listed) with the slides (finite automata through P vs NP), lecture notes, problem sets with solutions and exams; follow the course's reading assignments in Sipser. Do each problem set before opening the posted solutions.
   why: Taught by the book's author; recorded in full on OCW with problem sets and exams. The only complete public course with hard proof-based assignments at this depth. The live Fall 2026 page says 2026 lectures will NOT be recorded and that the 2020 videos remain the supplement, with new problem sets posted.
   verified: true
   course:
@@ -61,7 +61,7 @@ resources:
   edition_or_term: Generic course page (undergraduate theory of computation; no fixed term)
   access: free
   use: Video units on DFAs/NFAs, regular expressions, pumping lemma, CFGs/PDAs, Turing machines, decidability, P/NP, with a grouped exercise file (toc-units) and reading pointers into Sipser, Erickson, Maheshwari-Smid and Viola's Mathematics of the Impossible.
-  why: 'Gap: shorter, self-paced videos plus curated exercises if the MIT 2020 lectures (fast, proof-heavy) are too quick; also links alternative free texts.'
+  why: 'Gap: gentler videos plus curated exercises if the MIT 2020 lectures (dense, proof-heavy) are hard to follow; also links alternative free texts.'
   verified: true
 - id: erickson-models
   role: secondary
@@ -82,8 +82,8 @@ resources:
   url: https://math.mit.edu/~sipser/18404
   edition_or_term: Fall 2026 page; also Fall 2020 materials via OCW
   access: free
-  use: Problem Sets 1-6, the sample quiz, midterm and final exams with solutions (current-term psets are posted with solutions).
-  why: The best-quality proof-writing problems for this material and a self-test of mastery; public and current as of Fall 2026.
+  use: Problem Sets 1-6, the sample quiz problems, midterm and final exams. The Fall 2026 solution links require MIT authentication, so check your work against the Fall 2020 OCW problem sets and exams, whose solutions are public.
+  why: The best-quality proof-writing problems for this material and a self-test of mastery; problems are public and current as of Fall 2026 (2026 solutions are behind MIT login; 2020 OCW solutions are public).
   verified: true
 considered:
 - title: Hopcroft, Motwani, Ullman, Introduction to Automata Theory, Languages, and Computation
@@ -102,6 +102,5 @@ notes: Sipser + MIT 18.404J is the unambiguous primary pair; the 2026 course is 
 split_proposal: null
 prereq_changes: null
 open_questions:
-- Exact number of lectures on the OCW Fall 2020 video page (counted approximately).
 - Whether Viola's videos have been refreshed since the page was written (no term stated).
 last_verified: 2026-11-18

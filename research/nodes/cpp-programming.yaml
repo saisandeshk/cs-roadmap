@@ -50,7 +50,7 @@ resources:
   edition_or_term: 3rd edition (Addison-Wesley, 2022; C++20 with some C++23 library)
   access: paid
   use: Ch. 6 Essential Operations (copy/move), 7 Templates, 8 Concepts and Generic Programming, 12 Containers, 13 Algorithms, 14 Ranges, 15 Pointers and Containers (smart pointers, optional/variant/span), 16 Utilities; skim 18 Concurrency only to know what exists.
-  why: 'The inventor concise whole-language view with concepts, ranges and modules: fills the iterators/algorithms/ranges gap left by learncpp chapters 18-19 and serves as a second, denser pass.'
+  why: 'The inventor''s concise whole-language view with concepts, ranges and modules: fills the iterators/algorithms/ranges gap left by learncpp chapters 18-19 and serves as a second, denser pass.'
   verified: true
 - id: core-guidelines
   role: reference
@@ -165,7 +165,7 @@ considered:
 - title: 'Performance idioms: Algorithmica HPC and Performance Ninja'
   url: https://en.algorithmica.org/hpc/
   reason: Best resources for performance-oriented C++; owned by G4 performance nodes.
-notes: 'Plan: learncpp (carefully ch. 11-17, 20-28) plus CS106L slides/projects, with Tour of C++ 3e as the dense second pass and Core Guidelines/cppreference as always-open references. CS106L is a 1-unit course designed for students with CS106B; the Fall 2026 site has slides and an in-browser activity platform (106l.com) but no lecture videos that I could find (the old public YouTube playlist is from Fall 2019), hence videos=unknown; CppCon Back to Basics fills that gap. Hard prerequisite on C is arguably too strong: learncpp starts from zero. Performance idioms (cache layout, SIMD, benchmarking) are intentionally left to G4/G9 resources (Algorithmica, Performance Ninja); concurrency/atomics also G4. Review update (2026-11-19): performance idioms now covered by named Algorithmica chapters; Tour chapters for concepts/ranges named; CppCon talks named; CS106L video caveat stated in why.'
+notes: 'Plan: learncpp (carefully ch. 11-17, 20-28) plus CS106L slides/projects, with Tour of C++ 3e as the dense second pass and Core Guidelines/cppreference as always-open references. CS106L is a 1-unit course designed for students with CS106B; the Fall 2026 site has slides and an in-browser activity platform (106l.com) but no lecture videos that I could find (the old public YouTube playlist is from Fall 2019), hence videos=unknown; CppCon Back to Basics fills that gap. The soft prerequisite on C is arguably not needed: learncpp starts from zero. Performance idioms (cache layout, SIMD, benchmarking) are intentionally left to G4/G9 resources (Algorithmica, Performance Ninja); concurrency/atomics also G4. Review update (2026-11-19): performance idioms now covered by named Algorithmica chapters; Tour chapters for concepts/ranges named; CppCon talks named; CS106L video caveat stated in why.'
 split_proposal: null
 prereq_changes: null
 open_questions:

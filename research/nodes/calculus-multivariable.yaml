@@ -48,7 +48,7 @@ resources:
   edition_or_term: OCW RES.18-001, Fall 2023 posting
   access: free
   use: Chapter 11 (vectors and matrices) and 13 (partial derivatives) as an alternative explanation when the primary text is unclear.
-  why: Application-oriented, concise, written by the author of the linear algebra primary; useful second explanation for ODE/exponential growth and series.
+  why: Application-oriented, concise, written by the author of the linear algebra primary; useful second explanation for vectors, partial derivatives and multiple integrals.
   verified: true
 - id: pauls-notes
   role: practice

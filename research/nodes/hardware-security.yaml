@@ -72,12 +72,13 @@ resources:
   url: https://pwn.college/system-security/
   edition_or_term: 6 modules / ~93 challenges
   access: free
-  use: Module Speculative Execution/Microarchitecture Exploitation, with its lectures.
-  why: Practice breaking seccomp/chroot sandboxes, kernel modules, race conditions and cache/speculation attacks with graded challenges.
+  use: Module Microarchitecture Exploitation (13 challenges), with its lectures.
+  why: Practice mounting cache and speculative-execution side-channel attacks with graded challenges.
   verified: true
 considered: []
 notes: Created by splitting 'systems-security' (owner decision B10, 2026-11-19); resources reused from the researched node.
 split_proposal: null
 prereq_changes: null
-open_questions: []
+open_questions:
+- 6.5950 2026 lecture videos are on a Panopto folder that requires login (recorded enrolled-only); confirm whether the 2025 lectures are public.
 last_verified: 2026-11-18

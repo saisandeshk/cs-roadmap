@@ -31,7 +31,7 @@ resources:
   url: https://www.inference.org.uk/itprnn_lectures/
   edition_or_term: 2012 lecture series (16 recorded lectures with slides)
   access: free
-  use: Lectures 1-6 (introduction, entropy and data compression I-IV, noisy channels) and the lectures on error-correcting codes and inference; follow with the book exercises referenced in each lecture.
+  use: Lectures 1-9 (introduction, entropy and data compression I-IV, noisy channel coding I-III, and the noisy channel coding gem) and the following lectures on Bayesian inference; follow with the book exercises referenced in each lecture.
   why: The only complete public lecture series built around the primary text, by the author, with slides and snapshots; no formal graded assignments but the book exercises have solutions.
   verified: true
   course:
@@ -79,15 +79,15 @@ resources:
   role: secondary
   kind: course
   title: 'Stanford EE274 Data Compression: Theory and Applications'
-  by: Tsachy Weissman and teaching staff (Stanford)
+  by: Tsachy Weissman, Shubham Chandak and teaching staff (Stanford)
   url: https://stanforddatacompressionclass.github.io/Fall25/
-  edition_or_term: Fall 2025-26 (in progress); Fall 2023 lectures recorded on YouTube
+  edition_or_term: Fall 2025-26 (third offering); Fall 2023 lectures recorded on YouTube
   access: free
-  use: 'Lossless part: prefix-free codes, Kraft inequality and entropy, Huffman, AEP, arithmetic coding, ANS/rANS, conditional entropy and context models; do the homework with the Stanford Compression Library (SCL) and the demos linked from each lecture week; lossy-compression and ML-compression weeks are optional.'
+  use: 'Lossless part: prefix-free codes, Kraft inequality and entropy, Huffman, AEP, arithmetic coding, ANS/rANS, conditional entropy and context models; do the homework with the Stanford Compression Library (SCL) and the demos linked from each lecture; the lossy-compression and ML-compression parts are optional.'
   why: 'Hidden gem: the practical counterpart to coding theorems: you implement entropy coders and measure them against entropy; public notes, slides, YouTube lectures and homework with solutions; includes compression-and-ML connections.'
   verified: true
   course:
-    latest_term: Fall 2025-26 (third offering; lecture schedule runs through Week 9 at time of check; recorded lectures not stated public for this run)
+    latest_term: Fall 2025-26 (third offering, the newest found; recorded lectures not stated public for this run)
     latest_url: https://stanforddatacompressionclass.github.io/Fall25/
     videos: unknown
     public_videos_term: Fall 2023 (YouTube playlist)
@@ -102,7 +102,7 @@ resources:
   url: https://colah.github.io/posts/2015-09-Visual-Information/
   edition_or_term: September 2015 blog post
   access: free
-  use: 'Read in one sitting before the first MacKay lectures: entropy as code length, cross-entropy, KL divergence, mutual information and joint entropy.'
+  use: 'Read before the first MacKay lectures: entropy as code length, cross-entropy, KL divergence, mutual information and joint entropy.'
   why: Visual intuition that links entropy, cross-entropy loss and KL divergence for ML readers.
   verified: true
 - id: shannon-1948
@@ -122,7 +122,7 @@ considered:
   reason: Strong first course with public notes and readings, but recordings are on Canvas (enrolled-only) and the pages could not be opened from the research environment.
 - title: 'MIT 6.7480 Information Theory: From Coding to Learning (Fall 2025, Polyanskiy)'
   url: https://people.lids.mit.edu/yp/homepage/6_7480.html
-  reason: Newest MIT course (Mon/Wed, textbook shared on Canvas); graduate-level and no public videos; the Polyanskiy-Wu book is kept as a secondary.
+  reason: Newest MIT course (textbook shared on Canvas); graduate-level and no public videos; the Polyanskiy-Wu book is kept as a secondary.
 - title: MIT 6.441 Information Theory (Spring 2016, Polyanskiy)
   url: https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/
   reason: OCW lecture notes (the draft of the Polyanskiy-Wu book); no lecture videos; advanced.
@@ -135,7 +135,7 @@ considered:
 - title: 'Probabilistic Machine Learning: An Introduction (Murphy), Chapter 5 Information Theory'
   url: https://probml.github.io/pml-book/book1.html
   reason: Compact ML-oriented chapter and reference; not a course.
-notes: 'D2L 2nd ed. ch. 37 is the primary text since 2026-11-28 (proof-based, ML-oriented, current). MacKay''s 2012 Cambridge lectures stay as the primary course, with his book as the secondary text for channel coding, error-correcting codes and the inference side, all free with videos and exercises. Cover & Thomas stays as the rigorous reference and Polyanskiy-Wu as the modern theory-path text. EE274 is the practical compression course (implementations of Huffman, arithmetic coding and ANS) and has public notes/homework even though the newest run has no confirmed public video. The node scope also includes channel coding; MacKay covers noisy-channel coding and error-correcting codes in Part I and II; D2L only states the channel coding theorem. 2026-11-28: D2L 2nd edition (version 2026.11.26) adopted after a section-by-section review. It was reviewed right after its release, before any reader errata existed, and the author says AI agents helped revise it; spot checks found no substantive errors.'
+notes: 'D2L 2nd ed. ch. 37 is the primary text since 2026-11-28 (proof-based, ML-oriented, current). MacKay''s 2012 Cambridge lectures stay as the primary course, with his book as the secondary text for channel coding, error-correcting codes and the inference side, all free with videos and exercises. Cover & Thomas stays as the rigorous reference and Polyanskiy-Wu as the modern theory-path text. EE274 is the practical compression course (implementations of Huffman, arithmetic coding and ANS) and has public notes/homework even though the newest run has no confirmed public video. The node scope also includes channel coding; MacKay covers noisy-channel coding and error-correcting codes in Parts II and III; D2L only states the channel coding theorem. 2026-11-28: D2L 2nd edition (version 2026.11.26) adopted after a section-by-section review. It was reviewed right after its release, before any reader errata existed, and the author says AI agents helped revise it; spot checks found no substantive errors.'
 split_proposal: null
 prereq_changes: null
 open_questions:

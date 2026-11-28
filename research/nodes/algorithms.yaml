@@ -68,13 +68,13 @@ resources:
   title: Algorithms, Part I (Princeton, Coursera; Java)
   by: Kevin Wayne, Robert Sedgewick
   url: https://www.coursera.org/learn/algorithms-part1
-  edition_or_term: Self-paced Coursera course
+  edition_or_term: On-demand Coursera course
   access: account-required
   use: 'Optional, after CSES / USACO Guide / AtCoder DP (the main practice). Java only. Programming assignments only: Percolation (union-find), Deques and Randomized Queues, Collinear Points (sorting), 8 Puzzle (priority queue and A*), Kd-Trees. Part II assignments (WordNet, Seam Carving, Baseball Elimination, Boggle, Burrows-Wheeler) cover graphs, shortest paths, flow and strings if wanted.'
   why: 'Autograded, performance-scored programming assignments that check implementations meet stated time and memory bounds. Weakest practice item for a Python-first learner: assignments must be written in Java, a Coursera account is required, and free audit rights to videos and graded assignments were not checked. Percolation and Deques overlap the data-structures node.'
   verified: true
   course:
-    latest_term: Self-paced (no fixed term)
+    latest_term: On-demand (no fixed term)
     latest_url: https://www.coursera.org/learn/algorithms-part1
     videos: unknown
     assignments: partial
@@ -142,12 +142,12 @@ considered:
 - title: Algorithmica (Sergey Slotin), Algorithms for Modern Hardware
   url: https://en.algorithmica.org/hpc/
   reason: Hidden gem on real performance of sorting/search/hashing, but belongs to performance-engineering; recommended after this node.
-notes: 'Primary pairing is CLRS + MIT 6.006 (Spring 2020 videos). 6.006 spends about a third on data structures, so there is overlap with the data-structures node: consider letting that node own AVL/heaps/hashing and cutting 6.006 lectures 2-8 here if the owner wants a stricter split. The 6.1210 renumbering and Spring 2026 term exist but no public recordings or OCW refresh were found. Practice sets are ordered CSES then USACO then AtCoder DP. MIT Press blocks automated fetches (403), so the CLRS URL was not opened by me.'
+notes: 'Primary pairing is CLRS + MIT 6.006 (Spring 2020 videos). 6.006 devotes about a third of its lectures to data structures, so there is overlap with the data-structures node: consider letting that node own AVL/heaps/hashing and cutting 6.006 lectures 2-8 here if the owner wants a stricter split. The 6.1210 renumbering and Spring 2026 term exist but no public recordings or OCW refresh were found. Practice sets are ordered CSES then USACO then AtCoder DP. MIT Press blocks automated fetches (403), so the CLRS URL was not opened by me.'
 split_proposal: null
 prereq_changes: null
 open_questions:
 - CLRS MIT Press page returns 403 to bots; URL taken from a search result and not opened.
-- CLRS chapter numbers given from memory of the 4th edition; not checked against the table of contents.
+- CLRS chapter numbers spot-checked against the MIT Press 4th-edition transition guide (chapters 15-17, 25, 27, 29, 34); the rest not checked against the full table of contents.
 - Whether MIT 6.1210 Spring 2026 recordings or a public course site exist (none found).
 - 'Coursera Algorithms Part I: current video access and whether graded assignments require a paid enrollment.'
 last_verified: 2026-11-18

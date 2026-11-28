@@ -49,7 +49,7 @@ resources:
   edition_or_term: MIT Press 2024; free author PDF (version dated May 26, 2025, about 470 pp.)
   access: free
   use: 'Ch. 9 (neural networks) and 12 (overparameterized models: implicit bias, double descent, lazy regime/NTK).'
-  why: 'Gap: modern, unified treatment including overparameterized models, double descent and bandits missing in S-S&B; rigorous and self-contained; free PDF from the author.'
+  why: 'Gap: modern, unified treatment including overparameterized models, double descent and bandits missing in classical texts such as S-S&B (learning-theory node); rigorous and self-contained; free PDF from the author.'
   verified: true
 - id: bmr-statistical-viewpoint
   role: reference
@@ -60,7 +60,7 @@ resources:
   edition_or_term: Acta Numerica 2021 (arXiv 2103.09177)
   access: free
   use: Read the sections on benign overfitting, implicit regularization and interpolation to see how the classical bounds are rethought for overparameterized models.
-  why: 'Gap: the 30-page survey that connects classical bounds to modern phenomena; a good capstone reading.'
+  why: 'Gap: the survey that connects classical bounds to modern phenomena; a good capstone reading.'
   verified: true
 considered: []
 notes: Created by splitting 'learning-theory' (owner decision B8, 2026-11-19); resources reused from the researched node.

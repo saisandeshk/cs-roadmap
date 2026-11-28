@@ -68,7 +68,7 @@ resources:
   url: https://overthewire.org/wargames/bandit/
   edition_or_term: Living wargame
   access: free
-  use: Levels 0-20 (ssh, file permissions, find/grep/sort/uniq, pipes, base64, cron, netcat); skip beyond 25 unless desired.
+  use: Levels 0-25 (ssh, file permissions, find/grep/sort/uniq, pipes, base64, cron, netcat); skip the later levels unless desired.
   why: Learn the shell by solving puzzles on a real remote Unix box; cements pipes, permissions and SSH.
   verified: true
 - id: make-cmake
@@ -79,7 +79,7 @@ resources:
   url: https://makefiletutorial.com/
   edition_or_term: Current
   access: free
-  use: 'Makefile tutorial: Getting started, Makefile syntax, targets, variables, automatic variables, implicit rules, pattern rules; then CMake tutorial (https://cmake.org/cmake/help/latest/guide/tutorial/index.html) first steps: basic starting point, adding a library, usage requirements, adding tests, installing.'
+  use: 'Makefile tutorial: Getting started, Makefile syntax, targets, variables, automatic variables, implicit rules, pattern rules; then the CMake tutorial (https://cmake.org/cmake/help/latest/guide/tutorial/index.html), steps Getting Started with CMake, CMake Language Fundamentals, In-Depth CMake Target Commands, In-Depth CMake Library Concepts, Testing and CTest, and Installation Commands and Concepts.'
   why: 'The build-systems scope item: Make for understanding dependency graphs and CMake as the practical cross-platform C/C++ build.'
   verified: true
 - id: debug-profile-tools
@@ -159,7 +159,7 @@ considered:
 - title: Linux Journey / The Art of Command Line (GitHub)
   url: https://linuxjourney.com/
   reason: Linux Journey now redirects to a vendor site; Art of Command Line is a cheat-sheet, not a course.
-notes: The Missing Semester has a 2026 refresh (IAP Jan 2026, nine lectures, YouTube playlist titled Missing Semester IAP 2026). Compared to the 2020 edition it dropped the separate security/cryptography/metaprogramming sessions and added packaging and shipping, agentic coding, code quality and Beyond the Code. It is short so I added TLCL as the primary text for depth on the shell, Pro Git for git depth, and tool-specific resources (Make/CMake, GDB/Valgrind/perf, Docker) that the course only samples. This node can be done in parallel with python-programming (hard prerequisites are empty); a first pass of lectures 1-5 is recommended in week 1.
+notes: The Missing Semester has a 2026 refresh (IAP Jan 2026, nine lectures, YouTube playlist titled Missing Semester IAP 2026). Compared to the 2020 edition it dropped the separate security/cryptography/metaprogramming sessions and added packaging and shipping, agentic coding, code quality and Beyond the Code. It is short so I added TLCL as the primary text for depth on the shell, Pro Git for git depth, and tool-specific resources (Make/CMake, GDB/Valgrind/perf, Docker) that the course only samples. This node can be done in parallel with python-programming (hard prerequisites are empty).
 split_proposal: null
 prereq_changes: null
 open_questions:

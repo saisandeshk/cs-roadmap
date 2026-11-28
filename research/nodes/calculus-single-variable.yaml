@@ -17,7 +17,7 @@ resources:
   edition_or_term: 'Volumes 1, 2, 3 (current web editions); Vol 3 page: https://openstax.org/details/books/calculus-volume-3'
   access: free
   use: Volume 1 (limits, derivatives and applications, integration basics) and Volume 2 (integration techniques, sequences and series, parametric/polar). Do the odd-numbered exercises (answers in the back).
-  why: The only free text that covers the whole scope (single variable through multiple integrals) at full textbook depth, with graded exercises and answers; pairs with the MIT lectures.
+  why: A free text that covers the whole scope (limits through sequences and series) at full textbook depth, with graded exercises and answers; pairs with the MIT lectures.
   verified: true
 - id: mit-18-01sc
   role: primary-course
@@ -46,7 +46,7 @@ resources:
   url: https://www.3blue1brown.com/topics/calculus
   edition_or_term: '2017-18 series (YouTube playlist: https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr)'
   access: free
-  use: Watch Chapters 1-4 (derivative paradox, derivative formulas via geometry, chain/product rule, exponentials) before 18.01 Unit 1, and the integral/Taylor series chapters before Units 3 and 5.
+  use: Watch the first five chapters (essence of calculus, the paradox of the derivative, derivative formulas through geometry, chain and product rule, exponentials) before 18.01 Unit 1, and the integral and Taylor series chapters before Units 3 and 5.
   why: Builds geometric intuition for derivatives, integrals and series; no practice problems, so it supplements rather than replaces the course.
   verified: true
 - id: pauls-notes

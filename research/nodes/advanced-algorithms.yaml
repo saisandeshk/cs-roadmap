@@ -49,8 +49,8 @@ resources:
   url: https://timroughgarden.org/w16/w16.html
   edition_or_term: Winter 2016 (20 lectures with videos and notes, exercise sets, 4 problem sets)
   access: free
-  use: 'Lectures 1-6 (max flow: Ford-Fulkerson, Edmonds-Karp, Dinic, push-relabel; min cut; bipartite matching and Hall; Hungarian algorithm), 7-10 (LP, duality, complementary slackness, minimax, simplex/ellipsoid), 11-14 (multiplicative weights, online algorithms). Do the weekly exercise sets and the four problem sets. Videos: YouTube playlist in the course block.'
-  why: 'Gap: the clearest public teaching of flows, matching and LP duality at the right level before Karger/Gupta, with problem sets and exercise sets public. Also feeds approximation-algorithms (lectures 15-18).'
+  use: 'Lectures 1-6 (max flow: Ford-Fulkerson, Edmonds-Karp, Dinic, push-relabel; min cut; bipartite matching and Hall; Hungarian algorithm), 7-10 (LP, duality, complementary slackness, minimax, simplex/ellipsoid), 11-14 (multiplicative weights, online algorithms). Do the exercise sets and the four problem sets. Videos: YouTube playlist in the course block.'
+  why: 'Gap: the clearest public teaching of flows, matching and LP duality at the right level before Karger/Gupta, with problem sets and exercise sets public. Also feeds approximation-algorithms (lectures 15-20).'
   verified: true
   course:
     latest_term: Winter 2016 (later Stanford versions taught by others; no public recordings located)
@@ -63,7 +63,7 @@ resources:
 - id: clrs-ref
   role: reference
   kind: book
-  title: 'Introduction to Algorithms, 4th edition: amortized analysis, flows, matching, LP, online'
+  title: 'Introduction to Algorithms, 4th edition: flows, matching, online algorithms, LP'
   by: Cormen, Leiserson, Rivest, Stein
   url: https://mitpress.mit.edu/9780262046305/introduction-to-algorithms/
   edition_or_term: 4th edition (2022)
@@ -110,6 +110,6 @@ prereq_changes: null
 open_questions:
 - 'Karger recordings for Fall 2022-2024 (6.5210): none located; only the Fall 2021 YouTube links were seen on the materials page and not individually opened.'
 - Whether Karger problem sets on nb.mit.edu are publicly accessible without MIT login.
-- CLRS MIT Press page 403 to bots; not opened, and chapter numbers are from memory of the 4th edition.
+- CLRS MIT Press page returns 403 to bots, so the URL was not opened; chapters 25 (matching), 27 (online algorithms) and 29 (linear programming) confirmed in the MIT Press 4th-edition transition guide, chapter 24 (maximum flow) not independently checked.
 - Demaine 6.851 Spring 2021 video access not checked.
 last_verified: 2026-11-18

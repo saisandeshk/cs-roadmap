@@ -20,7 +20,7 @@ resources:
   url: https://www.pearson.com/en-us/subject-catalog/p/algorithm-design/P200000003259/9780137546350
   edition_or_term: 1st edition (Pearson, 2005; current Pearson reissue)
   access: paid
-  use: 'Ch. 1 (stable matching), 4 (greedy: exchange arguments, interval scheduling, Dijkstra, MST, clustering), 5 (divide and conquer), 6 (DP: weighted intervals, knapsack, sequence alignment, shortest paths), 7 (network flow and applications: max-flow min-cut, bipartite matching, circulations), 8 (NP and computational intractability: reductions), 10-11 (extending limits: approximation and local search), 13 (randomized algorithms: contention resolution, min cut, hashing). Do roughly 3 exercises per chapter, including at least one ''design from scratch'' problem.'
+  use: 'Ch. 1 (stable matching), 4 (greedy: exchange arguments, interval scheduling, Dijkstra, MST, clustering), 5 (divide and conquer), 6 (DP: weighted intervals, knapsack, sequence alignment, shortest paths), 7 (network flow and applications: max-flow min-cut, bipartite matching, circulations), 8 (NP and computational intractability: reductions), 10-12 (extending the limits of tractability, approximation, local search), 13 (randomized algorithms: contention resolution, min cut, hashing). Do roughly 3 exercises per chapter, including at least one ''design from scratch'' problem.'
   why: 'The best text on the craft of design: each chapter is organized around a technique and proofs (exchange arguments, flow reductions, NP reductions) are taught, not just stated. Its exercises are widely used as the bar for algorithm-design courses.'
   verified: true
 - id: mit-6-046
@@ -109,17 +109,17 @@ resources:
   edition_or_term: 'Stanford Algorithms: Design and Analysis, Part 2 (YouTube playlist; same material as Coursera Algorithms Specialization parts 3-4)'
   access: free
   use: Greedy and scheduling, Huffman, MST, clustering, DP (knapsack, sequence alignment, optimal BST), NP-completeness, heuristics and local search; watch when a K&T chapter is unclear.
-  why: Clear, well-paced lectures on the greedy-proof and DP material for learners who need explanation beyond the MIT lectures.
+  why: Clear, well-organized lectures on the greedy-proof and DP material for learners who need explanation beyond the MIT lectures.
   verified: true
 - id: cses-flows-graphs
   role: practice
   kind: practice-site
-  title: 'CSES Problem Set: Graph Algorithms (flow and matching), Dynamic Programming, Advanced Techniques'
+  title: 'CSES Problem Set: Graph Algorithms (flow and matching), Dynamic Programming, Sorting and Searching'
   by: Antti Laaksonen (CSES)
   url: https://cses.fi/problemset/
   edition_or_term: Live problem set
   access: free
-  use: 'Flow and matching section of Graph Algorithms: Download Speed, Police Chase, School Dance, Distinct Routes; DP: Projects, Elevator Rides, Counting Tilings, Increasing Subsequence II; Advanced Techniques for binary-search-on-answer and greedy checks. Pair with cp-algorithms.com/graph/edmonds_karp.html as the implementation reference.'
+  use: 'Flow and matching section of Graph Algorithms: Download Speed, Police Chase, School Dance, Distinct Routes; DP: Projects, Elevator Rides, Counting Tilings, Increasing Subsequence II; Sorting and Searching (Factory Machines, Array Division) for binary-search-on-answer. Pair with cp-algorithms.com/graph/edmonds_karp.html as the implementation reference.'
   why: Actually coding max-flow and bipartite matching reductions (and getting them accepted on hidden tests) is the missing half of the flow chapter.
   verified: true
 - id: cp-algorithms-flow

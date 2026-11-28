@@ -19,7 +19,7 @@ resources:
   edition_or_term: Cambridge University Press 2009; free author draft (489 pp.) at the book site
   access: free
   use: Chapters on interactive proofs, complexity of counting, circuit lower bounds, derandomization (hardness vs randomness) and the PCP theorem; do the exercises with full proofs.
-  why: The standard graduate text, broad and correct, with free author drafts and teaching plans; matches the scope (hierarchy, PH, randomized classes, circuits, IP, PCP). The 'conceptual' alternative by Goldreich is more philosophical; Arora-Barak is the one lectures and problem sets assume.
+  why: The standard graduate text, broad and correct, with free author drafts and teaching plans; matches the scope (interactive proofs, PCP, circuit lower bounds, derandomization). The 'conceptual' alternative by Goldreich is more philosophical; Arora-Barak is the one lectures and problem sets assume.
   verified: true
 - id: odonnell-15-855
   role: primary-course

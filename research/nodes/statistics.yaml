@@ -64,9 +64,9 @@ resources:
   title: Statistical Rethinking (book and lecture series)
   by: Richard McElreath
   url: https://xcelab.net/rm/
-  edition_or_term: '2nd edition (CRC); newest course run: Rethinking 2024 (https://github.com/rmcelreath/stat_rethinking_2024), whose README links its lectures to the 2023 recordings playlist https://www.youtube.com/playlist?list=PLDcUM9US4XdPz-KxHM4XHt7uUVGWWVSus; 3rd edition announced, not yet published'
+  edition_or_term: '2nd edition (CRC); newest course run: Rethinking 2026 (https://github.com/rmcelreath/stat_rethinking_2026; public YouTube playlist https://www.youtube.com/playlist?list=PLDcUM9US4XdNOlqSyhe38US8mFgmqzI14, with Beginner and Experienced sections); the 2023 lecture recordings remain at https://www.youtube.com/playlist?list=PLDcUM9US4XdPz-KxHM4XHt7uUVGWWVSus; 3rd edition in preparation, not yet published'
   access: mixed
-  use: Lectures 1-3 only (Bayesian updating, linear models) as a Bayesian preview; the full course is the bayesian-inference node.
+  use: 'Lectures 1-3 of the Beginner section (Introduction, Garden of Forking Data, Geocentric Models: Bayesian updating, linear models) as a Bayesian preview; the full course is the bayesian-inference node.'
   why: Hidden-gem treatment of Bayesian data analysis and causal reasoning as engineering practice; fills the applied-Bayes gap beyond the theory in 18.650/AoS.
   verified: true
 - id: think-stats
@@ -109,6 +109,4 @@ split_proposal: null
 prereq_changes: null
 open_questions:
 - Latest public MIT 18.650 run after Fall 2016 not found.
-- Statistical Rethinking 2025 or 2026 lecture series not confirmed; xcelab.net lists Rethinking2024 as most recent.
-- Casella-Berger was considered but not given a URL (not opened).
 last_verified: 2026-11-18

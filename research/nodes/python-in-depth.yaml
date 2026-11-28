@@ -17,9 +17,9 @@ resources:
   title: Fluent Python, 2nd edition
   by: Luciano Ramalho
   url: https://www.fluentpython.com/
-  edition_or_term: 2nd edition (O Reilly, 2022; Python 3.10); no 3rd edition found as of 2026-11
+  edition_or_term: 2nd edition (O'Reilly, 2022; Python 3.10); no 3rd edition found as of 2026-11
   access: paid
-  use: 'Part I Data structures and the data model (ch. 1-6); Part II Functions as objects, type hints, decorators and closures (ch. 7-10); Part III Classes and protocols (ch. 11-17, incl. descriptors in 23); Part V Control flow: iterators/generators/async (ch. 17-21). Skip metaprogramming (ch. 22-24) on first pass.'
+  use: 'Part I Data structures and the data model (ch. 1-6); Part II Functions as objects, type hints, decorators and closures (ch. 7-10); Part III Classes and protocols (ch. 11-16); Part IV Control flow: iterators/generators, concurrency models and async (ch. 17-21). Skip Part V metaprogramming (ch. 22-24, including descriptors in ch. 23) on first pass.'
   why: The best book on the Python data model, iterators/generators, decorators, typing and asyncio; the companion site has free extra content. Targets 3.10, so cross-check newer features against the 3.14/3.15 What is New pages.
   verified: true
 - id: effective-python-3e
@@ -94,9 +94,9 @@ resources:
   title: Architecture Patterns with Python (Cosmic Python)
   by: Harry Percival, Bob Gregory
   url: https://www.cosmicpython.com/book/preface.html
-  edition_or_term: O Reilly 2020, free online
+  edition_or_term: O'Reilly 2020, free online
   access: free
-  use: Parts I (domain model, repository, service layer, unit of work) and the TDD-high-gear-low-gear chapter; skip the event-driven part until needed.
+  use: 'Part I (ch. 1-7: domain model, repository, service layer, TDD in high gear and low gear, unit of work, aggregates); skip Part II (event-driven architecture) until needed.'
   why: Shows idiomatic production Python structure (dependency inversion, testable layering) that connects python-in-depth to software-construction.
   verified: true
 - id: pycon-talks
@@ -118,7 +118,7 @@ resources:
   url: https://dabeaz-course.github.io/practical-python/
   edition_or_term: Course notes (Python 3 era, not updated for 3.12+)
   access: free
-  use: 'Sections 2 (Working with data), 3 (Program organization: functions, modules, error checking, closures) and 7 (Advanced topics: variable arguments, decorators, generators) exercises with the provided Data files.'
+  use: 'Exercises from Sections 2 (Working with data), 3 (Program organization: functions, modules, error checking), 6 (Generators) and 7 (Advanced topics: variable arguments, closures, decorators), with the provided Data files.'
   why: Exercise-heavy, no fluff; practice for iterators, generators and decorators before or alongside Fluent Python.
   verified: true
 considered:
@@ -148,5 +148,5 @@ split_proposal: null
 prereq_changes: null
 open_questions:
 - 'No primary-course for this node: no 2026 university course with public videos found that covers advanced Python.'
-- Could not confirm an O Reilly or publisher page for Fluent Python 2e via curl (403); used the author companion site, and web search confirmed the 2022 2nd edition is current.
+- Could not confirm an O'Reilly or publisher page for Fluent Python 2e via curl (403); used the author companion site, and web search confirmed the 2022 2nd edition is current.
 last_verified: '2026-11-19'

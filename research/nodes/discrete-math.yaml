@@ -16,7 +16,7 @@ resources:
   url: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
   edition_or_term: Free PDF, CC BY-SA (revision hosted with the 6.042 Spring 2018 materials; the 6.1200 course points to the same text)
   access: free
-  use: 'Follow the 6.1200 reading map: Ch 1-3 (proofs, predicates, sets), 4-5 (relations, induction), state machines, 9 (number theory), 10 and 12 (digraphs, graphs, matching, coloring), 14 (sums, asymptotics), 15 (counting), 17-20 (probability, conditioning, random variables, deviation bounds), 22 (recurrences). Do the chapter problems.'
+  use: 'Follow the 6.1200 reading map: Ch 1-3 (proofs, well-ordering, logical formulas), 4-5 (data types: sets, relations, functions; induction), 6 (state machines), 9 (number theory), 10 and 12 (digraphs, graphs, matching, coloring), 14 (sums, asymptotics), 15 (counting), 17-20 (probability, conditioning, random variables, deviation bounds), 22 (recurrences). Do the chapter problems.'
   why: 'The standard proof-first discrete math text for CS: it teaches how to write and check proofs while covering every topic in the scope; free, with a large bank of problems.'
   verified: true
 - id: mit-6-1200j
@@ -46,7 +46,7 @@ resources:
   url: https://www.eecs70.org/
   edition_or_term: Fall 2026
   access: free
-  use: Course notes n0-n23 (induction, modular arithmetic/RSA, polynomials and secret sharing, error-correcting codes, countability/computability, probability through Markov chains); the homework and discussion sets are listed separately as practice (cs70-hw).
+  use: Course notes n0-n27 (induction, modular arithmetic/RSA, polynomials and secret sharing, error-correcting codes, countability/computability, probability through Markov chains); the homework and discussion sets are listed separately as practice (cs70-hw).
   why: Second source with many solved problems and applications MCS lacks (polynomials over finite fields, secret sharing, error-correcting codes, stable matching); also bridges discrete math into probability and Markov chains.
   verified: true
   course:
@@ -92,13 +92,13 @@ resources:
 - id: cs70-hw
   role: practice
   kind: practice-site
-  title: CS 70 Fall 2026 homework 00-10 and discussion sheets 00-10 with solutions
+  title: CS 70 Fall 2026 homework 00-12 and discussion sheets 00-12 with solutions
   by: UC Berkeley CS 70 staff
   url: https://www.eecs70.org/assets/pdf/hw01.pdf
   edition_or_term: Fall 2026 (PDFs linked from https://www.eecs70.org/; solutions as hwNN-sol.pdf and disNN-sol.pdf)
   access: free
   use: 'For self-checking: after each 6.1200 unit, do the matching CS 70 homework/discussion problems (propositional logic and proofs, induction, stable matching, graphs, modular arithmetic and RSA, polynomials and codes, counting, discrete probability) and compare with the posted -sol PDFs.'
-  why: 'Fills the gap that 6.1200 OCW psets have no posted solutions: CS 70 posts solutions for homework 00-10 and discussions 00-10.'
+  why: 'Fills the gap that 6.1200 OCW psets have no posted solutions: CS 70 posts solutions for homework 00-12 and discussions 00-12.'
   verified: true
 - id: nng4
   role: practice

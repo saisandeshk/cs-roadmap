@@ -57,7 +57,7 @@ resources:
   title: The Matrix Calculus You Need For Deep Learning
   by: Terence Parr, Jeremy Howard
   url: https://explained.ai/matrix-calculus/
-  edition_or_term: arXiv 1802.01528 v2 (2018)
+  edition_or_term: arXiv 1802.01528 (2018)
   access: free
   use: Read sections on scalar derivative rules, gradients and Jacobians, element-wise operations, vector chain rule and the worked neuron/loss example before the MIT lectures if the notation is unfamiliar.
   why: Gentler on-ramp with explicit numerator-layout Jacobians written for deep-learning practitioners; MIT notes assume more math maturity.
@@ -144,7 +144,7 @@ considered:
 - title: MIT 18.02SC Multivariable Calculus Unit 2 (refresher)
   url: https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/pages/2.-partial-derivatives/
   reason: Prerequisite refresher already covered in the calculus node.
-notes: 'This is a short, high-leverage node. D2L 2nd ed. ch. 34 is the primary text since 2026-11-28 (ML-oriented, with autodiff built from scratch); the MIT course stays as the primary course, and its notes, which derive everything from ''derivative = linear operator'', cover matrix-function derivatives in more depth. Julia is used in the MIT psets; the same ideas can be done in Python with JAX/PyTorch, so the practice items are Python. The Spring 2026 run (18.063) is the newest I found: it has a course page (README, notes PDF link, two problem sets) but I could not confirm public video; public recordings are IAP 2023. The OCW 18.S096 IAP 2023 course page is the best complete public package (notes, videos, psets with solutions). 2026-11-28: D2L 2nd edition (version 2026.11.26) adopted after a section-by-section review. It was reviewed right after its release, before any reader errata existed, and the author says AI agents helped revise it; spot checks found no substantive errors.'
+notes: 'This is a short, high-leverage node. D2L 2nd ed. ch. 34 is the primary text since 2026-11-28 (ML-oriented, with autodiff built from scratch); the MIT course stays as the primary course, and its notes, which derive everything from ''derivative = linear operator'', cover matrix-function derivatives in more depth. Julia is used in the MIT psets; the same ideas can be done in Python with JAX/PyTorch, so the practice items are Python. The January 2026 run (18.063) is the newest I found: it has a course page (README, notes PDF link, two problem sets) but I could not confirm public video; public recordings are IAP 2023. The OCW 18.S096 IAP 2023 course page is the best complete public package (notes, videos, psets with solutions). 2026-11-28: D2L 2nd edition (version 2026.11.26) adopted after a section-by-section review. It was reviewed right after its release, before any reader errata existed, and the author says AI agents helped revise it; spot checks found no substantive errors.'
 split_proposal: null
 prereq_changes: null
 open_questions:

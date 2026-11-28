@@ -21,20 +21,20 @@ resources:
   access: free
   use: Chapters 2-5 (convex sets, convex functions, convex problems, duality/KKT) in full; Chapter 9 (unconstrained minimization, gradient and Newton methods); Chapter 10 only for equality-constrained Newton; Chapter 11 (interior point) as a later pass. Do the exercises plus the book's additional-exercises set.
   why: The standard text on convex optimization; clear modelling-first treatment (recognise and formulate convex problems) and the book all other courses reference.
-  verified: false
+  verified: true
 - id: ee364a
   role: primary-course
   kind: course
   title: Stanford EE364A Convex Optimization I
-  by: Stephen Boyd (with Babak Ayazifar in Winter 2025-26 per Stanford)
+  by: Stephen Boyd (Stanford); Summer 2025-26 run taught by Logan Bell and Nikhil Devanathan
   url: https://web.stanford.edu/class/ee364a/
-  edition_or_term: 'Winter 2025-26 (CGOE enrolled-only per course page via search); public lectures: 2023 YouTube playlist'
+  edition_or_term: 'Summer 2025-26 (newest run on the course page; lectures on CGOE, enrolled-only); public lectures: 2023 YouTube playlist'
   access: free
   use: Boyd's lectures matching book chapters 2-5 and 9-11 (convex sets/functions, problems, duality, algorithms); homework and slides from the course page; use after or alongside EE127 when you want the original treatment and more modelling examples.
-  why: The canonical convex optimization lecture series by the book's author; kept secondary only because the newest run is enrolled-only and the pages could not be opened from the research environment.
-  verified: false
+  why: The canonical convex optimization lecture series by the book's author; the newest run is enrolled-only, so use the 2023 public recordings with the current slides and book.
+  verified: true
   course:
-    latest_term: Winter 2025-26 (Stanford course page seen via search; says lectures on CGOE for enrolled students)
+    latest_term: Summer 2025-26 (course page opened 2026-11-28; lectures on CGOE for enrolled students)
     latest_url: https://web.stanford.edu/class/ee364a/
     videos: enrolled-only
     public_videos_term: 2023 (Stanford Online YouTube, Stephen Boyd)

@@ -31,7 +31,7 @@ resources:
   url: https://courses.grainger.illinois.edu/cs583/sp2026/
   edition_or_term: Spring 2026
   access: free
-  use: All lectures on the schedule (26+ lectures) (set cover and vertex cover by greedy/LP, knapsack PTAS/FPTAS, randomized rounding and alteration, load balancing, bin packing, unrelated machines, iterated rounding, k-center/facility location, primal-dual, local search, multiway cut, multicut, tree embeddings, sparsest cut, SDP, network design, Steiner forest); follow the chapter references into the working notes and W&S, do Homework 0-4 and the midterm.
+  use: All lectures on the schedule (28 lectures) (set cover and vertex cover by greedy/LP, knapsack PTAS/FPTAS, randomized rounding and alteration, load balancing, bin packing, unrelated machines, iterated rounding, k-center/facility location, primal-dual, local search, multiway cut, multicut, tree embeddings, sparsest cut, SDP, network design, Steiner forest); follow the chapter references into the working notes and W&S, do Homework 0-4 and the midterm.
   why: 'The most current (Spring 2026) public approximation-algorithms course: complete working notes PDF (361 pp.), Homework 0-4 and midterm posted, reading mapped to W&S and Vazirani. Lecture recordings exist only for Fall 2021 (linked from the page, media server blocks automated fetch), and hardness of approximation is only lightly covered, so add PCP material from Moshkovitz/Svensson or W&S ch. 16.'
   verified: true
   course:
@@ -61,7 +61,7 @@ resources:
   url: https://www.ics.uci.edu/~vazirani/book.pdf
   edition_or_term: Springer 2001 (author's free PDF)
   access: free
-  use: Ch. 1-2 (set cover, LP duality-based algorithms), 12-13 (rounding), 14-15 (LP rounding, primal-dual for covering, Steiner tree), 19 (multiway cut), 21-22 (sparsest cut, multicut), 26 (SDP), 29 (PCP and hardness; read intro only).
+  use: Ch. 1-3 (vertex cover, set cover, Steiner tree and TSP), 12-15 (LP duality, dual fitting, rounding and primal-dual for set cover), 19-20 (multiway cut, multicut), 21 (sparsest cut), 26 (SDP), 29 (hardness of approximation; read intro only).
   why: Second voice from the primal-dual originator; shorter; exercises differ from W&S. Older than W&S (no iterated rounding).
   verified: true
 - id: roughgarden-cs261-approx
@@ -73,18 +73,18 @@ resources:
   edition_or_term: Winter 2016 (20 lectures)
   access: free
   use: 'Lectures 15-20 only (with notes on timroughgarden.org/w16): greedy/local-search intro, TSP (MST and Christofides), LP rounding and approx, randomized approx, MAX CUT via SDP.'
-  why: 'Gap: friendliest on-ramp before diving into W&S and Chekuri''s notes; short and clear.'
+  why: 'Gap: friendliest on-ramp before diving into W&S and Chekuri''s notes; clear and concise.'
   verified: true
 - id: moshkovitz-pcp
   role: secondary
   kind: website
   title: Notes on Probabilistically Checkable Proofs and Hardness of Approximation
-  by: Dana Moshkovitz (MIT 6.895, Fall 2010; notes at UT Austin)
+  by: Dana Moshkovitz (notes for MIT 6.895, Fall 2010)
   url: https://people.csail.mit.edu/dmoshkov/courses/pcp-mit/index.html
   edition_or_term: Fall 2010 lecture notes
   access: free
   use: Sections 1 (approximation, hardness of approximation, PCP Theorem), 4-5 (linearity and low-degree testing, optionally), 9 (gap amplification proof), 12-13 (Fourier analysis, dictator testing, Unique Games Conjecture). Read 1 and 13 for the hardness-of-approximation view; the rest is optional.
-  why: 'Gap: the ''hardness of approximation'' half of the scope gets little time in course notes; these notes give a rigorous, readable route to PCP and optimal inapproximability.'
+  why: 'Gap: the ''hardness of approximation'' half of the scope gets little coverage in course notes; these notes give a rigorous, readable route to PCP and optimal inapproximability.'
   verified: true
 - id: svensson-approx13
   role: reference
@@ -153,5 +153,5 @@ prereq_changes: null
 open_questions:
 - Chekuri Fall 2021 lecture recordings on mediaspace.illinois.edu returned a bot-protection 403, so availability and public access were not confirmed.
 - Gupta's NYU Fall 2026 approximation course page could not be opened (403).
-- Chapter numbers in W&S and Vazirani given from the table of contents I read (W&S) or my recollection (Vazirani).
+- Chapter numbers in W&S given from the table of contents read earlier; Vazirani chapter numbers checked against the author's PDF table of contents.
 last_verified: 2026-11-18

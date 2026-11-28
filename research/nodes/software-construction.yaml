@@ -46,7 +46,7 @@ resources:
   title: Software Engineering at Google
   by: Titus Winters, Tom Manshreck, Hyrum Wright
   url: https://abseil.io/resources/swe-book
-  edition_or_term: O Reilly 2020; free online
+  edition_or_term: O'Reilly 2020; free online
   access: free
   use: Code Review chapter, Documentation, and the Testing chapters (Testing Overview, Unit Testing, Test Doubles, Larger Testing); optionally Version Control and Dependency Management.
   why: Brings team-scale code review, test design and maintainability economics that a course on single-person construction omits.
@@ -59,7 +59,7 @@ resources:
   url: https://web.stanford.edu/~ouster/cgi-bin/book.php
   edition_or_term: 2nd edition (Yaknyam Press, 2021)
   access: paid
-  use: 'Whole book (about 190 pages): deep modules, information hiding, comments as design, red flags,.'
+  use: 'Whole book (about 190 pages): deep modules, information hiding, comments as design, red flags.'
   why: Strongest short treatment of module and interface design (complexity management); complements 6.102 specs-and-ADT view with an industry-practitioner view.
   verified: true
 - id: debugging-book

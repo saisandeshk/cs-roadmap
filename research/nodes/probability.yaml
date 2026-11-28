@@ -48,7 +48,7 @@ resources:
   url: https://stat110.hsites.harvard.edu/strategic-practice-problems
   edition_or_term: Course site, per-lecture problem sets
   access: free
-  use: 'Solve the Strategic Practice set matching each lecture (week-by-week sets: counting, conditional probability, discrete RVs, continuous RVs, moments, joint distributions, inequalities and limit theorems, Markov chains) before reading the solutions; use homework sets as test items.'
+  use: 'Solve the Strategic Practice set matching each lecture (sets by topic: counting, conditional probability, discrete RVs, continuous RVs, moments, joint distributions, inequalities and limit theorems, Markov chains) before reading the solutions; use homework sets as test items.'
   why: 'The core drill material for the course: hard story problems with full solutions; probability is learned by solving, not watching.'
   verified: false
 - id: data140

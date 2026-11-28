@@ -20,7 +20,7 @@ resources:
   edition_or_term: Addison-Wesley 2015 (Go 1.5, pre-generics)
   access: paid
   use: Chapter 1 Tutorial, 2-5 (program structure through functions) quickly, 6 Methods, 7 Interfaces, 8 Goroutines and Channels, 9 Concurrency with Shared Variables, 10 Packages and the Go Tool, 11 Testing. Skip reflection (12) and low-level programming (13) on first pass; learn generics from the Tour.
-  why: 'Still the best-written Go book: its concurrency chapters (8-9) are exactly what MIT 6.5840-style labs need, the exercises are well chosen, and it was written by the Go team and Kernighan. Predates generics, so pair it with the Tour of Go.'
+  why: 'Still the best-written Go book: its concurrency chapters (8-9) are exactly what MIT 6.5840-style labs need, the exercises are well chosen, and it was written by Go team member Alan Donovan and Brian Kernighan. Predates generics, so pair it with the Tour of Go.'
   verified: true
 - id: tour-of-go
   role: secondary
@@ -30,7 +30,7 @@ resources:
   url: https://go.dev/tour/
   edition_or_term: Current (Go 1.27 era site)
   access: free
-  use: All modules (Basics, Methods and Interfaces, Generics, Concurrency); This is also the official Online Go tutorial that MIT 6.5840 requires before Lab 1.
+  use: All modules (Basics, Methods and Interfaces, Generics, Concurrency). It is also the official Online Go tutorial that the MIT 6.5840 schedule lists as preparation for lecture 2.
   why: Fast, interactive on-ramp that covers generics (missing from GOPL) and is the exact preparation MIT assigns.
   verified: true
 - id: go-concurrency-sources
@@ -63,7 +63,7 @@ resources:
   url: https://100go.co/
   edition_or_term: Manning 2022 (summary site free)
   access: mixed
-  use: 'On the free site read the sections Code and Project Organization, Error Management, Concurrency: Foundations, Concurrency: Practice and Testing; skip the standard-library and optimization sections on first pass.'
+  use: 'On the free site read the sections Code and Project Organization, Error Management, Concurrency: Foundations, Concurrency: Practice, and Testing; skip the Standard Library and Optimizations sections on first pass.'
   why: Catches the real-world traps (loop variable capture, goroutine leaks, context misuse, slice aliasing) that tutorials skip; hidden-gem checklist for distributed-systems code.
   verified: true
 - id: learn-go-tests

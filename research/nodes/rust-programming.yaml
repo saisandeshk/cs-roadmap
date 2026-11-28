@@ -79,10 +79,10 @@ resources:
   title: 'Effective Rust: 35 Specific Ways to Improve Your Rust Code'
   by: David Drysdale
   url: https://www.lurklurk.org/effective-rust/
-  edition_or_term: Online edition (O Reilly 2024)
+  edition_or_term: Online edition (O'Reilly 2024)
   access: free
-  use: Chapters 1 Types (Items 1-9), 2 Traits (Items 10-14), 3 Concepts (Items 15-17 on borrow checker, lifetimes, references) and 5 Tooling.
-  why: 'Item-based idiom guide for the second month: moves from syntax to design decisions (errors, newtype, builders).'
+  use: Chapters 1 Types (Items 1-9), 2 Traits (Items 10-13), 3 Concepts (Items 14-20, including lifetimes, the borrow checker and unsafe code) and 5 Tooling (Items 27-32).
+  why: Item-based idiom guide that moves from syntax to design decisions (errors, newtype, builders).
   verified: true
 - id: rustonomicon
   role: secondary
@@ -101,9 +101,9 @@ resources:
   title: Comprehensive Rust
   by: Google (Android team)
   url: https://google.github.io/comprehensive-rust/
-  edition_or_term: Living course (4-day format)
+  edition_or_term: Living course
   access: free
-  use: Rust Fundamentals days (1-3), then the Bare-metal Rust, Android/FFI and Concurrency days as the systems-programming add-on, doing every exercise.
+  use: Rust Fundamentals (the first four course days), then the Bare-metal Rust, Android/FFI and Concurrency days as the systems-programming add-on, doing every exercise.
   why: Systems-oriented, exercise-driven pass that covers bare-metal and C/C++ interop, which neither the Book nor ECE 1724 do.
   verified: true
   course:
@@ -139,7 +139,7 @@ resources:
   title: Rust Atomics and Locks
   by: Mara Bos
   url: https://mara.nl/atomics/
-  edition_or_term: O Reilly Jan 2023; free online
+  edition_or_term: O'Reilly Jan 2023; free online
   access: free
   use: Ch. 1-3 (basics, atomics, memory ordering) only as a pointer; the deep concurrency work belongs to the G4 OS/performance concurrency node.
   why: Included because fearless concurrency is in this node scope; the full book is G4 concurrency material.

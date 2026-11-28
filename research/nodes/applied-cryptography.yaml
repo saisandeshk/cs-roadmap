@@ -90,8 +90,8 @@ resources:
   kind: article
   title: Cryptographic Right Answers
   by: Latacora
-  url: https://www.latacora.com/blog/2018/04/03/cryptographic-right-answers/
-  edition_or_term: 2018 (site has since moved/updated)
+  url: https://www.latacora.com/blog/cryptographic-right-answers/
+  edition_or_term: April 2018 post (current canonical URL)
   access: free
   use: 'Use as a decision checklist: which AEAD, KDF, signature scheme, password hash, key exchange to pick; re-read after finishing the course.'
   why: Practitioner cheat-sheet that prevents the most common implementation mistakes; short.
@@ -104,7 +104,7 @@ resources:
   url: https://cryptopals.com/
   edition_or_term: 8 sets, 64 challenges
   access: free
-  use: 'Sets 1-4 (basics, block crypto: ECB/CBC attacks, padding oracle, block and stream crypto: CTR, MT19937, hash/MAC length extension) are the core; Set 5 (DH, RSA), Set 6 (RSA/DSA) next; Sets 7-8 are stretch.'
+  use: 'Sets 1-4 (Set 1 basics; Set 2 block crypto: ECB/CBC attacks; Set 3 block and stream crypto: padding oracle, CTR, MT19937; Set 4 stream crypto and randomness: CTR bit-flipping, SHA-1 keyed-MAC length extension) are the core; Set 5 (Diffie-Hellman and friends) and Set 6 (RSA and DSA) next; Set 7 (hashes) and Set 8 (abstract algebra) are stretch.'
   why: Specific, graded-by-doing exercises that teach why implementations break; the canonical crypto-attack training.
   verified: true
 - id: cryptohack
@@ -133,5 +133,5 @@ split_proposal: null
 prereq_changes: null
 open_questions:
 - Is Coursera 'Cryptography I' still free to audit? Not verified (page opens but access terms not checked).
-- Latacora URL redirected to a new path (latacora.com/blog/cryptographic-right-answers/); content may have been updated since 2018.
+- Latacora post is dated April 2018; content may have been updated since then (the old dated URL redirects to the current one).
 last_verified: 2026-11-18

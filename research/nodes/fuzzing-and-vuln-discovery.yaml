@@ -30,8 +30,8 @@ resources:
   url: https://cms.cispa.saarland/fuzzing25
   edition_or_term: WS 2025/26 (Oct 21 2025 - Feb 3 2026)
   access: account-required
-  use: Use the weekly topic list as a syllabus over the Fuzzing Book chapters; the Dec 16 lecture slides (Fuzzing with Constraints / Fandango) are public.
-  why: The only currently-taught university course built on the Fuzzing Book; provides the pacing and project structure. Recordings and assignments are not clearly public, so it is a syllabus aid rather than primary.
+  use: Use the topic list as a syllabus over the Fuzzing Book chapters; the Dec 16 lecture slides (Fuzzing with Constraints / Fandango) are public.
+  why: The only currently-taught university course built on the Fuzzing Book; provides the sequencing and project structure. Recordings and assignments are not clearly public, so it is a syllabus aid rather than primary.
   verified: true
   course:
     latest_term: WS 2025/26
@@ -141,7 +141,7 @@ considered:
   reason: Already in binary-exploitation; optional reading here.
 - title: Ringzer0 / DEF CON trainings (e.g. Fuzzing the Linux Kernel)
   url: https://ringzer0.training/
-  reason: Paid, time-boxed live training; not a stable learning resource.
+  reason: Paid live training; not a stable learning resource.
 notes: 'No primary-course: I found no currently taught fuzzing course with public recordings. The Fuzzing Book itself is the best text and the CISPA course follows it. Ground truth for learning is Fuzzing Book -> AFL++/libFuzzer docs and Trail of Bits handbook -> Fuzzing101. Static analysis is G11''s node.'
 split_proposal: null
 prereq_changes: null

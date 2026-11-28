@@ -21,7 +21,7 @@ resources:
   edition_or_term: Cambridge University Press 2009; free author draft (489 pp.) at the book site
   access: free
   use: Chapters on the computational model, NP and NP-completeness, diagonalization (hierarchy theorems), space complexity, the polynomial hierarchy and alternations, Boolean circuits and randomized computation; interactive proofs, counting, lower bounds, derandomization and PCP are in advanced-complexity. Follow O'Donnell's lecture-by-lecture reading list and do the end-of-chapter exercises with full proofs.
-  why: The standard graduate text, broad and correct, with free author drafts and teaching plans; matches the scope (hierarchy, PH, randomized classes, circuits, IP, PCP). The 'conceptual' alternative by Goldreich is more philosophical; Arora-Barak is the one lectures and problem sets assume.
+  why: The standard graduate text, broad and correct, with free author drafts and teaching plans; matches the scope (hierarchy, PH, randomized classes, circuits). The 'conceptual' alternative by Goldreich is more philosophical; Arora-Barak is the one lectures and problem sets assume.
   verified: true
 - id: odonnell-15-855
   role: primary-course
@@ -108,7 +108,7 @@ considered:
 - title: MIT 6.5400 / 18.404J Theory of Computation (Sipser)
   url: https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/
   reason: Covers the prerequisite level; second half touches space and intractability; belongs to theory-of-computation.
-notes: Arora-Barak plus O'Donnell's Fall 2017 videos is the canonical self-study route. Freshest public material is Cornell CS 6810 (Spring 2026, notes only). Derandomization/hardness vs randomness and circuit lower bounds are the deepest parts; Estimates exclude quantum complexity, which lives in quantum-computing.
+notes: Arora-Barak plus O'Donnell's Fall 2017 videos is the canonical self-study route. Freshest public material is Cornell CS 6810 (Spring 2026, notes only). Derandomization/hardness vs randomness and circuit lower bounds are the deepest parts; This node excludes quantum complexity, which lives in quantum-computing.
 split_proposal: null
 prereq_changes: null
 open_questions:

@@ -21,8 +21,8 @@ resources:
   url: https://www.cambridge.org/core/books/understanding-machine-learning/3059695661405D25673058E43C8BE2A6
   edition_or_term: Cambridge University Press 2014; free author PDF (huji.ac.il/~shais/UnderstandingMachineLearning; the site was blocked from this environment)
   access: mixed
-  use: 'Part I: ch. 2-6 (PAC, agnostic PAC, uniform convergence, bias-complexity, VC dimension), 7-8 (non-uniform learnability, runtime); Part II: ch. 9 (linear predictors), 12-14 (convex learning, regularization and stability, SGD), 16 (kernels); Part III: ch. 21 (online learning), 26 (Rademacher complexity), 27 (covering numbers), 31 (PAC-Bayes); optionally 28 (proof of fundamental theorem). Exercises: at least 4 per chapter read; in particular prove unaided the sample complexity of finite hypothesis classes (ch. 2-4), the VC dimension of halfspaces and axis-aligned rectangles (ch. 6), the Rademacher bound for bounded-norm linear predictors (ch. 26) and the regret bound for online gradient descent (ch. 21). Chapter numbers are from memory of the printed edition and were not checked against the table of contents.'
-  why: The standard rigorous introduction that matches the scope (PAC, VC, Rademacher, online); written as a book with exercises; free PDF from the authors. Does not cover overparameterized/deep generalization, hence Bach and Telgarsky below.
+  use: 'Part I: ch. 2-6 (PAC, agnostic PAC, uniform convergence, bias-complexity, VC dimension), 7-8 (non-uniform learnability, runtime); Part II: ch. 9 (linear predictors), 12-14 (convex learning, regularization and stability, SGD), 16 (kernels); Part III: ch. 21 (online learning); Part IV: ch. 26 (Rademacher complexity), 27 (covering numbers), 31 (PAC-Bayes), optionally 28 (proof of the fundamental theorem). Exercises: at least 4 per chapter read; in particular prove unaided the sample complexity of finite hypothesis classes (ch. 2-4), the VC dimension of halfspaces and axis-aligned rectangles (ch. 6), the Rademacher bound for bounded-norm linear predictors (ch. 26) and the regret bound for online gradient descent (ch. 21).'
+  why: The standard rigorous introduction that matches the scope (PAC, VC, Rademacher, online); written as a book with exercises; free PDF from the authors. Does not cover overparameterized/deep generalization, hence Bach below and the deep-learning-theory node (Telgarsky).
   verified: true
 - id: cs229m
   role: primary-course
@@ -70,9 +70,9 @@ resources:
   title: Introduction to Online Convex Optimization
   by: Elad Hazan
   url: https://arxiv.org/abs/1909.05207
-  edition_or_term: 2nd edition (arXiv v5+; MIT Press 2022)
+  edition_or_term: 2nd edition (MIT Press 2022); free arXiv version v3 (August 2023)
   access: free
-  use: Ch. 1-4 (online learning basics, online gradient descent, regret minimization, strong convexity), 5 (regularization/FTRL), 6 (bandit convex optimization) for the online-learning unit; optional later chapters on boosting and game theory.
+  use: Ch. 1 (online learning and regret), 2 (convex optimization basics, strong convexity), 3 (online gradient descent), 4 (second-order methods), 5 (regularization/FTRL), 6 (bandit convex optimization) for the online-learning unit; optional later chapters on games and duality (8) and boosting (11).
   why: 'Gap: the online learning portion of the scope gets only a chapter in S-S&B; Hazan is the compact standard reference for regret analysis, FTRL and mirror descent ideas.'
   verified: true
 - id: vershynin-hdp
@@ -99,13 +99,10 @@ considered:
 - title: Wainwright, High-Dimensional Statistics
   url: https://www.cambridge.org/core/books/highdimensional-statistics/8A91ECEEC38F46DAB53E9FF8757C7A4E
   reason: Gold standard for non-asymptotic statistics; advanced; URL from memory not opened.
-- title: Mohri et al. course materials / Mohri slides
-  url: https://cs.nyu.edu/~mohri/mlbook/
-  reason: Used as secondary text.
 - title: Statistical Learning Theory and Sequential Prediction (Rakhlin, Sridharan notes)
   url: https://www.mit.edu/~rakhlin/courses/
   reason: Excellent for online and sequential complexities; URL not opened.
-notes: 'Free author PDF of S-S&B (unverified, site blocked from this environment): https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf. Primary pairing: Shalev-Shwartz & Ben-David for classical PAC/VC/Rademacher/online, with CS229M (2021 videos and 2022 notes) as the course and Bach plus Telgarsky as the modern/deep-learning extension. The newest public lecture recordings I confirmed are Fall 2021 (CS229M); KAIST EE531 Spring 2026 playlist exists but has only 17 videos (per review R1), so it is not a primary-course candidate. Scope''s ''generalization theory for deep learning'' has no single text: use Bach ch. 12, Telgarsky and the Bartlett-Montanari-Rakhlin survey.'
+notes: 'Free author PDF of S-S&B (unverified, site blocked from this environment): https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf. Primary pairing: Shalev-Shwartz & Ben-David for classical PAC/VC/Rademacher/online, with CS229M (2021 videos and 2022 notes) as the course and Bach plus the deep-learning-theory node (Telgarsky) as the modern/deep-learning extension. The newest public lecture recordings I confirmed are Fall 2021 (CS229M); KAIST EE531 Spring 2026 playlist exists but has only 17 videos (per review R1), so it is not a primary-course candidate. Scope''s ''generalization theory for deep learning'' has no single text: use Bach ch. 12 and the deep-learning-theory node (Telgarsky notes, Bartlett-Montanari-Rakhlin survey).'
 split_proposal: null
 prereq_changes: null
 open_questions:
@@ -113,5 +110,5 @@ open_questions:
 - Whether STATS214/CS229M has 2025 or 2026 offerings with public notes or videos.
 - CS229M assignments availability (not found on the public page).
 - KAIST EE531 Spring 2026 playlist contents not reviewed.
-- S-S&B chapter numbers from memory.
+- 'S-S&B chapter numbers: 21 (online learning) and 26-28 (Rademacher complexities, covering numbers, fundamental theorem) confirmed against a library table of contents; the rest (e.g. 31 PAC-Bayes) are from memory.'
 last_verified: 2026-11-18

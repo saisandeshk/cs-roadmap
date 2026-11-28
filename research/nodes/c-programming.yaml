@@ -19,7 +19,7 @@ resources:
   edition_or_term: 2nd edition (2008; covers C89 and C99)
   access: paid
   use: 'Chapters 1-20 in order: the core language (ch. 1-13, from C fundamentals and expressions through arrays, functions, program organization, pointers, pointers and arrays, and strings), then the advanced features (ch. 14-20: the preprocessor, writing large programs, structures/unions/enumerations, advanced uses of pointers, declarations, program design, low-level programming). Do the exercises and programming projects at the end of each chapter. Use the standard-library chapters (21-27) as needed.'
-  why: 'The clearest book for learning C: every concept is explained, shown in a short program and practised in end-of-chapter exercises and projects, at a pace that suits a Python-first learner. Its pointer, array and string chapters are the best available. It stops at C99, so Modern C covers the newer standards.'
+  why: 'The clearest book for learning C: every concept is explained, shown in a short program and practised in end-of-chapter exercises and projects, in a progression that suits a Python-first learner. Its pointer, array and string chapters are the best available. It stops at C99, so Modern C covers the newer standards.'
   verified: true
 - id: modern-c
   role: secondary
@@ -40,14 +40,14 @@ resources:
   url: https://cs107.stanford.edu/
   edition_or_term: Autumn 2026
   access: free
-  use: Lectures 1-12 (Unix and C, bits and bytes, C strings, pointers, stack and heap, generics/void*, function pointers) and the C assignments assign0-assign4; lectures 13-25 (x86-64, heap allocator, security) overlap the computer-systems node and can be deferred. Pair with labs 1-4.
+  use: Lectures 1-12 (Unix and C, bits and bytes, C strings, pointers, stack and heap, generics/void*, function pointers) and the C assignments assign0-assign4; lectures 13-25 (x86-64, security, heap allocator, optimization) overlap the computer-systems node and can be deferred. Pair with labs 1-4.
   why: The best-designed C-and-memory course with fully public lecture slides, labs, quizzes, assignment specs and GDB/Valgrind guides; its pointer/void* assignments are the standard hands-on C workout.
   verified: true
   course:
     latest_term: Autumn 2026
     latest_url: https://cs107.stanford.edu/
     videos: enrolled-only
-    public_videos_term: 'No public recordings of the current course (Canvas only). Stanford Engineering Everywhere hosts CS107 Programming Paradigms (Jerry Cain, 2008, 27 lectures, public): an older syllabus of the same course (C/C++ memory, assembly, concurrency, Scheme, Python) that assumes C++; see see-cs107.'
+    public_videos_term: 'No public recordings of the current course (Canvas only). Stanford Engineering Everywhere hosts CS107 Programming Paradigms (Jerry Cain, 2008, 27 lectures, public): an older syllabus of the same course (C/C++ memory, assembly, concurrency, Scheme, Python) that assumes C++; see the see-cs107 resource.'
     assignments: partial
     assignments_url: https://cs107.stanford.edu/assign1/
     public_videos_url: https://see.stanford.edu/Course/CS107
@@ -143,7 +143,7 @@ considered:
 - title: CS50x 2026 weeks 1-5 (C)
   url: https://cs50.harvard.edu/x/
   reason: Public videos but covers C as a quick first language; too light on pointers and UB for this node (good teaser only).
-- title: CMU 15-213 / CS:APP (Bryant and OHallaron)
+- title: CMU 15-213 / CS:APP (Bryant and O'Hallaron)
   url: https://www.cs.cmu.edu/~213/
   reason: Better placed in G4 computer-systems; C is taught only as a means there.
 - title: MIT 6.S096 Effective Programming in C and C++ (IAP 2014)
@@ -158,10 +158,10 @@ considered:
 - title: Beej Guide to Network Programming
   url: https://beej.us/guide/bgnet/
   reason: Great but belongs to networking node (G4/G10).
-notes: 'Owner decision (2026-11-19): King is the primary text because it teaches C best (explain, show, practise, with projects in every chapter); Modern C is secondary for C11-C23 and precise semantics. Reading order for a Python-first learner: optionally Dive into Systems ch. 1 or Beej for orientation, then King ch. 1-20 alongside CS107 lectures 1-12 and assign0-assign4 (bits, strings, heap, generics), then Modern C. CS107 videos are enrolled-only (Canvas), but slides, handouts, quizzes, labs and assignment specs are public; assignment starter code and sanitycheck require Stanford myth machines, hence assignments=partial, so use the Exercism, kilo and Build Your Own Lisp projects for autograded practice. CS107 lectures 13-25 (x86-64, heap allocator, optimization) belong to computer-systems. Compile everything with -Wall -Wextra and sanitizers from day one.'
+notes: 'Owner decision (2026-11-19): King is the primary text because it teaches C best (explain, show, practise, with projects in every chapter); Modern C is secondary for C11-C23 and precise semantics. Reading order for a Python-first learner: optionally Dive into Systems ch. 1 or Beej for orientation, then King ch. 1-20 alongside CS107 lectures 1-12 and assign0-assign4 (bits, strings, heap, generics), then Modern C. CS107 videos are enrolled-only (Canvas), but slides, handouts, quizzes, labs and assignment specs are public; assignment starter code and sanitycheck require Stanford myth machines, hence assignments=partial, so use the Exercism, kilo and Build Your Own Lisp projects for autograded practice. CS107 lectures 13-25 (x86-64, heap allocator, optimization) belong to computer-systems. Compile everything with -Wall -Wextra and sanitizers from the start.'
 split_proposal: null
 prereq_changes: null
 open_questions:
-- Public lecture videos for any CS 107 run could not be confirmed; Stanford Canvas only.
+- Public lecture videos for any recent CS 107 run (after the 2008 Stanford Engineering Everywhere recordings) could not be confirmed; Stanford Canvas only.
 - Beej guide self-labels as beta-quality; fine for an on-ramp but should not be cited as authoritative.
 last_verified: '2026-11-19'

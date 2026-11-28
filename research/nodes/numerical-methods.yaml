@@ -34,7 +34,7 @@ resources:
   url: https://www.cs.utexas.edu/~flame/laff/alaff/ALAFF.html
   edition_or_term: Online book with embedded videos (PreTeXt; front matter https://www.cs.utexas.edu/~flame/laff/alaff/frontmatter.html); also the UTAustinX edX MOOC
   access: free
-  use: Chapters (weeks) 1-4 (norms and condition numbers, SVD, Gram-Schmidt and Householder QR, linear least squares via normal equations/QR/SVD), 5-6 (LU with pivoting, Cholesky, floating-point arithmetic and error analysis of dot products and linear solves), 7-8 (sparse direct and iterative solvers, descent methods and conjugate gradient), 9-11 (power method, QR algorithm, computing the SVD); 12 (high performance) optional for the mlsys path. Watch each unit's videos and do the homeworks (answers in Appendix E) and MATLAB programming exercises (portable to NumPy).
+  use: Chapters 1-4 (norms and condition numbers, SVD, Gram-Schmidt and Householder QR, linear least squares via normal equations/QR/SVD), 5-6 (LU with pivoting, Cholesky, floating-point arithmetic and error analysis of dot products and linear solves), 7-8 (sparse direct and iterative solvers, descent methods and conjugate gradient), 9-11 (power method, QR algorithm, computing the SVD); 12 (high performance) optional for the mlsys path. Watch each unit's videos and do the homeworks (answers in Appendix E) and MATLAB programming exercises (portable to NumPy).
   why: 'Video-bearing course for the numerical-linear-algebra core: every unit has embedded YouTube videos, homeworks with answers and programming activities, and it covers conditioning, floating point and backward error analysis explicitly. It does not cover ODE solvers: use FNC chapter 6 (Initial-value problems for ODEs) for that part of the scope.'
   verified: true
   course:
@@ -53,11 +53,11 @@ resources:
   url: https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/
   edition_or_term: 'Spring 2019 (OCW); newest run: Fall 2025 (Shi Chen, mitmath/18335)'
   access: free
-  use: Weekly lecture notes and summaries on floating-point summation and backward stability, norms and condition numbers, SVD, QR/Householder, LU and Cholesky, eigensolvers, Krylov methods (Arnoldi, GMRES, CG), plus the optimization, adjoint, quadrature and FFT lectures; problem sets are the practice item 18335-psets.
+  use: Lecture notes and summaries on floating-point summation and backward stability, norms and condition numbers, SVD, QR/Householder, LU and Cholesky, eigensolvers, Krylov methods (Arnoldi, GMRES, CG), plus the optimization, adjoint, quadrature and FFT lectures; problem sets are the practice item 18335-psets.
   why: Graduate-level rigor (backward error analysis, Krylov convergence) beyond ALAFF and the course built on Trefethen-Bau; no public lecture video (OCW Spring 2019 has notes, psets and exams only). ODEs get a single lecture (lecture 6, a handout on modern ODE solver software, no problem set), so FNC chapter 6 remains the ODE source.
   verified: true
   course:
-    latest_term: Fall 2025 (Shi Chen; per mitmath/18335 README, Monday/Wednesday lectures, Julia psets)
+    latest_term: Fall 2025 (Shi Chen; per mitmath/18335 README, Julia psets)
     latest_url: https://github.com/mitmath/18335
     videos: unknown
     assignments: public
@@ -123,5 +123,4 @@ open_questions:
 - 'ALAFF: the edX course page renders client-side and could not be read; current MOOC status comes from ulaff.net. Videos were confirmed by an embedded YouTube iframe on a chapter 6 section page, not by playing every unit.'
 - 'MIT 18.335 Fall 2025 lecture video availability: README mentions Zoom/recording behind MIT authentication, treated as unknown.'
 - fast.ai notebooks repo (github.com/fastai/numerical-linear-algebra) returns HTTP 403 to automated clients; not opened. The fast.ai landing page and the YouTube playlist were opened.
-- Numerical Recipes, Heath and Demmel were considered but not given URLs (not opened).
 last_verified: 2026-11-18

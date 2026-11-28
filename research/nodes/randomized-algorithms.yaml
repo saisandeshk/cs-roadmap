@@ -16,10 +16,10 @@ resources:
   kind: book
   title: 'Probability and Computing: Randomization and Probabilistic Techniques in Algorithms and Data Analysis, 2nd edition'
   by: Michael Mitzenmacher, Eli Upfal
-  url: https://www.cambridge.org/core/books/probability-and-computing/3A5B47DB315FC64B9256C5C8131C5EFA
+  url: https://www.cambridge.org/us/universitypress/subjects/computer-science/algorithmics-complexity-computer-algebra-and-computational-g/probability-and-computing-randomization-and-probabilistic-techniques-algorithms-and-data-analysis-2nd-edition
   edition_or_term: 2nd edition (Cambridge University Press, 2017)
   access: paid
-  use: 'Ch. 3 (moments and deviations), 4 (Chernoff and Hoeffding bounds), 5 (balls, bins and random graphs), 6 (probabilistic method incl. Lovasz Local Lemma), 7 (Markov chains and random walks), 11 (Monte Carlo method), 12 (coupling of Markov chains), 13 (martingales), 14 (sample complexity, VC dimension), 15 (pairwise independence and universal hashing), 17 (balanced allocations and cuckoo hashing); ch. 1-2 as probability refresher. Exercises: do at least 5 per chapter read, favouring the application exercises at the end of ch. 3-7 and 11 (Chernoff applications, balls and bins, LLL, random walks, Monte Carlo), with full written proofs; no public solutions exist. Chapter numbers follow my recollection of the 2nd edition (review R1 says they match its recollection too); not checked against the table of contents.'
+  use: 'Ch. 3 (moments and deviations), 4 (Chernoff and Hoeffding bounds), 5 (balls, bins and random graphs), 6 (probabilistic method incl. Lovasz Local Lemma), 7 (Markov chains and random walks), 11 (Monte Carlo method), 12 (coupling of Markov chains), 13 (martingales), 14 (sample complexity, VC dimension), 15 (pairwise independence and universal hashing), 17 (balanced allocations and cuckoo hashing); ch. 1-2 as probability refresher. Exercises: do at least 5 per chapter read, favouring the application exercises at the end of ch. 3-7 and 11 (Chernoff applications, balls and bins, LLL, random walks, Monte Carlo), with full written proofs; no public solutions exist.'
   why: The standard single-volume text for this exact scope; clear proofs and algorithmic applications (hashing, load balancing, sampling, streaming-style sketches); the 2nd edition adds sample complexity, VC dimension and cuckoo hashing relevant to ML. Motwani-Raghavan is the other classic but is older and more terse.
   verified: false
 - id: mit-6-5220
@@ -49,7 +49,7 @@ resources:
   url: https://ras24.s3.amazonaws.com/ras24.pdf
   edition_or_term: Spring 2024 notes; video playlists for Fall 2022 and Spring 2024
   access: free
-  use: 'Notes ch. 0-4 (probability refresher, randomized searching and sorting, hashing and heavy hitters, linear probing, randomized min cut), 8-10 (distinct elements, dimensionality reduction, locality-sensitive hashing), 13-14 (VC dimension and PAC learning), 17-18 (Lovasz Local Lemma, DNF counting), 20-22 (random walks, mixing times, conductance). Homework: see the practice entry. Videos: YouTube ''Randomized algorithms, Spring 2024'' and ''Randomized Algorithms, Fall 2022''.'
+  use: 'Notes ch. 0-4 (probability refresher, randomized searching and sorting, hashing and heavy hitters, linear probing, randomized min cut), 8-10 (distinct elements, dimensionality reduction, locality-sensitive hashing), 13-14 (VC dimension and PAC learning), 17-18 (Lovasz Local Lemma, DNF counting), 19-22 (random walks, connectivity and electricity, spectral analysis, mixing times and conductance). Homework: see the practice entry. Videos: YouTube ''Randomized algorithms, Spring 2024'' and ''Randomized Algorithms, Fall 2022''.'
   why: 'Hidden gem: a complete, modern, free text that adds the sketching/streaming (distinct elements, JL, LSH) and random-walk/mixing chapters that Karger and M&U only sketch, with videos and homework; the best free route if the book is not purchased.'
   verified: true
   course:
@@ -96,7 +96,7 @@ resources:
   url: https://ras24.s3.amazonaws.com/ras24.pdf
   edition_or_term: Spring 2024
   access: free
-  use: Homework 1 (printed from page 388 of the notes) through Homework 6, covering hashing, min-cut, concentration, rounding, sketching, LLL and random walks; plus the exercises at the end of each chapter.
+  use: Homework 0 through Homework 6 (printed on pages 387-393 of the notes), covering hashing, min-cut, concentration, rounding, sketching, LLL and random walks; plus the exercises at the end of each chapter.
   why: Public proof-based problem sets matched to the primary reading; M&U exercises have no public solutions, and Karger's psets sit on NB.
   verified: true
 considered:
@@ -119,7 +119,7 @@ notes: Pairing is M&U (book) with Karger's newest recordings, plus Quanrud's fre
 split_proposal: null
 prereq_changes: null
 open_questions:
-- 'M&U: the Cambridge Core page opened is a live book record whose description is the 2005 first edition; the 2nd edition (2017, ISBN 9781107154889) page and its table of contents could not be opened (Cambridge returns 403/500), so chapter numbers and edition are unverified.'
+- 'M&U 2nd edition (2017, ISBN 9781107154889): the Cambridge 2nd-edition page returns 403 to bots (not opened); the old Cambridge Core link was the 2005 first edition and was replaced. Chapter numbers in the node were checked against the official 2nd-edition front matter PDF (assets.cambridge.org).'
 - Berkeley CS 271 page is headed 'Fall 2026' but announcements are dated 2024; unclear which term it represents.
 - Karger's problem sets are hosted on NB; public access unverified.
 - Gupta's NYU Fall 2025 randomized algorithms course could not be opened.

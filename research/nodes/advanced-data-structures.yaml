@@ -17,7 +17,7 @@ resources:
   url: https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/
   edition_or_term: Spring 2012 (OCW videos); Spring 2021 course site with problem sets
   access: free
-  use: Sessions on persistent data structures (1), dynamic optimality (5-6), integer structures and sorting in linear time (14), hashing and dynamic graphs; problem sets from the Spring 2021 site.
+  use: 'Sessions on persistent data structures (1), dynamic optimality (5-6), cache-oblivious structures (7-9), dictionaries and hashing (10), integer structures (11-14: integer models, fusion trees, lower bounds, sorting in linear time) and dynamic graphs (19-21); problem sets from the Spring 2021 site.'
   why: 'Gap: Karger covers advanced data structures only in a few lectures; this is the definitive public course for persistence, integer structures, hashing and cache-oblivious structures.'
   verified: true
   course:
@@ -37,7 +37,7 @@ resources:
   edition_or_term: 'Course materials page (notes, scribe notes, 2013/2020/2021 lecture videos); latest course site found: Fall 2022'
   access: free
   use: 'Data-structures unit only: Fibonacci heaps, persistent structures, splay trees, van Emde Boas, hashing and perfect hashing.'
-  why: Closest public match to the node's scope (amortization, advanced data structures, flows, LP duality, online) with full scribe notes and multi-year recordings. Problem sets are hosted on MIT's NB tool, so assignments are only partly accessible.
+  why: 'Gap: a compact data-structures unit (Fibonacci heaps, persistence, splay trees, van Emde Boas, hashing) with scribe notes and multi-year recordings, useful as a lighter second treatment next to 6.851. Problem sets are hosted on MIT''s NB tool, so assignments are only partly accessible.'
   verified: true
   course:
     latest_term: Fall 2024 (6.5210J per MIT TOC calendar; latest course site found is Fall 2022 at people.csail.mit.edu/karger/6854)
@@ -50,7 +50,7 @@ resources:
 - id: clrs-ref
   role: primary-text
   kind: book
-  title: 'Introduction to Algorithms, 4th edition: amortized analysis, flows, matching, LP, online'
+  title: 'Introduction to Algorithms, 4th edition: amortized analysis, augmenting data structures, disjoint sets'
   by: Cormen, Leiserson, Rivest, Stein
   url: https://mitpress.mit.edu/9780262046305/introduction-to-algorithms/
   edition_or_term: 4th edition (2022)
@@ -72,7 +72,7 @@ resources:
 - id: cses-advanced
   role: practice
   kind: practice-site
-  title: 'CSES: Range Queries, Tree Algorithms, Advanced Techniques'
+  title: 'CSES: Range Queries, Tree Algorithms, Advanced Graph Problems'
   by: Antti Laaksonen (CSES)
   url: https://cses.fi/problemset/
   edition_or_term: Live problem set
@@ -84,5 +84,6 @@ considered: []
 notes: Created by splitting 'advanced-algorithms' (owner decision B6, 2026-11-19); resources reused from the researched node. Primary text is CLRS for the classical structures; MIT 6.851 scribe notes carry the advanced material.
 split_proposal: null
 prereq_changes: null
-open_questions: []
+open_questions:
+- CLRS MIT Press page returns 403 to bots, so the URL was not opened; chapters 16 (amortized analysis) and 17 (augmenting data structures) confirmed in the MIT Press 4th-edition transition guide, chapter 19 (disjoint sets) not independently checked.
 last_verified: 2026-11-18

@@ -36,7 +36,7 @@ resources:
   why: 'Best modern, freely available, structured quantum-information course for CS/math students: rigorous but gentle, exactly the scope plus density matrices and QEC; lessons include exercises and hands-on Qiskit; a badge exam is offered. Free account needed to run code on IBM hardware.'
   verified: true
   course:
-    latest_term: Self-paced series (current IBM Quantum Learning edition; no term)
+    latest_term: On-demand series (current IBM Quantum Learning edition; no term)
     latest_url: https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information
     videos: public
     public_videos_url: https://www.youtube.com/playlist?list=PLOFEBzvs-VvqKKMXX4vbi4EB1uaErFMSO
@@ -66,7 +66,7 @@ resources:
   url: https://arxiv.org/abs/1907.09415
   edition_or_term: arXiv 1907.09415, v6 (revised August 2026)
   access: free
-  use: 'Fast first or second pass: qubits, circuits, Deutsch-Jozsa, Simon, QFT, Shor, Grover, quantum walks, Hamiltonian simulation/HHL, quantum complexity and error correction chapters; treat exercises as the problem set.'
+  use: 'Compact first or second pass: qubits, circuits, Deutsch-Jozsa, Simon, QFT, Shor, Grover, quantum walks, Hamiltonian simulation/HHL, quantum complexity and error correction chapters; treat exercises as the problem set.'
   why: 'Gap: a short, actively maintained, TCS-flavored treatment with exercises; shows modern topics (Hamiltonian simulation, quantum walks, learning) beyond N&C.'
   verified: true
 - id: aaronson-qis
@@ -110,7 +110,7 @@ resources:
   url: https://quantum.country/qcvc
   edition_or_term: Interactive essay with spaced repetition
   access: free
-  use: 'Read before starting or in week one: the essay (qubits, gates, teleportation, Deutsch-Jozsa and the intuition of interference) with embedded spaced-repetition questions.'
+  use: 'Read first: the essay (qubits, gates, teleportation, Deutsch-Jozsa and the intuition of interference) with embedded spaced-repetition questions.'
   why: 'Hidden gem: spaced-repetition essay that locks in the notation and core circuits at the start; free.'
   verified: true
 - id: quirk-qiskit

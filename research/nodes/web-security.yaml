@@ -19,7 +19,7 @@ resources:
   url: https://portswigger.net/web-security
   edition_or_term: Continuously updated; includes Web LLM attacks, API testing, request smuggling, web cache deception
   access: free
-  use: 'Learning paths. Server-side: SQL injection, authentication, directory traversal, command injection, access control, SSRF, XXE, file upload, path traversal. Client-side: XSS, CSRF, CORS, clickjacking, DOM-based, WebSockets. Advanced: request smuggling, web cache poisoning/deception, OAuth, JWT, prototype pollution, race conditions, HTTP/2.'
+  use: 'Learning paths. Server-side: SQL injection, authentication, path traversal, command injection, access control, SSRF, XXE, file upload. Client-side: XSS, CSRF, CORS, clickjacking, DOM-based, WebSockets. Advanced: request smuggling, web cache poisoning/deception, OAuth, JWT, prototype pollution, race conditions, HTTP/2.'
   why: The most complete, current and correct practical treatment of the modern web attack surface, written by the field's leading researchers; reading material plus ~250 labs with solutions; free.
   verified: true
 - id: cs253
@@ -80,7 +80,7 @@ resources:
   title: 'pwn.college Intro to Cybersecurity: Web Security module'
   by: pwn.college
   url: https://pwn.college/intro-to-cybersecurity/web-security/
-  edition_or_term: 39 challenges
+  edition_or_term: 27 challenges
   access: free
   use: All Web Security challenges (path traversal, command and SQL injection, XSS, CSRF, authentication bypass) in the hosted environment.
   why: Guided progression with a lecture/lesson per concept and automated flag checks, no Burp setup.
