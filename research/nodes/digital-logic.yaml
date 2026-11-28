@@ -52,7 +52,7 @@ resources:
   why: 'Gives the ground-up ''build it yourself'' loop that a book alone cannot: you cannot proceed unless your gates pass the supplied tests. Free and open for non-profit use; Coursera version costs money but adds certificates. Uses its own tiny HDL (not Verilog), which keeps attention on logic.'
   verified: true
   course:
-    latest_term: Self-paced (site projects page (c) 2025; Coursera Part I)
+    latest_term: No fixed term (site projects page (c) 2025; Coursera Part I)
     latest_url: https://www.nand2tetris.org/course
     videos: unknown
     assignments: public

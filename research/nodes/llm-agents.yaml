@@ -33,7 +33,7 @@ resources:
   edition_or_term: Fall 2026 (Aug 25 - Dec 3; Tue/Thu)
   access: free
   use: 'Lectures: What is an agent?, tool use, context management, skills and memory, planning/multi-agent coordination, coding agents, GUI agents, SFT and RL for agents (RL parts overlap G8), deep research agents, sandboxing and credential management, OpenHands, LangGraph, observability, human-agent interaction, tree search. Assignments: A1 Build an agent harness (public repo cmu-agents/assignment-1), A2 evals, A3 training (not confirmed public). Watch lectures 1-9 on YouTube now (the site JS lists 9 recordings); slides for early lectures are on the site.'
-  why: 'Newest agent-specific course (Neubig is an OpenHands co-author), covering harness, evals and training in one syllabus; recordings are public on Neubig''s YouTube channel and a build-it-yourself harness assignment is public. Caveats: the site is JS-only, only lectures 1-9 are public so far and the term is still running (video count to be updated after Dec 3); assignments 2-3 are unconfirmed. If 11-768 stalls, Stanford CS329Z (cs329z-agents below: public video for lectures 1-9, two autograded homeworks) is the stated fallback course.'
+  why: 'Newest agent-specific course (Neubig is an OpenHands co-author), covering harness, evals and training in one syllabus; recordings are public on Neubig''s YouTube channel and a build-it-yourself harness assignment is public. Caveats: the site is JS-only, only lectures 1-9 are public so far and the term is still running (video count to be updated after Dec 3); assignments 2-3 are unconfirmed. If 11-768 stalls, Stanford CS329Z (cs329z-agents below: public video for lectures 1-13, two public homeworks) is the stated fallback course.'
   verified: true
   course:
     latest_term: Fall 2026
@@ -60,15 +60,15 @@ resources:
   url: https://cs329z.stanford.edu/
   edition_or_term: Fall 2026
   access: free
-  use: 'Tool Use & Function Calling (Toolformer, Gorilla, MCP spec, BFCL/ToolBench/tau-bench), Frameworks & Orchestration (DSPy, LangGraph, harness tour: mini-SWE-agent, OpenHands, Pi), Agent Design Patterns & Scaffolds (ReAct, Reflexion, CodeAct, ReWOO; context patterns), Agent Memory Architectures, multi-agent systems; homework 2 repo https://github.com/cs329z/assignment2-harness.'
+  use: 'Tool Use & Function Calling (Toolformer, Gorilla, MCP spec, BFCL/ToolBench/tau-bench), Frameworks & Orchestration (DSPy, LangGraph, harness tour: mini-SWE-agent, OpenHands, Pi), Agent Design Patterns & Scaffolds (ReAct, Reflexion, CodeAct, ReWOO; context patterns), Agent Memory Architectures, multi-agent systems; homework 2 (building an evaluation task) repo https://github.com/cs329z/assignment2-evals.'
   why: More applied/engineering-oriented complement to CMU's course with public YouTube recordings and public homework; also primary-course of llm-applications.
   verified: true
   course:
     latest_term: Fall 2026
     latest_url: https://cs329z.stanford.edu/
     videos: public
-    assignments: public-with-autograder
-    assignments_url: https://github.com/cs329z/assignment2-harness
+    assignments: public
+    assignments_url: https://github.com/cs329z/assignment2-evals
 - id: berkeley-agentic-ai
   role: secondary
   kind: course

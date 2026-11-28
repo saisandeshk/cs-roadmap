@@ -30,16 +30,16 @@ resources:
   title: 'Stanford CS329Z: Engineering AI Agents'
   by: Diyi Yang, Michael Ryan, John Yang
   url: https://cs329z.stanford.edu/
-  edition_or_term: Fall 2026 (Mon/Wed 1:30-2:50pm; tentative schedule Sep 23 - Dec 2)
+  edition_or_term: Fall 2026 (tentative schedule Sep 23 - Dec 2)
   access: free
   use: 'Only the application-building slices: Sep 28 ''LLMs for Builders'' (decoding, structured I/O and constrained decoding, context engineering; slides lecture02.pdf, video linked) and Nov 18 ''Agent Safety & Guardrails'' (prompt injection, red-teaming, sandboxing, output guardrails, human-in-the-loop; slides lecture17.pdf). Evaluation and LLM-as-judge (Nov 4, Nov 11) are read in llm-evaluation; RAG is in retrieval-and-rag; tool use, frameworks, design patterns, memory and multi-agent are in llm-agents. Homework 1 (assignment1-harness) is the practice item below.'
-  why: Newest public course that teaches building LLM systems (pipelines, evals, tradeoffs) end to end, though it is an agent course so only part of it matches this node's scope; as of 2026-11-19 video links exist only for lectures 1-9, so the Nov 18 safety lecture is slides-only; YouTube lectures on Stanford Online plus public MIT-licensed homework repos with pytest suites (live tests call a real model and cost money).
+  why: Newest public course that teaches building LLM systems (pipelines, evals, tradeoffs) end to end, though it is an agent course so only part of it matches this node's scope; as of 2026-11-28 video links exist for lectures 1-13 (through Nov 4), so the Nov 18 safety lecture is slides-only; the lectures are on YouTube and the homework repos are public with pytest suites (live tests call a real model and cost money).
   verified: true
   course:
     latest_term: Fall 2026
     latest_url: https://cs329z.stanford.edu/
     videos: public
-    public_videos_term: Fall 2026 (lectures 1-9 only, through Oct 21)
+    public_videos_term: Fall 2026 (lectures 1-13, through Nov 4)
     public_videos_url: https://cs329z.stanford.edu/
     assignments: public-with-autograder
     assignments_url: https://github.com/cs329z/assignment1-harness
@@ -107,7 +107,7 @@ resources:
   edition_or_term: Repo archived (read-only) on 2026-09-15; examples use Claude 3 Haiku
   access: free
   use: 'Pointer only: the prompt-engineering interactive tutorial exercises, if you want a low-cost prompting drill (swap in a current cheap model). Do not rely on it for practice; use LLM Zoomcamp and the CS329Z homework above.'
-  why: Archived and model-dated, so demoted from practice; kept because the interactive prompting exercises are still a quick drill.
+  why: Archived and model-dated, so demoted from practice; kept because the interactive prompting exercises are still a usable drill.
   verified: true
 - id: dspy
   role: reference

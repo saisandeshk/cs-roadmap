@@ -30,14 +30,14 @@ resources:
   url: https://cs329z.stanford.edu/
   edition_or_term: Fall 2026 (lectures of Nov 4 and Nov 11; slides lecture13.pdf and lecture15.pdf)
   access: free
-  use: 'Nov 4: why evals are hard, the 4-tuple framework (request, environment, stopping criteria, scorer), benchmark design and reliability (reading: Zhu et al. on rigorous agentic benchmarks; optional tinyBenchmarks). Nov 11: the three grader types, judge-prompt design, known biases, pairwise vs pointwise, pass@k vs pass^k, harness design (readings: Anthropic ''Demystifying Evals for AI Agents'', Zheng et al. MT-Bench). Slides: https://web.stanford.edu/class/cs329z/slides/lecture13.pdf and lecture15.pdf. Optional: the Oct 26 Terminal-Bench and Nov 16 SWE-bench guest lectures (slides only on the page). Agent-safety lecture (Nov 18) is used by llm-applications.'
-  why: 'Newest university lectures dedicated to evaluation methodology and LLM-as-judge, with public slides and readings, replacing the earlier CS336-L12 + CS224N-A4 composite. Gap: as of 2026-11-19 the schedule page links videos only for lectures 1-9 (through Oct 21); the evaluation lectures are slides-only for now, so watch CS336 Lecture 12 (below) for recorded benchmark coverage.'
+  use: 'Nov 4: why evals are hard, the 4-tuple framework (request, environment, stopping criteria, scorer), benchmark design and reliability (reading: Zhu et al. on rigorous agentic benchmarks; optional tinyBenchmarks). Nov 11: the three grader types, judge-prompt design, known biases, pairwise vs pointwise, pass@k vs pass^k, harness design (readings: Anthropic ''Demystifying Evals for AI Agents'', Zheng et al. MT-Bench). Slides: https://web.stanford.edu/class/cs329z/slides/lecture13.pdf and lecture15.pdf. Optional: the Oct 26 Terminal-Bench guest lecture (slides and video) and the Nov 16 SWE-bench guest lecture (readings only on the page). Agent-safety lecture (Nov 18) is used by llm-applications.'
+  why: Newest university lectures dedicated to evaluation methodology and LLM-as-judge, with public slides and readings, replacing the earlier CS336-L12 + CS224N-A4 composite. As of 2026-11-28 the schedule page links a video for the Nov 4 evaluation lecture (lecture 13) but not yet for the Nov 11 LLM-as-judge lecture (slides only), so CS336 Lecture 12 (below) remains the recorded benchmarks lecture.
   verified: true
   course:
     latest_term: Fall 2026
     latest_url: https://cs329z.stanford.edu/
-    videos: unknown
-    public_videos_term: Fall 2026 (lectures 1-9 only, through Oct 21; evaluation lectures not yet linked)
+    videos: public
+    public_videos_term: Fall 2026 (lectures 1-13, through the Nov 4 evaluation lecture; the Nov 11 LLM-as-judge lecture is not yet linked)
     public_videos_url: https://cs329z.stanford.edu/
     assignments: public-with-autograder
     assignments_url: https://github.com/cs329z/assignment1-harness
@@ -50,7 +50,7 @@ resources:
   edition_or_term: Spring 2026 (Lecture 12; CS224N Winter 2026 A4 optional)
   access: free
   use: 'CS336 Lecture 12 ''Evaluation'' (lecture_12.py executable trace; the course page gives only the title, so check the trace for exact coverage) as the recorded benchmarks lecture. Optional exercise: CS224N Winter 2026 A4 handout (assignments_w26/a4.pdf, a4.zip) ''Large language model benchmarking and evaluation''.'
-  why: Recorded public lecture on benchmarks and evaluation from the same course used across the LLM nodes; fills the video gap while the CS329Z evaluation lectures have no posted recordings.
+  why: Recorded public lecture on benchmarks and evaluation from the same course used across the LLM nodes; fills the video gap while the CS329Z Nov 11 judge lecture has no posted recording.
   verified: true
   course:
     latest_term: Spring 2026
@@ -65,7 +65,7 @@ resources:
   title: 'LLM evaluation for AI builders: applied course (Evidently AI)'
   by: Evidently AI
   url: https://www.evidentlyai.com/llm-evaluation-course-practice
-  edition_or_term: Current web version (3-week video course, 10 code tutorials)
+  edition_or_term: Current web version (video course with 10 code tutorials)
   access: account-required
   use: The 10 Python tutorials on test datasets, prompt/model comparison, tracing, custom LLM judges aligned to human labels, RAG evaluation (retrieval and generation) and adversarial testing.
   why: Free, hands-on workflow practice for judges and application-level evals that complements the lecture-only primary course; page shows an email sign-up form.
@@ -192,7 +192,7 @@ resources:
   title: Demystifying evals for AI agents
   by: Anthropic Engineering
   url: https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents
-  edition_or_term: 2026 per the CS329Z Nov 11 reading list (Grace et al., Anthropic 2026); exact publication date not read
+  edition_or_term: Published 2026-01-09 (Grace et al., Anthropic Engineering)
   access: free
   use: Read for how to structure graders, tasks and transcripts for agentic evals; cross-link to llm-agents.
   why: Fills the agent-evaluation gap in benchmark-centric material.
@@ -238,12 +238,11 @@ considered:
 - title: Open LLM Leaderboard / lm-eval docs (HF)
   url: https://huggingface.co/docs/leaderboards/en/index
   reason: Leaderboard retired per the docs page; historical value only.
-notes: 'Primary-course is now CS329Z Fall 2026 weeks 7-8 (evaluation, LLM-as-judge); videos for those lectures are not yet posted (slides and readings only), so CS336 Lecture 12 stays as the recorded benchmarks lecture. Alternative once posted: Stanford CME 295 Autumn 2026 lecture 7 ''LLM evaluation'' (judge, biases, agent evals, benchmarks; schedule says Nov 13, video ''coming soon'' on 2026-11-19; the series has public video, https://cme295.stanford.edu/syllabus/). The Guidebook is still the real spine. Practice is Evidently''s course + Inspect + lm-eval-harness tasks plus checking error bars on your own results. Hamel''s FAQ/Field Guide live here only; llm-applications points to them. SWE-bench is covered here (benchmarks-mmlu-pro-gpqa) and cited from llm-agents.'
+notes: 'Primary-course is now CS329Z Fall 2026 weeks 7-8 (evaluation, LLM-as-judge); the Nov 4 lecture video is posted (as of 2026-11-28) but the Nov 11 lecture video is not yet, so CS336 Lecture 12 stays as the recorded benchmarks lecture. Alternative once posted: Stanford CME 295 Autumn 2026 lecture 7 ''LLM evaluation'' (judge, biases, agent evals, benchmarks; schedule says Nov 13, video ''coming soon'' on 2026-11-19; the series has public video, https://cme295.stanford.edu/syllabus/). The Guidebook is still the real spine. Practice is Evidently''s course + Inspect + lm-eval-harness tasks plus checking error bars on your own results. Hamel''s FAQ/Field Guide live here only; llm-applications points to them. SWE-bench is covered here (benchmarks-mmlu-pro-gpqa) and cited from llm-agents.'
 split_proposal: null
 prereq_changes: null
 open_questions:
 - CS336 Lecture 12 content beyond its title was not inspected.
-- CS329Z evaluation lectures (Nov 4, Nov 11) had no video link on 2026-11-19; recheck whether recordings are posted. CME 295 lecture 7 video also pending.
-- Exact date of the Anthropic 'Demystifying evals for AI agents' post not read (year 2026 from CS329Z reading list).
+- As of 2026-11-28 the CS329Z Nov 4 lecture has a video link but the Nov 11 lecture does not; recheck whether its recording is posted. CME 295 lecture 7 video also pending.
 - Guidebook Space renders client-side; contents taken from repo README and Space title.
 last_verified: '2026-11-28'

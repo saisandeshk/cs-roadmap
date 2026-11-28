@@ -81,7 +81,7 @@ resources:
   edition_or_term: '2024 (repo: https://github.com/mlfoundations/dclm)'
   access: free
   use: 'Paper sections on the benchmark design (fixed compute scales 400M-1x to 7B), the model-based fastText quality filter result and ablations; repo: ray_processing/process.py YAML pipelines, dedup/ (BFF), tokenize_shuffle, eval CORE tasks.'
-  why: Gives a controlled testbed and the strongest published evidence that model-based quality filtering dominates heuristics; repo reproduces it (the smallest 400M-1x scale is about 26 H100-hours; some steps assume AWS).
+  why: Gives a controlled testbed and the strongest published evidence that model-based quality filtering dominates heuristics; repo reproduces it (the smallest 400M-1x scale is the cheapest entry point; some steps assume AWS).
   verified: true
 - id: dolma-olmo3
   role: secondary

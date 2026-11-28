@@ -107,7 +107,7 @@ resources:
   url: https://program-proofs.com/
   edition_or_term: MIT Press, 2023; Dafny docs at https://dafny.org/
   access: paid
-  use: Ch. 0-7 (basics, specifications, termination, loop invariants, data structures with ghost state) and the Dafny online tutorial (https://dafny.org/dafny/OnlineTutorial/guide) to practice auto-active verification where an SMT solver does most of the proof.
+  use: Ch. 0-5 (basics, making it formal, recursion and termination, inductive datatypes, lemmas and proofs), 9-10 (abstraction, data-structure invariants with ghost state) and 11-13 (loops and loop invariants, recursive specifications, arrays and searching), and the Dafny online tutorial (https://dafny.org/dafny/OnlineTutorial/guide) to practice auto-active verification where an SMT solver does most of the proof.
   why: Practical verified-software route with immediate feedback and industrial relevance (Dafny used at AWS); a welcome contrast to interactive proof assistants.
   verified: true
 - id: verus-guide
@@ -141,11 +141,11 @@ resources:
   edition_or_term: Version 7.1
   access: free
   use: 'PLF Hoare2: Exercises ''Slow Assignment'', ''Factorial'', ''Minimum'', ''Two Loops'', ''Power Series'' and the optional weakest-precondition section; SLF Basic and Repr exercises (increment, swap, list reverse, stacks); then one of the CMU 15-414 mini-projects (Why3) if you want automation.'
-  why: Concrete verification tasks of increasing difficulty with a machine as the grader; names given so you can budget time.
+  why: Concrete verification tasks of increasing difficulty with a machine as the grader; the exercises are named so you know exactly which ones to do.
   verified: true
 considered:
 - title: Chlipala, Certified Programming with Dependent Types (CPDT)
-  url: http://adam.chlipala.net/cpdt/
+  url: https://adam.chlipala.net/cpdt/
   reason: Advanced Rocq automation book; too much beyond the node scope; page not opened.
 - title: Software Foundations Vol. 5 Verifiable C and Vol. 3 VFA
   url: https://softwarefoundations.cis.upenn.edu/vc-current/index.html
@@ -154,9 +154,9 @@ considered:
   url: https://www.cs.cornell.edu/courses/cs6110/2025sp/
   reason: Semantics-oriented; not verification-focused.
 - title: Hitchhiker's Guide to Logical Verification (Lean)
-  url: https://hitchhikers.logical-verification.org/
-  reason: Lean course notes; site did not load from this environment.
-notes: 'Choose a proof assistant: Rocq (Software Foundations volumes, FRAP book, OPLSS 2026 lectures, DeepSpec videos) has the richest materials and public lectures; Lean (CIS 5000 materials, TPIL/FPIL) is newer and easier to install. A reasonable route: SF LF to Imp, PLF Hoare chapters, SLF intro, OPLSS 2026 Dreyer and Gardner lectures, then one automated-verification layer (Dafny/Why3/Verus) for ''verified software''. The node''s hard prerequisite type-systems is arguably unnecessary for Hoare/separation logic (SF teaches Hoare before types), see prereq_changes.'
+  url: https://lean-forward.github.io/hitchhikers-guide/2024/
+  reason: Lean 4 course notes (2024 edition); good, but this node follows the Rocq route, with Lean covered by CIS 5000, TPIL and FPIL.
+notes: 'Choose a proof assistant: Rocq (Software Foundations volumes, FRAP book, OPLSS 2026 lectures, DeepSpec videos) has the richest materials and public lectures; Lean (CIS 5000 materials, TPIL/FPIL) is newer and easier to install. A reasonable route: SF LF to Imp, PLF Hoare chapters, SLF intro, OPLSS 2026 Dreyer and Gardner lectures, then one automated-verification layer (Dafny/Why3/Verus) for ''verified software''. type-systems is only a soft prerequisite here, since SF teaches Hoare logic before types.'
 split_proposal: null
 prereq_changes: null
 open_questions:

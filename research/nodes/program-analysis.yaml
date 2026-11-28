@@ -74,13 +74,13 @@ resources:
 - id: cam-optcomp-analysis
   role: secondary
   kind: video-series
-  title: 'Cambridge Optimising Compilers 2023-24 (lectures 9-14: abstract interpretation, strictness, constraint-based, inference-based analysis, effect systems, alias/points-to)'
+  title: 'Cambridge Optimising Compilers 2023-24 (lectures 9-13: abstract interpretation, strictness, constraint-based, inference-based analysis, effect systems, alias/points-to)'
   by: University of Cambridge
   url: https://www.cl.cam.ac.uk/teaching/2324/OptComp/youtube/
   edition_or_term: 2023-24
   access: free
-  use: Lectures 9-14 as an alternate, formal presentation of abstract interpretation, constraint and inference-based analyses and points-to analysis.
-  why: Short lectures with a different style of presentation that reinforces SPA ch. 10-12.
+  use: Lectures 9-13 as an alternate, formal presentation of abstract interpretation, constraint and inference-based analyses and points-to analysis.
+  why: Lectures with a different style of presentation that reinforces SPA ch. 10-12.
   verified: true
 - id: fuzzingbook-symbolic
   role: secondary
@@ -91,7 +91,7 @@ resources:
   edition_or_term: Rolling online book (checked 2026-11-18)
   access: free
   use: The Symbolic Fuzzing chapter as an executable Python introduction to symbolic execution, constraint solving with Z3 and path exploration.
-  why: Hands-on, code-first introduction to symbolic execution with working Python; short and self-contained.
+  why: Hands-on, code-first introduction to symbolic execution with working Python; self-contained.
   verified: true
 - id: baldoni-symexec
   role: reference

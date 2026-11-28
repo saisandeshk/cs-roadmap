@@ -29,7 +29,7 @@ resources:
   edition_or_term: Fall 2025 (Fall 2026 page not found; the 2026sp URL returned 404)
   access: free
   use: 'Lessons 1-10, 13 and 14 with their implementation tasks: welcome, representing programs and Bril, local analysis and value numbering, data flow and its implementation task, global analysis, SSA, LLVM (intro and ''writing an LLVM pass''), loop optimization, interprocedural analysis, alias analysis, concurrency and parallelism, fast compilers. Lessons 11-12 (memory management, dynamic compilers) are assigned in language-runtimes. The self-guided page lists the full curriculum and paper readings.'
-  why: 'Best hands-on public course for this exact scope: short video per lesson, notes, open-ended implementation tasks in an educational IR (Bril) and LLVM, and a paper reading list. Videos are hosted on Cornell''s Kaltura VOD pages embedded in the lesson pages; the 2020 self-guided version has the same format.'
+  why: 'Best hands-on public course for this exact scope: a video per lesson, notes, open-ended implementation tasks in an educational IR (Bril) and LLVM, and a paper reading list. Videos are hosted on Cornell''s Kaltura VOD pages embedded in the lesson pages; the 2020 self-guided version has the same format.'
   verified: true
   course:
     latest_term: Fall 2025 (CS 6120 site at /2025fa/)
@@ -64,8 +64,8 @@ resources:
   url: https://www.cl.cam.ac.uk/teaching/2324/OptComp/youtube/
   edition_or_term: 2023-24
   access: free
-  use: Lectures 2-8 (unreachable code, live variables, available expressions, clash graphs and register allocation, redundancy elimination, SSA and strength reduction) and 15-16 (instruction scheduling); lectures 9-14 (abstract interpretation through alias/points-to analysis) are assigned in program-analysis.
-  why: Compact 18-lecture video series on classical optimization and analysis with a formal bent; the lecture notes on the course page are short and rigorous.
+  use: Lectures 2-8 (unreachable code, live variables, available expressions, clash graphs, register allocation, redundancy elimination, SSA and strength reduction) and 14-15 (instruction scheduling; register allocation vs instruction scheduling); lectures 9-13 (abstract interpretation through alias/points-to analysis) are assigned in program-analysis.
+  why: Compact 16-lecture video series on classical optimization and analysis with a formal bent; the lecture notes on the course page are short and rigorous.
   verified: true
 - id: llvm-passes
   role: practice
@@ -121,7 +121,7 @@ considered:
 - title: CMU 15-745 Spring 2019 site
   url: https://www.cs.cmu.edu/afs/cs/academic/class/15745-s19/www/
   reason: Older archived site with assignments (LLVM passes); open alternative to the current notes.
-- title: UW CSE 401 / Stanford CS 243 Program Analysis and Optimizations
+- title: Stanford CS 243 Program Analysis and Optimizations
   url: https://suif.stanford.edu/
   reason: Alternative formal dataflow-heavy courses; not evaluated in this pass.
 notes: 'Route: EaC ch. 8-10 + CS 6120 lessons 1-8 (dataflow, SSA, LLVM pass, loop optimization) with the implementation tasks (Bril optimizations: DCE, local value numbering, dataflow framework, SSA conversion, LICM), then an LLVM pass using the new-pass-manager docs. JIT basics: the Kaleidoscope JIT chapters; CS 6120 lesson 12 (dynamic compilers) and deeper JIT material are in language-runtimes. ML compilers are covered by G9''s ml-compilers node (soft-depends on this one). Program-analysis shares dataflow content, so avoid double-doing it. Declined review R2''s CS 6120 video caveat: on the Fall 2025 lessons page, lessons 2-7 and 12 do link vod.video.cornell.edu videos, labelled by topic rather than ''video'' (e.g. lesson 2 ''representing programs'', ''getting started with Bril''; lesson 6 ''static single assignment''); only lesson 14 has no video.'

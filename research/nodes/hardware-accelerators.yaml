@@ -21,9 +21,9 @@ resources:
   url: https://doi.org/10.2200/S01004ED1V01Y202004CAC050
   edition_or_term: Synthesis Lectures on Computer Architecture, Morgan and Claypool, 2020
   access: paid
-  use: 'Ch. 3 (key metrics), 4 (kernel computation: GEMM, FFT/Winograd), 5 (designing DNN accelerators: spatial architectures, temporal vs spatial dataflows, weight/output/row stationary), 6 (operation mapping), 7 (reducing precision), 8 (exploiting sparsity), 9 (co-design), 10 (advanced technologies). Free precursor: the 2017 arXiv tutorial/survey (see below).'
-  why: Written by the MIT Eyeriss team; the definitive treatment of dataflows and DNN accelerator design and the assigned text of MIT 6.5930. The DOI/Springer page returned a bot challenge so the page was not opened; the book's details come from the MIT 6.5930 reading list and the Eyeriss tutorial site.
-  verified: false
+  use: 'Ch. 3 (key metrics), 4 (kernel computation: GEMM, FFT/Winograd), 5 (designing DNN accelerators: spatial architectures, temporal vs spatial dataflows, weight/output/row stationary), 6 (operation mapping), 7 (reducing precision), 8 (exploiting sparsity), 9 (designing efficient DNN models: hardware-aware co-design), 10 (advanced technologies). Free precursor: the 2017 arXiv tutorial/survey (see below).'
+  why: Written by the MIT Eyeriss team; the definitive treatment of dataflows and DNN accelerator design and the assigned text of MIT 6.5930. The DOI resolves to the Springer record for this title and authors (chapter list matches the MIT 6.5930 reading list and the Eyeriss tutorial site).
+  verified: true
 - id: mit-6-5930
   role: primary-course
   kind: course
@@ -102,7 +102,7 @@ resources:
   url: https://safari.ethz.ch/architecture/fall2025/doku.php?id=schedule
   edition_or_term: Fall 2025 (premiered Jan 2026)
   access: free
-  use: L28 systolic arrays (Kung's design, TPU-style arrays) and L29 SIMD/GPU as short, public video lectures that precede the Sze dataflow material.
+  use: L28 systolic arrays (Kung's design, TPU-style arrays) and L29 SIMD/GPU as public video lectures that precede the Sze dataflow material.
   why: A clear 1-2 lecture primer on systolic arrays from the architecture side before diving into DNN-specific dataflows.
   verified: true
   course:
@@ -186,6 +186,6 @@ split_proposal: null
 prereq_changes: null
 open_questions:
 - No public lecture videos of MIT 6.5930 itself exist for any term I could find; the authors' NeurIPS 2019 tutorial video (added after review R2) is the public substitute.
-- Sze book DOI/Springer page was not openable (bot challenge); also, Stanford CS217 video/assignment availability unknown.
 - Gemmini GitHub page was opened via a fetch tool; individual tutorial links not tested.
+- Stanford CS217 video/assignment availability unknown.
 last_verified: '2026-11-18'

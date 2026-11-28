@@ -94,7 +94,7 @@ resources:
   role: secondary
   kind: course
   title: UW CSE 401 Introduction to Compiler Construction
-  by: University of Washington (Ben Bernstein, Spring 2026; Hal Perkins earlier)
+  by: University of Washington (Gilbert Bernstein, Spring 2026; Hal Perkins earlier)
   url: https://courses.cs.washington.edu/courses/cse401/26sp/
   edition_or_term: Spring 2026
   access: free
@@ -122,7 +122,7 @@ considered:
   reason: Tiny-language compiler to a VM; good introduction but too small for this node.
 - title: KAIST CS420 Compiler Design videos
   url: https://www.youtube.com/playlist?list=PL5aMzERQ_OZ8RWqn-XiZLXm1IJuaQbXp0
-  reason: Public video course (Korean university, English?); not evaluated.
+  reason: Public video course from KAIST; language of instruction not checked; not evaluated.
 notes: 'Route: EaC ch. 1-7, 11, 13 for theory with either Stanford CS 143 (Cool; PA1-PA5; uses flex/bison/C++ or Java) or Sandler''s book plus tests (C subset to real x86-64/ARM) as the build; Essentials of Compilation or CMU 15-411 notes as second angles on register allocation and SSA. Stanford CS 143 has no official public videos (the earlier archive.org link was an unofficial mirror and was removed after review R2). Crafting Interpreters Part III (the single-pass bytecode compiler) is assigned in interpreters and Compiler Explorer in compiler-optimization, so both were removed here to avoid duplication. If forced to choose one build, Sandler''s book is closer to current practice; CS 143 is closer to a classroom course with exam solutions. This node needs the interpreters node as hard prereq; compiler-optimization continues with SSA, dataflow and LLVM. Runtime support (calling conventions, GC) is partly treated in EaC ch. 6 and in language-runtimes.'
 split_proposal: null
 prereq_changes: null

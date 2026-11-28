@@ -29,13 +29,13 @@ resources:
   title: Programming Languages, Parts A, B and C (UW CSE 341, Dan Grossman)
   by: Dan Grossman (University of Washington / Coursera)
   url: https://www.coursera.org/learn/programming-languages
-  edition_or_term: Coursera self-paced; Part A = SML, Part B = Racket, Part C = Ruby; UW CSE 341 itself last taught by Grossman in Spring 2023 (now OCaml/Racket)
+  edition_or_term: Coursera; Part A = SML, Part B = Racket, Part C = Ruby; UW CSE 341 itself last taught by Grossman in Spring 2023 (now OCaml/Racket)
   access: mixed
   use: 'Concrete route: Part A (SML: bindings, functions, pattern matching, datatypes, tail recursion, first-class functions and closures, type inference, modules/signatures), then Part B (Racket: dynamic typing, thunks/laziness/streams, macros, the small-language interpreter homework, static vs dynamic typing) read side by side with PLAI''s ''Evaluation'', ''Syntactic Sugar'' and ''Types'' parts because both use Racket; Part C (Ruby: OOP vs functional decomposition, subclassing vs subtyping) is optional. Do all homeworks of Parts A and B.'
   why: 'The best-regarded course for this exact scope: closures, pattern matching, modules, evaluation strategies, static vs dynamic typing and a small interpreter, each taught in a language that makes the idea visible. Whether lecture videos are free without paying for Coursera was not confirmable (the Part A page shows enroll/join buttons and graded assignments), so see open questions; the original UW 2013 site is now behind UW login.'
   verified: true
   course:
-    latest_term: Coursera self-paced (Parts A, B, C); UW CSE 341 Spring 2023 was the last Grossman run
+    latest_term: Coursera (Parts A, B, C); UW CSE 341 Spring 2023 was the last Grossman run
     latest_url: https://www.coursera.org/learn/programming-languages
     videos: unknown
     public_videos_term: Coursera (access model unverified)
@@ -50,7 +50,7 @@ resources:
   url: https://smol-tutor.xyz/tutor/
   edition_or_term: Web tutor linked from PLAI 3.2.5
   access: free
-  use: 'Complete the whole tutor before PLAI ch. 3+: predict-the-output exercises on scope, mutation, aliasing, closures and call-by-value across SMoL syntaxes (Python/JS/Scala/etc. look-alikes).'
+  use: 'Complete the whole tutor before the ''Evaluation'' part of PLAI: predict-the-output exercises on scope, mutation, aliasing, closures and call-by-value across SMoL syntaxes (Python/JS/Scala/etc. look-alikes).'
   why: Targets the misconceptions that survive years of programming (aliasing, scope, mutation) and gives a language-independent semantic vocabulary; unique among free resources.
   verified: true
 - id: cs3110-text

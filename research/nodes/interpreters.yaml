@@ -53,7 +53,7 @@ resources:
   edition_or_term: Blog series (checked 2026-11-18)
   access: free
   use: Parts 1-8 for a gentle start (arithmetic interpreter in Python), then parts on a Pascal subset with scopes and procedures; an easy warm-up before Crafting Interpreters if recursive-descent parsing is new.
-  why: A slower, step-by-step Python warm-up that makes the leap to jlox easier.
+  why: A gradual, step-by-step Python warm-up that makes the leap to jlox easier.
   verified: true
 - id: mal
   role: practice
@@ -85,7 +85,7 @@ resources:
   url: https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/index.html
   edition_or_term: Online book (checked 2026-11-18)
   access: free
-  use: Section 4.1 (metacircular evaluator), 4.2 (lazy evaluation), 4.3 (nondeterministic amb evaluator), 5.1-5.2 (register machines and the explicit-control evaluator).
+  use: Section 4.1 (metacircular evaluator), 4.2 (lazy evaluation), 4.3 (nondeterministic amb evaluator), 5.1-5.2 (register machines and their simulator), 5.3 (storage allocation and garbage collection) and 5.4 (the explicit-control evaluator).
   why: Short, deep treatment of evaluator design as the semantic foundation; the explicit-control evaluator foreshadows bytecode VMs.
   verified: true
 considered:

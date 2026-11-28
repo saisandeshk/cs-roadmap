@@ -49,8 +49,8 @@ resources:
   url: https://arxiv.org/abs/1904.07272
   edition_or_term: Foundations and Trends in ML; arXiv, latest version
   access: free
-  use: Ch. 1-2 (stochastic bandits, UCB/successive elimination), Ch. 3 (Bayesian bandits and Thompson sampling), Ch. 4-5 (contextual bandits, bandits with experts). Read first if Lattimore-Szepesvari is too heavy.
-  why: A gentler, shorter monograph (~130 pages) with the same core algorithms and clean regret proofs; useful on-ramp before the larger text.
+  use: 'Ch. 1 (stochastic bandits: UCB, successive elimination), Ch. 2 (lower bounds), Ch. 3 (Bayesian bandits and Thompson sampling), Ch. 5-6 (full feedback/experts and adversarial bandits), Ch. 8 (contextual bandits). Read first if Lattimore-Szepesvari is too heavy.'
+  why: A gentler, shorter monograph (about 190 pages including exercises and literature notes) with the same core algorithms and clean regret proofs; useful on-ramp before the larger text.
   verified: true
 - id: russo-ts-tutorial
   role: secondary
@@ -72,7 +72,7 @@ resources:
   edition_or_term: '2015'
   access: free
   use: 'Lecture 9 slides (https://davidstarsilver.wordpress.com/wp-content/uploads/2025/04/lecture-9-exploration-and-exploitation.pdf) and the matching video in the UCL playlist: epsilon-greedy, optimism, probability matching, information-state search.'
-  why: Compact one-lecture overview that frames bandits inside RL; quick refresher before the formal text.
+  why: Compact one-lecture overview that frames bandits inside RL; refresher before the formal text.
   verified: true
 - id: d2l-exploration
   role: secondary
@@ -103,7 +103,7 @@ resources:
   edition_or_term: Continuously updated (site build 2026-11-18)
   access: free
   use: 'Section 2.1: multi-armed bandit environments and agents (epsilon-greedy, UCB) with provided tests, then the tabular MDP solvers.'
-  why: Auto-tested exercise notebook; a quick way to confirm your implementations are correct.
+  why: Auto-tested exercise notebook; a way to confirm your implementations are correct.
   verified: true
   course:
     latest_term: Continuously updated (2026-11-18 build)

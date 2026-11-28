@@ -75,7 +75,7 @@ resources:
   url: https://docs.mmtk.io/
   edition_or_term: Rust rewrite; docs live (checked 2026-11-18)
   access: free
-  use: Read the introduction and porting guide to see how a pluggable GC (NoGC, MarkSweep, Immix, generational plans) binds to OpenJDK, V8, Julia, Ruby, CRuby; optionally run a plan on the dummy VM.
+  use: Read the introduction and porting guide to see how a pluggable GC (NoGC, MarkSweep, Immix, generational plans) binds to OpenJDK, V8, Julia and Ruby; optionally run a plan on the dummy VM.
   why: Industrial-strength, language-independent GC framework by the Handbook's authors' community; shows the real runtime-GC interface (roots, object model, write barriers).
   verified: true
 - id: cpython-jit
@@ -106,7 +106,7 @@ resources:
   title: WebAssembly core specification and JVM specification
   by: W3C/WebAssembly CG; Oracle
   url: https://webassembly.github.io/spec/core/
-  edition_or_term: WebAssembly 3.0 draft (2026-11-16); JVM spec SE 25 at https://docs.oracle.com/javase/specs/jvms/se25/html/index.html
+  edition_or_term: WebAssembly 3.0 (spec page dated 2026-11-25); JVM spec SE 27 at https://docs.oracle.com/javase/specs/jvms/se27/html/index.html
   access: free
   use: 'WebAssembly: structure, validation and execution chapters (the 17-770 reference VM); JVM: the class-file format, instruction set and verification chapters.'
   why: Primary-source definitions of two real VMs, which 17-770 uses as its case studies.
@@ -141,7 +141,7 @@ considered:
 - title: 'Tutorial: Writing an Interpreter with PyPy, Part 1 (PyPy blog)'
   url: https://morepypy.blogspot.com/2011/04/tutorial-writing-interpreter-with-pypy.html
   reason: Tracing-JIT route via RPython (2011); a good follow-up to the Bendersky series but an older toolchain.
-notes: 'Route: CMU 17-770 notes (VM design, object models, JIT tiers) with CS 6120 lessons 11-12 videos; the Bendersky series for a hands-on JIT; extend the clox mark-sweep GC built in the interpreters node (Crafting Interpreters ch. 26) to a copying or generational collector from the Handbook; study the MMTk guide or V8 posts for production examples. Crafting Interpreters ch. 25-26/30 and the Stanford CS 143 GC/JIT lectures were removed here after review R2 because they are already assigned in interpreters and compiler-construction. The hard prerequisites interpreters and computer-systems are right; compiler-construction would help for the JIT half (17-770 assumes compiler knowledge), so consider it a soft prereq. ML compilers are not in scope here. Declined review R2''s claim that CS 6120 lesson 12 has no video: the Fall 2025 page links two lesson-12 videos (''Dynamic Compilers'', ''Tracing via Speculation'').'
+notes: 'Route: CMU 17-770 notes (VM design, object models, JIT tiers) with CS 6120 lessons 11-12 videos; the Bendersky series for a hands-on JIT; extend the clox mark-sweep GC built in the interpreters node (Crafting Interpreters ch. 26) to a copying or generational collector from the Handbook; study the MMTk guide or V8 posts for production examples. Crafting Interpreters ch. 25-26/30 and the Stanford CS 143 GC/JIT lectures were removed here after review R2 because they are already assigned in interpreters and compiler-construction. The hard prerequisites interpreters and computer-systems are right; compiler-construction (a soft prerequisite here) helps for the JIT half, since 17-770 assumes compiler knowledge. ML compilers are not in scope here. Declined review R2''s claim that CS 6120 lesson 12 has no video: the Fall 2025 page links two lesson-12 videos (''Dynamic Compilers'', ''Tracing via Speculation'').'
 split_proposal: null
 prereq_changes: null
 open_questions:

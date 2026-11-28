@@ -89,7 +89,7 @@ resources:
   edition_or_term: NeurIPS 2020
   access: free
   use: 'The tutorial site: slides and recorded talk linked from the page.'
-  why: The authors' own spoken version of the tutorial paper; fastest orientation.
+  why: The authors' own spoken version of the tutorial paper; a compact orientation.
   verified: true
 - id: d2l-offline
   role: secondary

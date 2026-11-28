@@ -58,7 +58,7 @@ resources:
   edition_or_term: 'Live gallery: 126 models, last updated Nov 18 (page re-checked 2026-11-19); the earlier 2026-03-14 launch post (93 model cards) is https://sebastianraschka.com/blog/2026/llm-architecture-gallery.html'
   access: free
   use: Use the side-by-side diff tool and fact sheets (attention type, layer recipe, estimated KV-cache growth per token) when comparing two models; also at llm-gallery.com.
-  why: Quick lookup/reference of architecture facts across 90+ models; complements the narrative article.
+  why: Lookup/reference of architecture facts across 120+ models; complements the narrative article.
   verified: true
 - id: smol-playbook-arch
   role: secondary
@@ -145,7 +145,7 @@ resources:
   url: https://d2l.ai/chapter_recurrent-modern/index.html
   edition_or_term: 2nd edition, version 2026.11.26 (released 26 Nov 2026); free online, with a PyTorch PDF and a notebook per section
   access: free
-  use: 12.3-12.8 (linear recurrences and parallel scans, S4-style SSMs, selective SSMs and the Mamba layer, matrix-state recurrences and the Mamba-2 dual form, the delta rule and Gated DeltaNet in chunked form, hybrid architectures and the recall limits of a fixed state); 10.4 positional information (RoPE, ALiBi, NoPE); 10.6 windowed and linear attention; 11.3 the KV cache and cache reduction (GQA/MQA, low-rank KV, attention sinks); 11.7 mixture of experts and load balancing; Table 11.2 for model configurations.
+  use: 12.3-12.8 (linear recurrences and parallel scans, S4-style SSMs, selective SSMs and the Mamba layer, matrix-state recurrences and the Mamba-2 dual form, the delta rule and Gated DeltaNet in chunked form, hybrid architectures and the recall limits of a fixed state); 10.4 positional information (RoPE, ALiBi, NoPE); 10.6 windowed and linear attention; 11.3 the KV cache and cache reduction (GQA/MQA, low-rank KV, attention sinks); 11.7 mixture of experts and load balancing; Table 11.2.2 (architectures of seven open-weights model families) for model configurations.
   why: The best single text for the mechanics of SSMs, linear attention and the delta rule, derived and implemented; it replaces the visual blog guides. MLA gets one paragraph, and D2L ch. 31 (advanced architectures) is still an outline, so the architecture survey stays primary.
   verified: true
 - id: glu-rmsnorm

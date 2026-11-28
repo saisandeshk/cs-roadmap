@@ -30,7 +30,7 @@ resources:
   url: https://www.youtube.com/playlist?list=PLkoCa1tf0XjCU6GkAfRCkChOOSH6-JC_2
   edition_or_term: Lecture slides at https://github.com/marl-book/slides
   access: free
-  use: Watch the recorded lectures chapter by chapter alongside the book; do the three exercise sessions in https://github.com/marl-book/marl-book-exercises (Tuesday tabular IQL on Prisoners' Dilemma; Wednesday IA2C/MAA2C on Level-Based Foraging and RWARE; Thursday VDN/QMIX on SMAClite).
+  use: Watch the recorded lectures chapter by chapter alongside the book; do the three exercise sets in https://github.com/marl-book/marl-book-exercises (tabular IQL on Prisoners' Dilemma; IA2C/MAA2C on Level-Based Foraging and RWARE; VDN/QMIX on SMAClite).
   why: Authors' own lectures and exercises; the only complete public lecture + code-exercise set for MARL. No standard university course with public videos, so this is used as the "course".
   verified: true
 - id: farina-6s890

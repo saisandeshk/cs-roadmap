@@ -18,7 +18,7 @@ resources:
   url: https://pages.hmc.edu/harris/ddca/ddcarv.html
   edition_or_term: RISC-V Edition (Morgan Kaufmann/Elsevier, 2021; Elsevier still lists it as the latest edition, no 2025-26 edition found)
   access: paid
-  use: Ch. 6 (RISC-V ISA and assembly, as reference) and Ch. 7 (single-cycle, multicycle and pipelined RISC-V datapath and control, hazards, forwarding, stalls, branch prediction basics) including the SystemVerilog implementations of each core; Ch. 7.8 previews advanced microarchitecture.
+  use: Ch. 6 (RISC-V ISA and assembly, as reference) and Ch. 7 (single-cycle, multicycle and pipelined RISC-V datapath and control, hazards, forwarding, stalls, branch prediction basics) including the SystemVerilog implementations of each core; the advanced-microarchitecture section of Ch. 7 previews superscalar, out-of-order and branch prediction.
   why: The only mainstream textbook that derives all three RISC-V microarchitectures and gives complete HDL for each, directly matching the node scope (single-cycle, pipelined, hazards, forwarding, built in HDL). Companion HDL files and slides are free on the author page.
   verified: true
 - id: eecs151-fa26
@@ -122,7 +122,7 @@ considered:
 - title: MIT 6.1920 / 6.5900 (Bluespec-based labs)
   url: https://csg.csail.mit.edu/6.5900/
   reason: Labs are excellent but use Bluespec and a simulator; not the SystemVerilog/FPGA flow the node scope names.
-notes: 'Prerequisites are computer-architecture (G4; ISA, pipelining at the conceptual level) and hdl-and-fpga. This node is the implementation counterpart: build a single-cycle core, then a 5-stage pipelined RV32I core with forwarding, hazard handling and a simple branch predictor, and verify it with ISA tests. Suggested route: Harris ch. 7 plus ETH L9-L13 videos for concepts; implement the cores in SystemVerilog following the EECS 151 CPU spec; optionally FemtoRV/learn-fpga for a board demo. Branch-prediction basics are in Harris 7.8 and ETH L15b/L17 (advanced-microarchitecture). If a board is not available, Verilator simulation suffices. Primary course changed after review R2 from ETH DDCA (MIPS labs) to the EECS 151 RISC-V project; no RISC-V core-building course with both public videos and public autograding was confirmed.'
+notes: 'Prerequisites are computer-architecture (G4; ISA, pipelining at the conceptual level) and hdl-and-fpga. This node is the implementation counterpart: build a single-cycle core, then a 5-stage pipelined RV32I core with forwarding, hazard handling and a simple branch predictor, and verify it with ISA tests. Suggested route: Harris ch. 7 plus ETH L7-L13 videos for concepts; implement the cores in SystemVerilog following the EECS 151 CPU spec; optionally FemtoRV/learn-fpga for a board demo. Branch-prediction basics are in the advanced-microarchitecture section of Harris ch. 7 and in ETH L15b/L17 (advanced-microarchitecture). If a board is not available, Verilator simulation suffices. Primary course changed after review R2 from ETH DDCA (MIPS labs) to the EECS 151 RISC-V project; no RISC-V core-building course with both public videos and public autograding was confirmed.'
 split_proposal: null
 prereq_changes: null
 open_questions:

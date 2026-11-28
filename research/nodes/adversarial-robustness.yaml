@@ -135,13 +135,13 @@ resources:
 - id: mlsafety-robustness
   role: secondary
   kind: course
-  title: Intro to ML Safety, Week on Adversarial Robustness (Center for AI Safety)
+  title: Intro to ML Safety, Adversarial Robustness lectures (Center for AI Safety)
   by: Dan Hendrycks et al.
   url: https://course.mlsafety.org/
   edition_or_term: Site copyright 2023
   access: free
-  use: 'Adversarial Robustness unit: lecture, slides, notes and the coding assignment (PGD, white-box vs black-box, transferability, robustness certificates).'
-  why: A single-week public lecture and graded notebook if the full ETH course is too heavy.
+  use: 'Lecture 6 Adversarial Robustness (recording, slides, notes and the coding assignment: PGD, white-box vs black-box, transferability, robustness certificates) and lecture 7 Black Swan Robustness.'
+  why: A public lecture pair with a coding assignment if the full ETH course is too heavy.
   verified: true
   course:
     latest_term: 2023 materials
@@ -157,7 +157,7 @@ considered:
   url: https://cms.cispa.saarland/tml2025/
   reason: Flipped course with pre-recorded videos but access appears CMS-restricted; not verified.
 - title: Adversarial Robustness book (Chen and Liu)
-  url: https://adversarial-ml-tutorial.org/
+  url: https://www.sciencedirect.com/book/9780128240205/adversarial-robustness-for-machine-learning
   reason: Not opened; Kolter-Madry notes preferred.
 - title: Carlini, A Complete List of All Adversarial Example Papers
   url: https://nicholas.carlini.com/writing/2019/all-adversarial-example-papers.html
@@ -165,7 +165,7 @@ considered:
 - title: Adversarial ML Tutorial Chapter 5 (not completed)
   url: https://adversarial-ml-tutorial.org/
   reason: Chapter 5 "Beyond adversaries" listed as coming soon; certified defenses covered by RTAI/randomized smoothing instead.
-notes: 'The primary text (Kolter-Madry) covers only the classic half (adversarial examples and adversarial training); certified defenses, poisoning and prompt injection come from NIST AI 100-2, RTAI and papers. Prompt-injection practice (Gandalf, Tensor Trust, HackAPrompt) lives in evals-and-red-teaming. The scope is wide (classic robust ML + LLM security). Classic part: Kolter-Madry + Carlini evaluation + RTAI lectures. LLM part: GCG/prompt-injection papers and Simon Willison. ETH RTAI is the only recent course found covering this scope (Fall 2025 video playback unconfirmed; 2020 playlist is public) and its slides/exercises need a university login. The CAIS course provides one public week. Data poisoning is covered mostly by papers (Carlini 2023) rather than a structured course.'
+notes: 'The primary text (Kolter-Madry) covers only the classic half (adversarial examples and adversarial training); certified defenses, poisoning and prompt injection come from NIST AI 100-2, RTAI and papers. Prompt-injection practice (Gandalf, Tensor Trust, HackAPrompt) lives in evals-and-red-teaming. The scope is wide (classic robust ML + LLM security). Classic part: Kolter-Madry + Carlini evaluation + RTAI lectures. LLM part: GCG/prompt-injection papers and Simon Willison. ETH RTAI is the only recent course found covering this scope (Fall 2025 video playback unconfirmed; 2020 playlist is public) and its slides/exercises need a university login. The CAIS course provides public lectures 6-7 on this topic. Data poisoning is covered mostly by papers (Carlini 2023) rather than a structured course.'
 split_proposal: null
 prereq_changes: null
 open_questions:

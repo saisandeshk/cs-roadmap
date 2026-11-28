@@ -29,7 +29,7 @@ resources:
   url: https://www.aisafetybook.com/curriculum
   edition_or_term: Curriculum page (weeks 1-8 plus appendices); cohort course not currently run
   access: free
-  use: 'Follow the eight-week curriculum alongside the textbook: Week 1 AI fundamentals, 2 catastrophic AI risks, 3 single-agent safety, 4 safety engineering, 5 complex systems, 6 beneficial AI and machine ethics, 7 collective action problems, 8 governance. Each week links a chapter, a lecture video (YouTube, Center for AI Safety) and slides.'
+  use: 'Follow the curriculum alongside the textbook: Week 1 AI fundamentals, 2 catastrophic AI risks, 3 single-agent safety, 4 safety engineering, 5 complex systems, 6 beneficial AI and machine ethics, 7 collective action problems, 8 governance. Each week links a chapter, a lecture video (YouTube, Center for AI Safety) and slides.'
   why: Intro-level fit for this node (no technical or proof prerequisites; the course page says no prior technical AI knowledge is assumed) and it is the textbook author's own course, so lectures match the primary text; replaces the graduate-level Harvard course, kept as an advanced follow-up.
   verified: true
   course:
@@ -80,7 +80,7 @@ resources:
   url: https://course.mlsafety.org/
   edition_or_term: Course site (copyright 2023)
   access: free
-  use: Weeks 3-5 safety engineering (risk decomposition, accident models, black swans), robustness, monitoring (anomaly detection, transparency, trojans, emergent behavior), control (honest models, power aversion, machine ethics), systemic safety and x-risk discussion; most weeks have a recorded lecture, slides and notes, and several have coding assignments.
+  use: Lectures 3-5 safety engineering (risk decomposition, accident models, black swans), 6-7 robustness, 8-12 monitoring (anomaly detection, interpretable uncertainty, transparency, trojans, emergent behavior), 13-15 control (honest models, power aversion, machine ethics), 16-18 systemic safety, 19-22 existential risk discussion plus a review lecture; most lectures have a recording and slides, and several have notes and coding assignments.
   why: Fills the safety-engineering and ML-safety-research view (monitoring, robustness, alignment, systemic safety) that the textbook covers at a higher level; public lecture recordings and coding assignments.
   verified: true
   course:

@@ -29,7 +29,7 @@ resources:
   url: https://www.engineering.upenn.edu/~cis5000/current/index.html
   edition_or_term: Fall 2026
   access: free
-  use: Part III Type Systems (simply typed lambda calculus, type safety, subtyping) after Part I Logical Foundations and Part II Hoare Logic; the course site hosts the Lean versions of the Software Foundations volumes (LF, Hoare Logic, Type Systems) as HTML and.lean files and zips (sf-lf-lean.zip, sf-hl-lean.zip, sf-ts-lean.zip), plus the syllabus, schedule and Lean setup page.
+  use: Part III Type Systems (simply typed lambda calculus, type safety, subtyping) after Part I Logical Foundations and Part II Hoare Logic; the course site hosts the Lean versions of the Software Foundations volumes (LF, Hoare Logic, Type Systems) as HTML and .lean files and zips (sf-lf-lean.zip, sf-hl-lean.zip, sf-ts-lean.zip), plus the syllabus, schedule and Lean setup page.
   why: 'No public lecture videos: recordings are Canvas-only (enrolled) and homework is graded through Gradescope, so for public video use the OPLSS archives below. Chosen anyway because it is a current machine-checked course (Fall 2026 now uses Lean instead of Rocq) in which every type-safety proof is yours to write, and the full text and Lean source files are public. TAPL is the supplementary text. It is primarily a proof-assistant course; the Type Systems volume is one of its three parts.'
   verified: true
   course:
@@ -81,7 +81,7 @@ resources:
   url: https://www.cs.uoregon.edu/research/summerschool/summer26/topics.php
   edition_or_term: June 22 - July 4, 2026 (archives to 2002 at https://www.cs.uoregon.edu/research/summerschool/archives.html)
   access: free
-  use: Pick type-theory lecture series from the archive (e.g. 2017 'A Spectrum of Types', 2013-2016 'Types, Logic, Semantics and Verification' series) via https://www.cs.uoregon.edu/research/summerschool/archives.html; the 2026 edition (Rocq introduction, Iris separation logic, symbolic execution) is more relevant to program-verification.
+  use: Pick type-theory lecture series from the archive (e.g. 2017 'A Spectrum of Types', 2014-2016 'Types, Logic, Semantics and Verification' series) via https://www.cs.uoregon.edu/research/summerschool/archives.html; the 2026 edition (Rocq introduction, Iris separation logic, symbolic execution) is more relevant to program-verification.
   why: Rare public video lectures from leading researchers on type theory and semantics; links per year in the archive.
   verified: true
 - id: wadler-prop-types
@@ -103,7 +103,7 @@ resources:
   url: https://www.engineering.upenn.edu/~cis5000/current/lean.html
   edition_or_term: Fall 2026 (sf-ts-lean.zip linked from the course home page; Lean setup page linked here)
   access: free
-  use: 'After Stlc basics, complete the exercises in the Type Systems volume''s.lean files: progress and preservation for STLC, subtyping, and extensions (check the course''s note that the Type Systems volume is posted when available).'
+  use: 'After Stlc basics, complete the exercises in the Type Systems volume''s .lean files: progress and preservation for STLC, subtyping, and extensions (check the course''s note that the Type Systems volume is posted when available).'
   why: Checked, runnable proof exercises with immediate feedback from the Lean kernel; the closest thing to an autograder for type-safety proofs.
   verified: true
 - id: plai-types
@@ -133,7 +133,7 @@ considered:
 - title: Theorem Proving in Lean 4 / Functional Programming in Lean
   url: https://lean-lang.org/theorem_proving_in_lean4/
   reason: Lean fundamentals needed for CIS 5000; listed under program-verification.
-notes: 'PROMINENT CAVEAT: no course with public, current lecture videos was found for this node; the primary course (Penn CIS 5000) is enrolled-only for recordings, and OPLSS archives plus the DeepSpec 2017/2018 Coq lectures are the public video route. Route: TAPL ch. 1-11 and 13-16 with the CIS 5000 Lean volumes (or SF PLF in Rocq) for the proofs, then TAPL ch. 20 and 22-26 for recursive types and polymorphism. Choose Lean (CIS 5000''s current choice) or Rocq (SF, OPLSS 2026 introduction) and stay with it; the hard prereq discrete-math (induction, relations) is essential. Operational semantics appears in SF Smallstep/Imp and TAPL ch. 3-5; Penn''s order is proof-assistant intro -> Hoare logic -> type systems, so program-verification (Hoare part) could precede this node. Public video lectures are the weak spot; OPLSS archives and the DeepSpec 2017/2018 Coq lectures partially fill it.'
+notes: 'PROMINENT CAVEAT: no course with public, current lecture videos was found for this node; the primary course (Penn CIS 5000) is enrolled-only for recordings, and OPLSS archives plus the DeepSpec 2017/2018 Coq lectures are the public video route. Route: TAPL ch. 1-3 and 5-16 with the CIS 5000 Lean volumes (or SF PLF in Rocq) for the proofs, then TAPL ch. 20 and 22-26 for recursive types and polymorphism. Choose Lean (CIS 5000''s current choice) or Rocq (SF, OPLSS 2026 introduction) and stay with it; the hard prereq discrete-math (induction, relations) is essential. Operational semantics appears in SF Smallstep/Imp and TAPL ch. 3-5; Penn''s order is proof-assistant intro -> Hoare logic -> type systems, so program-verification (Hoare part) could precede this node. Public video lectures are the weak spot; OPLSS archives and the DeepSpec 2017/2018 Coq lectures partially fill it.'
 split_proposal: null
 prereq_changes: null
 open_questions:

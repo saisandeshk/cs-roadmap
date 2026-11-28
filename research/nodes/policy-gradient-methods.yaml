@@ -109,7 +109,7 @@ resources:
   url: https://sites.google.com/view/deep-rl-bootcamp/lectures
   edition_or_term: 2017 bootcamp
   access: free
-  use: Lectures on policy gradients (Abbeel), TRPO/PPO (Schulman), actor-critic/SAC, plus Schulman "Nuts and Bolts of Deep RL Experimentation"; the lab handouts are the problem sets.
+  use: Core lectures 4a (policy gradients and actor-critic, Abbeel), 5 (natural policy gradients, TRPO and PPO, Schulman) and 7 (SVG, DDPG, stochastic computation graphs), plus lecture 6, Schulman "Nuts and Bolts of Deep RL Experimentation"; the lab handouts are the problem sets.
   why: 'Hidden gem: recorded by the algorithm authors; the "nuts and bolts" talk is a unique source of debugging practice.'
   verified: true
 - id: cleanrl-ppo

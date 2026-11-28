@@ -97,7 +97,7 @@ resources:
   kind: course
   title: 'Hugging Face Deep RL Course, Unit 3: Deep Q-Learning with Atari'
   by: Hugging Face
-  url: https://huggingface.co/learn/deep-rl-course/unit0/introduction
+  url: https://huggingface.co/learn/deep-rl-course/unit3/introduction
   edition_or_term: Self-paced
   access: free
   use: Unit 3 Colab (DQN on Space Invaders with SB3 / RL Zoo) and Bonus Unit 2 (Optuna hyperparameter tuning).
@@ -149,7 +149,7 @@ resources:
 considered:
 - title: Murphy RL Overview Ch. 2 as primary-text
   url: https://arxiv.org/abs/2412.05265
-  reason: Most current but terse survey (a few paragraphs per extension, no distributional RL in Ch. 2); demoted to reference after review in favour of Plaat Ch. 3.
+  reason: Most current but terse survey (a few paragraphs per extension, no distributional RL in Ch. 2); kept as a reference; the primary text is D2L 2nd ed. 15.4 (Plaat Ch. 3 was primary until 2026-11-28).
 - title: Stanford CS224R Q-learning and off-policy lectures
   url: https://cs224r.stanford.edu/
   reason: Good second source (Spring 2025 videos public) but overlaps CS285 and has less value-based depth.

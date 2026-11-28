@@ -18,7 +18,7 @@ resources:
   edition_or_term: 7th edition (Morgan Kaufmann/Elsevier, Dec 2025; Hennessy, Patterson, Kozyrakis); 7e table of contents checked on the Elsevier page (Ch. 3 Instruction-Level Parallelism and Its Exploitation; App. C Pipelining)
   access: paid
   use: Ch. 3 (dynamic scheduling with scoreboarding and Tomasulo, reorder buffer and speculation, register renaming, multiple issue/superscalar, branch prediction from 2-bit to tournament/TAGE-style, SMT) with Appendix C (pipelining) as review; do the chapter case studies/exercises.
-  why: The current-edition standard reference; 7th edition appeared Dec 2025 with Kozyrakis added. Dense but correct and up to date on predictors and modern cores. Use Shen and Lipasti (below) for slower, more detailed treatment.
+  why: The current-edition standard reference; 7th edition appeared Dec 2025 with Kozyrakis added. Dense but correct and up to date on predictors and modern cores. Use Shen and Lipasti (below) for a more gradual, more detailed treatment.
   verified: true
 - id: eth-ddca
   role: primary-course
@@ -45,10 +45,10 @@ resources:
   title: 'Modern Processor Design: Fundamentals of Superscalar Processors'
   by: John Paul Shen, Mikko H. Lipasti
   url: https://www.waveland.com/
-  edition_or_term: Waveland Press reissue (print ISBN 9781478607830); McGraw-Hill original 2005
+  edition_or_term: Waveland Press reissue (2013; print ISBN 9781478607830); McGraw-Hill original 2005 (chapter numbers below follow the original)
   access: paid
-  use: Ch. 3-5 (superscalar organization, instruction flow incl. branch prediction, register data flow/renaming), Ch. 6-7 (the PowerPC 620 and Intel P6 case studies). Read after CAQA Ch. 3 for depth.
-  why: Still the most detailed single book on superscalar and out-of-order design with end-to-end case studies of real cores; older than CAQA 7e so predictors and SMT are lighter. Publisher page could not be opened (site blocks scripted access).
+  use: 'Ch. 4-5 (superscalar organization and techniques: instruction flow incl. branch prediction, register data flow/renaming, memory data flow), Ch. 6-7 (the PowerPC 620 and Intel P6 case studies) and Ch. 9-11 (advanced instruction flow, advanced register data flow, executing multiple threads). Read after CAQA Ch. 3 for depth.'
+  why: Still the most detailed single book on superscalar and out-of-order design with end-to-end case studies of real cores; older than CAQA 7e (2005), so recent predictor designs such as TAGE are not covered. Publisher page could not be opened (site blocks scripted access).
   verified: false
 - id: berkeley-cs152
   role: secondary
@@ -58,7 +58,7 @@ resources:
   url: https://inst.eecs.berkeley.edu/~cs152/sp26/
   edition_or_term: Spring 2026
   access: free
-  use: Lectures 12-14 (OoO 1-3), 15 (branch prediction), discussion 6-7 (OoO; physical register files and branch prediction) with worksheets and solutions, and Labs 1-6 on Chipyard (public lab pages with directed and open-ended questions) for hands-on exploration of real cores such as BOOM.
+  use: Lectures 12-14 (OoO 1-3), 15 (branch prediction), discussion 6-7 (OoO; physical register files and branch prediction) with worksheets and solutions, and Labs 1-5 on Chipyard (public lab pages with directed and open-ended questions) for hands-on exploration of real cores such as BOOM.
   why: Newest term with public slides, worksheets/solutions and lab write-ups built on Chipyard; the lab-based, measure-a-real-core approach complements ETH's lectures.
   verified: true
   course:

@@ -169,7 +169,7 @@ considered:
   reason: Good lecture slides on MCTS/AlphaGo and world models; videos enrolled-only (Winter 2026).
 - title: Plaat, Deep Reinforcement Learning (textbook; model-based RL chapter)
   url: https://arxiv.org/abs/2201.02135
-  reason: Textbook alternative to the Moerland survey (Dyna, MuZero, Dreamer-style); also used in deep-value-based-rl as primary-text.
+  reason: Textbook alternative to the Moerland survey (Dyna, MuZero, Dreamer-style); was the primary text of deep-value-based-rl until 2026-11-28 (now considered there).
 - title: Kochenderfer, Algorithms for Decision Making (online planning, MPC chapters)
   url: https://algorithmsbook.com/
   reason: Excellent on planning/POMDPs; less on learned deep models.

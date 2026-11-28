@@ -78,7 +78,7 @@ resources:
   edition_or_term: Self-paced; welcome page (re-checked 2026-11-19) lists units 1-4 as released and RL / synthetic-data units as 'October' / 'November' with no year (likely a 2025 plan, no content in the sidebar)
   access: free
   use: 'Sidebar unit order: Unit 1 Instruction Tuning (SFT, chat templates), Unit 2 Preference Alignment (DPO), Unit 3 Vision Language Models (optional), Unit 4 Model Evaluation (custom domain evals); the welcome-page syllabus table numbers evaluation as unit 2 and preference alignment as unit 3. Use TRL (https://huggingface.co/docs/trl/index) SFTTrainer and DPOTrainer.'
-  why: Runs on a single modest GPU with TRL; the fastest hands-on loop for SFT + DPO that the book and lectures do not provide.
+  why: Runs on a single modest GPU with TRL; a direct hands-on loop for SFT + DPO that the book and lectures do not provide.
   verified: true
   course:
     latest_term: 'Rolling cohort (dates on page: October/November planned units)'

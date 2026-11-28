@@ -19,7 +19,7 @@ resources:
   url: https://shop.elsevier.com/books/computer-architecture/hennessy/978-0-443-15406-5
   edition_or_term: 7th edition (Morgan Kaufmann/Elsevier, Dec 2025; Hennessy, Patterson, Kozyrakis)
   access: paid
-  use: App. B (cache review), Ch. 2 (ten cache optimizations, prefetching, DRAM and DRAM organization, virtual memory/protection, memory-hierarchy case studies), Ch. 5 (symmetric and distributed shared-memory coherence, directory protocols, synchronization, consistency overview, interconnects).
+  use: App. B (cache review), Ch. 2 (ten cache optimizations, prefetching, DRAM and DRAM organization, virtual memory/protection, memory-hierarchy case studies), Ch. 5 (symmetric and distributed shared-memory coherence, directory protocols, synchronization, consistency overview) and online App. F (interconnection networks).
   why: Broadest single treatment of every item in the scope (cache design, prefetching, DRAM, coherence, consistency, interconnect) at consistent quality and now updated for 2025; the specialist references below add depth where it is thin (consistency and DRAM).
   verified: true
 - id: eth-comparch
@@ -50,8 +50,8 @@ resources:
   edition_or_term: Second edition (Synthesis Lectures on Computer Architecture, Morgan and Claypool, 2020); open access
   access: free
   use: Consistency chapters (SC, TSO/x86, relaxed models, litmus tests), then coherence (snooping and directory protocols with state tables), then the new chapters on GPU/accelerator consistency and on formal tools. Read after CAQA Ch. 5 and ETH L20-L21.
-  why: The authoritative short treatment of the two hardest parts of the scope; the second edition is open access. The Springer page returned a bot challenge, so the access status comes from the publisher listing and library records (OAPEN).
-  verified: false
+  why: The authoritative short treatment of the two hardest parts of the scope; the second edition is open access (confirmed by the SIGARCH announcement and the OAPEN record; the Springer page itself blocks scripted fetches).
+  verified: true
 - id: berkeley-cs152
   role: secondary
   kind: course
@@ -150,5 +150,4 @@ split_proposal: null
 prereq_changes: null
 open_questions:
 - ETH Fall 2026 lecture videos are linked from the schedule as YouTube watch URLs; playback could not be tested (HTTP 429 from YouTube), so assumed public like earlier terms.
-- Springer/Primer page not openable by script (bot challenge); open-access status taken from search results and the OAPEN record.
 last_verified: '2026-11-18'

@@ -251,5 +251,4 @@ split_proposal: null
 prereq_changes: null
 open_questions:
 - nlp.stanford.edu/IR-book returned HTTP 503 repeatedly from the sandbox; the Cambridge URL is verified and the free-text claim comes from the CS276 page that links it.
-- 'SLP3 11.pdf: index page lists ch. 11 ''Information Retrieval and RAG'' with slides and 11.pdf returns application/pdf over http (re-checked 2026-11-19); section 11.3 dense-retrieval placement not re-read.'
 last_verified: '2026-11-28'

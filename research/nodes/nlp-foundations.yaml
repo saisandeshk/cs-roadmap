@@ -19,7 +19,7 @@ resources:
   url: https://web.stanford.edu/~jurafsky/slp3/
   edition_or_term: 'Online draft released 2026-08-19 (previous drafts: Jan 2026, Aug 2025)'
   access: free
-  use: 'Vol. I ch. 2 Words and Tokens (incl. edit distance), ch. 3 N-gram LMs (perplexity, smoothing), ch. 4 Logistic Regression and Text Classification (evaluation: P/R/F1, significance), ch. 5 Embeddings (word2vec, GloVe), ch. 6 Neural Networks. Vol. II ch. 9 Masked LMs, ch. 13 Machine Translation and ch. 14 RNNs/LSTMs for seq2seq and linguistic-structure background. Skim ch. 1 for the framing; ch. 7-8 (Transformers/pretraining, post-training) belong to the language-modeling and post-training nodes. Slides (pptx/pdf) are published per chapter.'
+  use: 'Vol. I ch. 2 Words and Tokens (incl. edit distance), ch. 3 N-gram LMs (perplexity, smoothing), ch. 4 Logistic Regression and Text Classification (evaluation: P/R/F1, significance), ch. 5 Embeddings (word2vec, GloVe), ch. 6 Neural Networks. Vol. II ch. 9 Masked LMs, ch. 13 Machine Translation and ch. 14 RNNs/LSTMs for seq2seq and linguistic-structure background. Vol. III ch. 18 (POS tagging and NER), ch. 19 (CFGs and constituency parsing) and ch. 20 (dependency parsing) for the linguistic-structure scope item. Skim ch. 1 for the framing; ch. 7-8 (Transformers/pretraining, post-training) belong to the language-modeling and post-training nodes. Slides (pptx/pdf) are published per chapter.'
   why: 'The standard NLP textbook, rewritten around LLMs and still updated twice a year; free; covers exactly the classic-tasks / vectors / evaluation / seq2seq ground this node needs, with a statistically careful treatment of evaluation. Note: ch. 12 (Agents) is listed as not yet written.'
   verified: true
 - id: cs224n
@@ -30,7 +30,7 @@ resources:
   url: https://web.stanford.edu/class/cs224n/
   edition_or_term: Winter 2026
   access: free
-  use: Word vectors and word2vec (A1), neural nets/backprop and dependency parsing (A2), RNNs/seq2seq/attention, self-attention and Transformers (A3), pretraining, and LLM benchmarking/evaluation (A4). Watch the Spring 2024 lectures; use the Winter 2026 slides/assignments (assignments_w26/a1-a4) for the fresher material. The LLM-heavy second half overlaps language-modeling/post-training; stop after the Transformer/pretraining lectures if time is short.
+  use: Word vectors and word2vec (A1), neural nets/backprop and dependency parsing (A2), RNNs/seq2seq/attention, self-attention and Transformers (A3), pretraining, and LLM benchmarking/evaluation (A4). Watch the Spring 2024 lectures; use the Winter 2026 slides/assignments (assignments_w26/a1-a4) for the fresher material. The LLM-heavy second half overlaps language-modeling/post-training; stop after the Transformer/pretraining lectures if you only need the classic NLP half.
   why: 'Best public NLP-with-deep-learning course: strong lectures from Manning, real programming assignments, and the Winter 2026 offering has been refreshed for the LLM era (A4 is LLM evaluation). Public videos lag the current term.'
   verified: true
   course:
@@ -72,7 +72,7 @@ resources:
   edition_or_term: Current web version
   access: free
   use: 'Chapters 1-4: linguistic annotations (tokens, POS, dependencies, NER), rule-based matching, pipelines/components, training a custom pipeline.'
-  why: Classic-NLP pipeline practice (tagging, parsing, NER, matcher rules) that the LLM-first courses skip; hands-on in the browser and fast.
+  why: Classic-NLP pipeline practice (tagging, parsing, NER, matcher rules) that the LLM-first courses skip; hands-on in the browser.
   verified: true
 - id: hf-llm-course-nlp-tasks
   role: secondary
@@ -110,7 +110,7 @@ resources:
   edition_or_term: 3rd edition (online)
   access: free
   use: Look up ch. 1-3 (corpora, tokenization), ch. 5 tagging, ch. 6 classification, ch. 8 parsing when a linguistic-structure concept (POS tags, CFGs, treebanks) is unfamiliar.
-  why: The most accessible free source on linguistic structure (grammar, tagging, parsing) that SLP3's LLM-first reordering now treats briefly.
+  why: The most accessible free source on linguistic structure (grammar, tagging, parsing) with runnable code, as a hands-on companion to SLP3 Vol. III.
   verified: true
 considered:
 - title: CMU 11-711 Advanced NLP (Spring 2026, Sean Welleck; Fall 2025; Fall 2024 Neubig)
@@ -128,10 +128,9 @@ considered:
 - title: Hands-On Large Language Models (Alammar, Grootendorst)
   url: https://github.com/HandsOnLLM/Hands-On-Large-Language-Models
   reason: 'Good applied intro (ch. 1-5: tokens, embeddings, classification, clustering) but better placed in retrieval/llm-applications.'
-notes: 'NLP Foundations is deliberately light on LLM internals (language-modeling and post-training own those). Primary route: SLP3 ch. 2-6 and 9 alongside the CS224N lectures (Spring 2024 videos) and A1-A3; spaCy course for classic pipeline practice. CS224N Winter 2026 video recordings are on Canvas only (enrolled students). The 2023-24-era public YouTube playlist is the newest public one found on the course page''s ''Lecture Videos'' list. Coverage caveat: SLP3 has no parsing/linguistic-structure chapter, so the ''linguistic structure'' scope item rests on the CS224N dependency-parsing lecture and A2, the spaCy course and the NLTK book (Eisenstein, in considered, is optional depth on parsing/syntax).'
+notes: 'NLP Foundations is deliberately light on LLM internals (language-modeling and post-training own those). Primary route: SLP3 ch. 2-6 and 9 alongside the CS224N lectures (Spring 2024 videos) and A1-A3; spaCy course for classic pipeline practice. CS224N Winter 2026 video recordings are on Canvas only (enrolled students). The 2023-24-era public YouTube playlist is the newest public one found on the course page''s ''Lecture Videos'' list. Coverage note: the Aug 2026 SLP3 draft has Volume III chapters on linguistic structure (ch. 18 sequence labeling, ch. 19 constituency parsing, ch. 20 dependency parsing), which carry the ''linguistic structure'' scope item together with the CS224N dependency-parsing lecture and A2, the spaCy course and the NLTK book (Eisenstein, in considered, is optional depth on parsing/syntax).'
 split_proposal: null
 prereq_changes: null
 open_questions:
-- web.stanford.edu over HTTPS timed out from my sandbox (000); SLP3 and CS224N pages were opened over HTTP/redirect and via cs224n.stanford.edu, so the https URLs are believed correct but were not fetched directly.
 - Could not confirm whether Winter 2025 CS224N lecture videos are public; the course page lists Spring 2024 as the newest public playlist.
 last_verified: '2026-11-28'
