@@ -33,7 +33,7 @@ resources:
   why: Intro-level fit for this node (no technical or proof prerequisites; the course page says no prior technical AI knowledge is assumed) and it is the textbook author's own course, so lectures match the primary text; replaces the graduate-level Harvard course, kept as an advanced follow-up.
   verified: true
   course:
-    latest_term: Self-paced curriculum page (cohort course not currently being run)
+    latest_term: On-demand curriculum page (cohort course not currently being run)
     latest_url: https://www.aisafetybook.com/curriculum
     videos: public
     assignments: none
@@ -101,7 +101,7 @@ resources:
   why: Short video format if reading a textbook is not suitable; needs a Coursera account.
   verified: true
   course:
-    latest_term: Current (self-paced)
+    latest_term: Current (on-demand)
     latest_url: https://www.coursera.org/learn/intro-to-ai-safety/
     videos: unknown
     assignments: none

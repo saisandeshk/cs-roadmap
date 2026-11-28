@@ -83,10 +83,10 @@ resources:
   edition_or_term: Current web version
   access: free
   use: Ch. 5 Datasets, ch. 6 Tokenizers (BPE/WordPiece/Unigram walk-through), ch. 7 token classification, masked LM fine-tuning, translation, summarization, extractive QA. Skip chapters 1-4 if you already know the Transformers library.
-  why: Practical seq2seq/QA/NER fine-tuning with modern tooling; complements the theory in SLP3. Self-paced, no assignments to submit.
+  why: Practical seq2seq/QA/NER fine-tuning with modern tooling; complements the theory in SLP3. On-demand, no assignments to submit.
   verified: true
   course:
-    latest_term: Rolling (self-paced)
+    latest_term: Rolling (on-demand)
     latest_url: https://huggingface.co/learn/llm-course/chapter7/1
     videos: none
     assignments: none

@@ -30,7 +30,7 @@ resources:
   title: LLM Zoomcamp 2026 (DataTalks.Club)
   by: Alexey Grigorev, Will Russell, Timur Kamaliev (DataTalks.Club)
   url: https://github.com/DataTalksClub/llm-zoomcamp
-  edition_or_term: 2026 cohort (started 2026-06-08; homework and project deadlines closed by Sep 2026); material stays open for self-paced use
+  edition_or_term: 2026 cohort (started 2026-06-08; homework and project deadlines closed by Sep 2026); material stays open for independent study
   access: free
   use: 'Module 1 Agentic RAG (keyword-search RAG, then function calling), Module 2 Vector Search (embeddings, minsearch, sqlitesearch, PGVector), Module 4 Evaluation (retrieval metrics and answer quality, offline and online, LLM-as-judge), Module 6 Best Practices (hybrid search, reranking). Modules 3, 5 and 7 and the capstone are used by llm-applications. Homework is self-checked; about $1-5 in API credits, no GPU. Playlist: https://www.youtube.com/playlist?list=PL3MmuxUbc_hLZFNgSad56pDBKK8KO0XIv'
   why: 'Only free course found that builds the whole RAG pipeline (retrieval, vector search, hybrid/rerank) and evaluates it, with public pre-recorded lectures and checkable homework. Gap: dense-retrieval theory is thin, so pair with SLP3 ch. 11 and the Lin et al. text-ranking survey.'

@@ -91,13 +91,13 @@ resources:
   title: Hugging Face AI Agents Course
   by: Hugging Face
   url: https://huggingface.co/learn/agents-course/unit0/introduction
-  edition_or_term: 'Current (self-paced; units: fundamentals, smolagents/LangGraph/LlamaIndex, use cases, final assignment; bonus units on function-calling fine-tuning and observability)'
+  edition_or_term: 'Current (on-demand; units: fundamentals, smolagents/LangGraph/LlamaIndex, use cases, final assignment; bonus units on function-calling fine-tuning and observability)'
   access: free
   use: Unit 1 agent fundamentals (tools, thoughts, actions, observations, chat templates), unit 2 frameworks (smolagents, LangGraph, LlamaIndex), bonus unit 2 (observability/evaluation), and the final assignment (build an agent for a benchmark, https://huggingface.co/learn/agents-course/unit4/introduction).
   why: Free, hands-on first agent build with three frameworks and a graded-style benchmark challenge; good before CMU A1.
   verified: true
   course:
-    latest_term: Rolling (self-paced)
+    latest_term: Rolling (on-demand)
     latest_url: https://huggingface.co/learn/agents-course/unit0/introduction
     videos: none
     assignments: public

@@ -98,13 +98,13 @@ resources:
   title: 'Hugging Face Deep RL Course, Unit 3: Deep Q-Learning with Atari'
   by: Hugging Face
   url: https://huggingface.co/learn/deep-rl-course/unit3/introduction
-  edition_or_term: Self-paced
+  edition_or_term: On-demand
   access: free
   use: Unit 3 Colab (DQN on Space Invaders with SB3 / RL Zoo) and Bonus Unit 2 (Optuna hyperparameter tuning).
   why: A guided end-to-end Atari DQN run with hyperparameter-tuning practice.
   verified: true
   course:
-    latest_term: Self-paced (current docs)
+    latest_term: On-demand (current docs)
     latest_url: https://huggingface.co/learn/deep-rl-course/unit0/introduction
     videos: none
     assignments: public

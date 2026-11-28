@@ -34,7 +34,7 @@ resources:
   why: Written by TLA+'s creator, this is the authoritative teaching of the mathematical way of thinking about specifications (state machines, invariants, liveness, refinement). The Transaction Commit, Two-Phase Commit and Paxos Commit lectures map directly onto the distributed-systems nodes. It is a recorded course, not a live term, and is demanding by design.
   verified: true
   course:
-    latest_term: Recorded 2021 course (self-paced; page last modified Oct 2021)
+    latest_term: Recorded 2021 course (on-demand; page last modified Oct 2021)
     latest_url: https://lamport.azurewebsites.net/video/videos.html
     videos: public
     assignments: unknown

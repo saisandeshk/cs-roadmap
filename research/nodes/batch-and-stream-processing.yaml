@@ -161,7 +161,7 @@ resources:
   why: 'Gap: short video modules with runnable exercises for Flink and Kafka Streams. Vendor material, so cross-check concepts against the Apache docs.'
   verified: true
   course:
-    latest_term: Rolling (self-paced)
+    latest_term: Rolling (on-demand)
     latest_url: https://developer.confluent.io/courses/
     videos: public
     assignments: public

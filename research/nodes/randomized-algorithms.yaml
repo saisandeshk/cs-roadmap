@@ -101,7 +101,7 @@ resources:
   verified: true
 considered:
 - title: Motwani and Raghavan, Randomized Algorithms
-  url: https://www.cambridge.org/core/books/randomized-algorithms/
+  url: https://www.cambridge.org/core/books/randomized-algorithms/6A3E5CD760B0DDBA3794A100EE2843E8
   reason: Classic (1995) but terse and dated; URL not confirmed (404 at guessed path); M&U 2e preferred.
 - title: Alon and Spencer, The Probabilistic Method (4th ed.)
   url: https://www.wiley.com/en-us/The+Probabilistic+Method%2C+4th+Edition-p-9781119061953

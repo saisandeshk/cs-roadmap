@@ -154,13 +154,13 @@ resources:
   title: Hugging Face Deep RL Course, Units 4, 6 and 8
   by: Hugging Face
   url: https://huggingface.co/learn/deep-rl-course/unit0/introduction
-  edition_or_term: Self-paced
+  edition_or_term: On-demand
   access: free
   use: Unit 4 (REINFORCE in PyTorch), Unit 6 (A2C on robotics environments), Unit 8 Parts 1-2 (PPO, from scratch and with Doom).
   why: Gentler notebook route for learners who need scaffolding before CS 285 homework.
   verified: true
   course:
-    latest_term: Self-paced (current docs)
+    latest_term: On-demand (current docs)
     latest_url: https://huggingface.co/learn/deep-rl-course/unit0/introduction
     videos: none
     assignments: public

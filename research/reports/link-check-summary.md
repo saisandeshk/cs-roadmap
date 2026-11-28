@@ -1,9 +1,16 @@
-# Link check summary (re-run 2026-11-19, after review fixes)
+# Link check summary (re-run 2026-11-28, after the final review)
 
-`research/tools/check_links.py` over all node files: **1,829 links (1,269 unique): 1,638 ok, 148 blocked, 42 error, 1 broken.**
+`research/tools/check_links.py` over all node files: **1,914 links (1,297 unique): 1,752 ok, 153 blocked, 8 error, 1 broken.**
 
-- **blocked (148):** sites that refuse automated clients (401/403/429: O'Reilly, Springer, github.com via proxy policy, YouTube rate limits, Cloudflare). Not evidence of dead links; see `link-check.tsv`.
-- **error (42):** environment, not dead links. `web.stanford.edu`, `cme296.stanford.edu`, `incompleteideas.net` and `cms.cispa.saarland` fail TLS through this environment's proxy; `www.redbook.io` and `timroughgarden.org` answer over HTTP (the latter 406 to scripted clients). Unreachable from this environment entirely: `web.stanford.edu/~boyd/*`, `web.stanford.edu/class/ee364a/`, `csapp.cs.cmu.edu`.
-- **broken (1):** `waveland.com` (Shen & Lipasti publisher) returns 406/409 to scripted clients; marked `verified: false` in its node.
+- **blocked (153):** sites that refuse automated clients (401/403/429: github.com, O'Reilly, Springer, Wiley, publishers,
+  YouTube rate limits, Cloudflare). Not evidence of dead links; see `link-check.tsv`.
+- **error (8):** this environment's network, not dead links. `incompleteideas.net` (Sutton and Barto, 6 uses),
+  `beginners.re` and `www.redbook.io` do not answer through the proxy here; Redbook answers over plain HTTP.
+- **broken (1):** `waveland.com` (Shen and Lipasti publisher) returns 406/409 to scripted clients; marked
+  `verified: false` in its node.
 
-First run (2026-11-18) found one genuinely broken URL (MIT 6.1200J problem sets), which was fixed.
+The final review also checked every URL mentioned anywhere in the node text (2,084 unique, including links inside
+`use` and `notes`). Dead links found there were all in `considered` lists and were replaced with current pages
+(No Starch, Cambridge Core, Hao Su's course, The Log / I Heart Logs, the Hitchhiker's Guide to Logical Verification).
+
+Earlier runs: 2026-11-18 found one genuinely broken URL (MIT 6.1200J problem sets), fixed; 2026-11-19 found none.

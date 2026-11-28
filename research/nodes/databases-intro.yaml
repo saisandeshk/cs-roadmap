@@ -138,7 +138,7 @@ resources:
   why: 'Gap: the founding paper, short and still readable; gives the ''why'' behind the relational model.'
   verified: true
 considered:
-- title: Stanford Databases self-paced courses (Jennifer Widom) on edX
+- title: Stanford Databases courses (Jennifer Widom) on edX
   url: https://www.edx.org/learn/databases
   reason: Excellent short video modules on relational algebra, SQL and design theory with free audit, but split across five courses and platform-gated; used as an alternative explanation rather than a primary.
 - title: Database Management Systems (Ramakrishnan and Gehrke), 3rd edition

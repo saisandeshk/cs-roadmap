@@ -67,13 +67,13 @@ resources:
   title: A Beginner's Guide to Linux Kernel Development (LFD103)
   by: Linux Foundation (Shuah Khan et al.)
   url: https://training.linuxfoundation.org/training/a-beginners-guide-to-linux-kernel-development-lfd103/
-  edition_or_term: free self-paced course
+  edition_or_term: free on-demand course
   access: free
   use: 'Do the full free course: development process, tools, first patch; then send a small fix (e.g., to a staging driver) following the KernelNewbies FirstKernelPatch steps.'
   why: Covers the node's kernel-development-workflow item (mailing lists, checkpatch, git send-email, maintainers) as a structured free course; the single home for that item.
   verified: true
   course:
-    latest_term: self-paced
+    latest_term: on-demand
     latest_url: https://training.linuxfoundation.org/training/a-beginners-guide-to-linux-kernel-development-lfd103/
     videos: public
     assignments: partial

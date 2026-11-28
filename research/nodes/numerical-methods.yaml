@@ -38,7 +38,7 @@ resources:
   why: 'Video-bearing course for the numerical-linear-algebra core: every unit has embedded YouTube videos, homeworks with answers and programming activities, and it covers conditioning, floating point and backward error analysis explicitly. It does not cover ODE solvers: use FNC chapter 6 (Initial-value problems for ODEs) for that part of the scope.'
   verified: true
   course:
-    latest_term: Self-paced online book (current site); ulaff.net lists the edX offering as running Jan 2022 through Dec 2027 (edX page renders client-side and could not be read)
+    latest_term: On-demand online book (current site); ulaff.net lists the edX offering as running Jan 2022 through Dec 2027 (edX page renders client-side and could not be read)
     latest_url: https://ulaff.net/
     videos: public
     public_videos_term: Current online book (embedded YouTube videos)

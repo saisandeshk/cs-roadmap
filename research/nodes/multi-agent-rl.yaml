@@ -119,13 +119,13 @@ resources:
   title: 'Hugging Face Deep RL Course, Unit 7: Multi-Agents and AI vs AI'
   by: Hugging Face
   url: https://huggingface.co/learn/deep-rl-course/unit0/introduction
-  edition_or_term: Self-paced
+  edition_or_term: On-demand
   access: free
   use: 'Unit 7: SoccerTwos with Unity ML-Agents self-play and leaderboard evaluation.'
   why: Low-friction self-play experiment with a public leaderboard.
   verified: true
   course:
-    latest_term: Self-paced (current docs)
+    latest_term: On-demand (current docs)
     latest_url: https://huggingface.co/learn/deep-rl-course/unit0/introduction
     videos: none
     assignments: public

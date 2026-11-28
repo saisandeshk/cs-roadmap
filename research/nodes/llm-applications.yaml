@@ -93,7 +93,7 @@ resources:
   title: 'LLM Zoomcamp 2026: orchestration, monitoring and end-to-end project (DataTalks.Club)'
   by: DataTalks.Club (Grigorev, Russell, Kamaliev)
   url: https://github.com/DataTalksClub/llm-zoomcamp
-  edition_or_term: 2026 cohort (Jun-Sep 2026); self-paced use, homework self-checked
+  edition_or_term: 2026 cohort (Jun-Sep 2026); open for independent study, homework self-checked
   access: free
   use: Module 3 Orchestration (Kestra), Module 5 Monitoring (user feedback, system health, live dashboards), Module 7 end-to-end project example and the capstone (ingest, retrieve, assemble prompts, evaluate, UI, monitoring). Modules 1, 2, 4 and 6 (RAG, vector search, retrieval evaluation, hybrid search/rerank) are read in retrieval-and-rag, where this course is the primary-course. About $1-5 in API credits, no GPU.
   why: Current, graded-style, free practice for application-level production concerns (orchestration, monitoring, feedback) that the archived Anthropic courses repo and the lecture material do not give.

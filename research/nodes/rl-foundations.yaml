@@ -98,13 +98,13 @@ resources:
   title: Hugging Face Deep RL Course, Units 0-2
   by: Thomas Simonini, Hugging Face
   url: https://huggingface.co/learn/deep-rl-course/unit0/introduction
-  edition_or_term: Self-paced; Units 0-8 plus bonus units
+  edition_or_term: On-demand; Units 0-8 plus bonus units
   access: free
   use: Unit 1 (RL framework, LunarLander with SB3) and Unit 2 (Q-learning from scratch on FrozenLake and Taxi, with a hub-submitted agent). Skip the later units here (they reappear in deep-value and policy-gradient nodes).
   why: Gentle, notebook-driven first contact with the training loop; a lower-barrier alternative if Sutton-Barto exercises feel abstract.
   verified: true
   course:
-    latest_term: Self-paced (current docs)
+    latest_term: On-demand (current docs)
     latest_url: https://huggingface.co/learn/deep-rl-course/unit0/introduction
     videos: none
     assignments: public

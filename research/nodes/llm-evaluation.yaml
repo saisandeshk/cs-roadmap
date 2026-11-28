@@ -71,7 +71,7 @@ resources:
   why: Free, hands-on workflow practice for judges and application-level evals that complements the lecture-only primary course; page shows an email sign-up form.
   verified: true
   course:
-    latest_term: Rolling (self-paced)
+    latest_term: Rolling (on-demand)
     latest_url: https://www.evidentlyai.com/llm-evaluation-course-practice
     videos: unknown
     assignments: public

@@ -20,7 +20,7 @@ resources:
   edition_or_term: 9th edition (Pearson, published summer 2025)
   access: paid
   use: 'Ch. 1 (Internet, layering, delay/loss/throughput), Ch. 2 (application layer: HTTP incl. HTTP/3 and QUIC, DNS, CDNs, socket programming), Ch. 3 (transport: reliable data transfer, TCP, congestion control), Ch. 4-5 (network layer data plane and control plane: IP, NAT, OSPF, BGP), Ch. 6 (link layer, Ethernet, ARP). Skim Ch. 7-8 (wireless, security) later.'
-  why: The standard, best-paced first treatment of networking; the authors' site bundles free companion lectures, knowledge checks, interactive problems and Wireshark labs, and the 9th edition is current (HTTP/3, QUIC, datacenter and CDN material). Covers every item in the node scope including socket programming.
+  why: The standard, best-structured first treatment of networking; the authors' site bundles free companion lectures, knowledge checks, interactive problems and Wireshark labs, and the 9th edition is current (HTTP/3, QUIC, datacenter and CDN material). Covers every item in the node scope including socket programming.
   verified: true
 - id: cs168-fa26
   role: primary-course

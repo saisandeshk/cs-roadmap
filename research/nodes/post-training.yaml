@@ -75,7 +75,7 @@ resources:
   title: Hugging Face smol course (instruction tuning, evaluation, preference alignment)
   by: Hugging Face
   url: https://huggingface.co/learn/smol-course
-  edition_or_term: Self-paced; welcome page (re-checked 2026-11-19) lists units 1-4 as released and RL / synthetic-data units as 'October' / 'November' with no year (likely a 2025 plan, no content in the sidebar)
+  edition_or_term: On-demand; welcome page (re-checked 2026-11-19) lists units 1-4 as released and RL / synthetic-data units as 'October' / 'November' with no year (likely a 2025 plan, no content in the sidebar)
   access: free
   use: 'Sidebar unit order: Unit 1 Instruction Tuning (SFT, chat templates), Unit 2 Preference Alignment (DPO), Unit 3 Vision Language Models (optional), Unit 4 Model Evaluation (custom domain evals); the welcome-page syllabus table numbers evaluation as unit 2 and preference alignment as unit 3. Use TRL (https://huggingface.co/docs/trl/index) SFTTrainer and DPOTrainer.'
   why: Runs on a single modest GPU with TRL; a direct hands-on loop for SFT + DPO that the book and lectures do not provide.
@@ -109,7 +109,7 @@ resources:
   why: Concise practical SFT walkthrough with a library; complements the from-scratch notebooks.
   verified: true
   course:
-    latest_term: Rolling (self-paced)
+    latest_term: Rolling (on-demand)
     latest_url: https://huggingface.co/learn/llm-course/chapter11/1
     videos: none
     assignments: none
