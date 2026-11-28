@@ -124,7 +124,7 @@ resources:
   title: 'Mini-LSM: build a database storage engine in Rust'
   by: Alex Chi Z (skyzh)
   url: https://skyzh.github.io/mini-lsm/
-  edition_or_term: current three-week guided course (complete)
+  edition_or_term: current guided course (complete)
   access: free
   use: Do week 1 (memtable, SSTs, merge iterators, a working engine) and week 2 (compaction strategies, manifest, write-ahead log for crash recovery); week 3 (MVCC and transactions) is optional and database-oriented. Basic Rust needed; tests are provided.
   why: 'Hidden gem: a structured, tested exercise path for log-structured storage in the LSM form; complements LFS and WiscKey with a real implementation.'

@@ -51,7 +51,7 @@ resources:
   edition_or_term: Matplotlib 3.11 docs; seaborn 0.13 tutorial at https://seaborn.pydata.org/tutorial.html
   access: free
   use: Quick start (Figure/Axes object model, subplots, styling); seaborn tutorial sections on distributions, relational and categorical plots.
-  why: The Axes-based (object-oriented) matplotlib API is what all ML plotting code uses; the quick start covers it in one sitting.
+  why: The Axes-based (object-oriented) matplotlib API is what all ML plotting code uses; the quick start covers it concisely.
   verified: true
 - id: pdsh
   role: secondary
@@ -83,11 +83,11 @@ resources:
   url: https://inria.github.io/scikit-learn-mooc/
   edition_or_term: Continuously updated to current scikit-learn (1.x)
   access: free
-  use: Only Module 1 (tabular data exploration, first model, numerical/categorical preprocessing, Pipelines, ColumnTransformer) for the scikit-learn API; Modules 3-4 and 8 are used in applied-ml-practice.
+  use: Only Module 1 (tabular data exploration, first model, numerical/categorical preprocessing, Pipelines, ColumnTransformer) for the scikit-learn API; Modules 2, 3 and 7 are used in applied-ml-practice.
   why: Best structured, exercise-driven introduction to the scikit-learn API, with quizzes and solutions.
   verified: true
   course:
-    latest_term: Self-paced, continuously updated (FUN MOOC reference 41026)
+    latest_term: Continuously updated (FUN MOOC reference 41026)
     latest_url: https://www.fun-mooc.fr/en/courses/machine-learning-python-scikit-learn/
     videos: public
     assignments: public
@@ -109,7 +109,7 @@ resources:
   title: 'Kaggle Learn: Pandas and Data Visualization'
   by: Kaggle
   url: https://www.kaggle.com/learn/pandas
-  edition_or_term: Self-paced micro-courses (Pandas, 6 lessons; Data Visualization at https://www.kaggle.com/learn/data-visualization)
+  edition_or_term: Micro-courses (Pandas, 6 lessons; Data Visualization at https://www.kaggle.com/learn/data-visualization)
   access: free
   use: Complete all Pandas exercises (creating/reading, indexing, summary functions, grouping/sorting, data types/missing values, renaming/combining) and the Data Visualization exercises.
   why: Short autograded notebooks in a hosted Jupyter environment; zero setup friction.

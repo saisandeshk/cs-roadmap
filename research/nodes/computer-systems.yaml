@@ -60,7 +60,7 @@ resources:
   access: free
   use: 'Do Data Lab, Bomb Lab, Attack Lab, Cache Lab, Malloc Lab, Shell Lab (tshlab), Proxy Lab. Optional: Architecture Lab (Y86-64) and Performance Lab. Handout tarballs plus writeups are public; the autograder is not, so use the bundled driver scripts.'
   why: These labs are the core of the learning; the self-study handouts are the legitimate public form of CMU's labs. The Fall 2026 L0-L8 names on the CMU labs page match.
-  verified: false
+  verified: true
 - id: godbolt
   role: reference
   kind: tool
@@ -85,11 +85,10 @@ considered:
 - title: CS:APP 4th edition
   url: https://csapp.cs.cmu.edu/
   reason: I found no evidence of a published 4th edition; CMU's Fall 2026 textbook page still lists the 3rd edition.
-notes: CS:APP + 15-213 remains the clear best route; the owner asked for Dive into Systems to be considered, and it is kept as the free secondary/on-ramp rather than the primary because it is shallower on linking, ECF, networking and lab depth (it does add ARM64 and has good GDB material). csapp.cs.cmu.edu was unreachable from this environment (proxy gateway error), so the self-study labs URL is unverified; the lab names were cross-checked against CMU's current labs page (L0-L8) instead. The 15-213 Fall 2026 page does not state video policy; I treat it as enrolled-only (CMU does not publish current lectures).
+notes: CS:APP + 15-213 remains the clear best route; the owner asked for Dive into Systems to be considered, and it is kept as the free secondary/on-ramp rather than the primary because it is shallower on linking, ECF, networking and lab depth (it does add ARM64 and has good GDB material). The self-study labs page (csapp.cs.cmu.edu/3e/labs.html) was opened and lists the Data, Bomb, Attack, Cache, Performance, Architecture, Malloc, Shell and Proxy labs with self-study handouts; the lab names were also cross-checked against CMU's current labs page (L0-L8). The 15-213 Fall 2026 page does not state video policy; I treat it as enrolled-only (CMU does not publish current lectures).
 split_proposal: null
 prereq_changes: null
 open_questions:
-- csapp.cs.cmu.edu/3e/labs.html could not be opened (gateway 502); confirm the self-study lab list and handout availability from a normal network.
 - Confirm whether the Fall 2015 Panopto lectures are still anonymously viewable (the CMU schedule links them; the Panopto UI needs JavaScript).
 - A newer public 15-213 recording set (e.g., Summer/Fall 2019-2022 on YouTube) may exist; the 2015 set is what the official CMU page links.
 last_verified: 2026-11-18

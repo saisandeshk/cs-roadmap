@@ -75,7 +75,7 @@ resources:
   url: https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/
   edition_or_term: Fall 2018 lecture notes + YouTube playlist; current CS 4/5780 page at https://www.cs.cornell.edu/courses/cs4780/
   access: free
-  use: Lecture notes 1-18ish (ML setup, kNN/curse of dimensionality, perceptron, estimating probabilities, naive Bayes, logistic regression, gradient descent, linear/ridge regression, SVM, empirical risk minimization, bias-variance, boosting, decision trees/bagging) and the matching YouTube lectures (playlist linked from the page).
+  use: Lecture notes 1-18 (ML setup, kNN/curse of dimensionality, perceptron, estimating probabilities, naive Bayes, logistic regression, gradient descent, linear/ridge regression, SVM, empirical risk minimization, bias-variance, boosting, decision trees/bagging) and the matching YouTube lectures (playlist linked from the page).
   why: 'Hidden gem: unusually intuitive lectures (bias-variance, kernels, boosting) that make a good first pass before the heavier Stanford derivations.'
   verified: true
   course:
@@ -168,7 +168,7 @@ considered:
   reason: Superseded for this roadmap by the Scikit-Learn and PyTorch edition.
 - title: Dive into Deep Learning
   url: https://d2l.ai/
-  reason: Linear/softmax regression chapters are fine but classical ML (SVM, trees, EM) is not covered.
+  reason: Linear/softmax regression chapters and 36.7 (EM, ELBO) are fine, but classical ML (SVMs, trees and ensembles, kernel methods, clustering) is not covered.
 notes: 'Primary text Murphy PML1 (broad, modern, free) chosen over ISLP (too light on kernels/EM, statistics-flavored) and Bishop PRML (older, no trees/boosting depth). CS229 chosen as the primary course for scope match and complete public video (2018). Recent CS229 terms (Summer 2026, Spring 2026 etc.): the site says only that documents are shared with Stanford affiliates and links need a Stanford login; video status for those runs is unknown (no public playlist found). Public CS229 assignments are not reproducible (2018 ps0/ps1 links 404), so assignments are recorded as restricted. Reading spine: CS229 notes for the course route, Murphy PML1 as the depth text. Pair math-heavy items with ISLP/Cornell for intuition.'
 split_proposal: null
 prereq_changes: null

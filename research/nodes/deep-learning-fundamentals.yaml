@@ -60,13 +60,13 @@ resources:
   url: https://cs231n.stanford.edu/assignments.html
   edition_or_term: Spring 2026 handouts at https://cs231n.github.io/assignments2026/assignment1/ (2025 handouts at assignments2025)
   access: free
-  use: 'Do these as the coding practice for the course route (CS231n lectures 2-8 are vision-framed; the only public recordings are the 2025 playlist https://www.youtube.com/playlist?list=PLoROMvodv4rOmsNzYBMe0gJY2XS8AQg16, which the 2026 page says is not reflective of this offering). Assignment 1: kNN, softmax, two-layer net, fully-connected nets (write forward/backward by hand). Assignment 2: batch norm, dropout, convolutional nets, network visualization, image captioning with RNNs. Assignment 3 (transformers, self-supervised, diffusion) is optional and overlaps transformers/generative nodes.'
+  use: 'Do these as the coding practice for the course route (CS231n lectures 2-8 are vision-framed; the only public recordings are the 2025 playlist https://www.youtube.com/playlist?list=PLoROMvodv4rOmsNzYBMe0gJY2XS8AQg16, which the 2026 page says is not reflective of this offering). Assignment 1: kNN, softmax, two-layer net, fully-connected nets (write forward/backward by hand). Assignment 2: batch norm, dropout, convolutional nets, PyTorch on CIFAR-10, image captioning with vanilla RNNs. Assignment 3 (transformer captioning, self-supervised learning, DDPM, CLIP and DINO) is optional and overlaps transformers/generative nodes.'
   why: The standard from-scratch backprop and training-dynamics exercises, Jupyter-based with local checks (no hosted autograder).
   verified: true
 - id: zero-to-hero
   role: secondary
   kind: video-series
-  title: 'Neural Networks: Zero to Hero (videos 1-5)'
+  title: 'Neural Networks: Zero to Hero (micrograd and makemore parts 1-5)'
   by: Andrej Karpathy
   url: https://karpathy.ai/zero-to-hero.html
   edition_or_term: YouTube playlist; micrograd, makemore parts 1-5
@@ -115,7 +115,7 @@ resources:
   url: https://deep-learning-alchemy.github.io/
   edition_or_term: Fall 2026
   access: free
-  use: 'After the core lectures, work the six experiment assignments with their public starter code: A1 basics, A2 hyperparameter scaling, A3 optimization, A4 architecture, A5 capacity, A6 generalization (https://github.com/deep-learning-alchemy/assignments). Before reading each answer, attempt the matching prediction quiz (basics, hyperparameter scaling, optimization, capacity, stability) and check yourself against the answer slides. Lecture slides 1-11 accompany the units.'
+  use: 'After the core lectures, work the six experiment assignments with their public starter code: A1 Basics (hyperparameter tuning and scaling), A2 Optimization 1 (hyperparameter invariants), A3 Optimization 2 (loss landscapes), A4 Architecture 1 (stability across depth), A5 Architecture 2 (extending model capacity), A6 Generalization (https://github.com/deep-learning-alchemy/assignments). Before reading each answer, attempt the matching prediction quiz (Basics, Optimization 1 and 2, Architecture 1 and 2, Generalization) and check yourself against the answer slides. Lecture slides 1-11 accompany the units.'
   why: 'Teaches deep learning as an experimental science: you design small, clean experiments on a compact transformer and learn to predict their outcomes before running them. The derivation-first courses do not train this skill, and the transformer setting also prepares for the LLM path.'
   verified: true
   course:

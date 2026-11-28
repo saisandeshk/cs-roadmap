@@ -51,13 +51,13 @@ resources:
   url: https://pgm.stanford.edu/
   edition_or_term: MIT Press 2009 (companion site with intro chapter, figures, errata)
   access: paid
-  use: Reference for Ch. 3 (Bayesian networks), Ch. 4 (undirected models), Ch. 9-11 (exact inference, message passing, particle-based), Ch. 13 (MAP), Ch. 16-20 (learning); read chapters when notes are too brief.
+  use: Reference for Ch. 3 (Bayesian networks), Ch. 4 (undirected models), Ch. 9-12 (exact inference, clique trees, inference as optimization, particle-based), Ch. 13 (MAP), Ch. 16-20 (learning); read chapters when notes are too brief.
   why: The definitive encyclopedic reference; too long as a first read.
   verified: true
 - id: pml2-pgm
   role: secondary
   kind: book
-  title: 'Probabilistic Machine Learning: Advanced Topics, Ch. 4, 7, 9, 10'
+  title: 'Probabilistic Machine Learning: Advanced Topics, Ch. 4, 7-10, 29'
   by: Kevin P. Murphy
   url: https://probml.github.io/pml-book/book2.html
   edition_or_term: MIT Press 2023; free PDF (draft 2025-12-10)
@@ -77,7 +77,7 @@ resources:
   why: The original Koller lectures remain the clearest video treatment of the Koller-Friedman material.
   verified: true
   course:
-    latest_term: Self-paced Coursera specialization (original run 2012; updated session dates not checked)
+    latest_term: Coursera specialization (original run 2012; updated session dates not checked)
     latest_url: https://www.coursera.org/specializations/probabilistic-graphical-models
     videos: unknown
     assignments: unknown

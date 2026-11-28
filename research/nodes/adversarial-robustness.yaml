@@ -156,8 +156,8 @@ considered:
 - title: CISPA Trustworthy Machine Learning 2025
   url: https://cms.cispa.saarland/tml2025/
   reason: Flipped course with pre-recorded videos but access appears CMS-restricted; not verified.
-- title: Adversarial Robustness book (Chen and Liu)
-  url: https://www.sciencedirect.com/book/9780128240205/adversarial-robustness-for-machine-learning
+- title: Adversarial Robustness for Machine Learning (Pin-Yu Chen and Cho-Jui Hsieh, Academic Press 2022)
+  url: https://shop.elsevier.com/books/adversarial-robustness-for-machine-learning/chen/978-0-12-824020-5
   reason: Not opened; Kolter-Madry notes preferred.
 - title: Carlini, A Complete List of All Adversarial Example Papers
   url: https://nicholas.carlini.com/writing/2019/all-adversarial-example-papers.html

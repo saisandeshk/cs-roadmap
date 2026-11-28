@@ -21,7 +21,7 @@ resources:
   url: https://xcelab.net/rm/
   edition_or_term: 2nd edition (CRC Press, 2020); 3rd edition in progress per author site
   access: paid
-  use: Ch. 1-9 (golem of Prague, small and large worlds, sampling the imaginary, linear models, causes/confounds, overfitting, MCMC), Ch. 10-11 (GLMs, counts), Ch. 12-14 (monsters/mixtures, multilevel models, adventures in covariance incl. Gaussian processes), Ch. 15-16 as time allows. Use the Python (PyMC/NumPyro) code translations linked from the site if you do not use R.
+  use: Ch. 1-9 (golem of Prague, small and large worlds, sampling the imaginary, linear models, causes/confounds, overfitting, MCMC), Ch. 10-11 (GLMs, counts), Ch. 12-14 (monsters/mixtures, multilevel models, adventures in covariance incl. Gaussian processes), Ch. 15-16 optionally. Use the Python (PyMC/NumPyro) code translations linked from the site if you do not use R.
   why: Best teaching of Bayesian modeling as workflow (priors, causal reasoning, multilevel models, diagnostics); pairs exactly with the lectures; many code ports.
   verified: true
 - id: rethinking-2026
@@ -30,13 +30,13 @@ resources:
   title: Statistical Rethinking 2026 (lecture series)
   by: Richard McElreath (MPI-EVA)
   url: https://github.com/rmcelreath/stat_rethinking_2026
-  edition_or_term: January-March 2026; two tracks (beginner Tue, experienced Fri)
+  edition_or_term: January-March 2026; two tracks (beginner and experienced)
   access: free
-  use: Follow the beginner track (Garden of Forking Data, Geocentric Models, Categories and Causes, Estimands, Elemental Confounds, Good and Bad Controls, MCMC and Item Response Models, Modeling Events, Confounds and Sensitivity) then the experienced track (multilevel models and expansion, correlated features, social networks, Gaussian processes, measurement models, missing/censored data, generalized linear madness, HMMs). Do the weekly problem sets.
+  use: Follow the beginner track (Garden of Forking Data, Geocentric Models, Categories and Causes, Estimands, Elemental Confounds, Good and Bad Controls, MCMC and Item Response Models, Modeling Events, Confounds and Sensitivity) then the experienced track (multilevel models and expansion, correlated features, social networks, Gaussian processes, measurement models, missing/censored data, generalized linear madness, HMMs). Do the problem sets.
   why: Newest full public video run; the best-explained Bayesian course available, covers hierarchical models, MCMC and Gaussian processes, with public problem sets and solutions.
   verified: true
   course:
-    latest_term: 2026 (Jan 6 - Mar 13, 2026)
+    latest_term: 2026 (Jan 6 - Mar 20, 2026)
     latest_url: https://github.com/rmcelreath/stat_rethinking_2026
     videos: public
     public_videos_url: https://www.youtube.com/playlist?list=PLDcUM9US4XdNOlqSyhe38US8mFgmqzI14
@@ -95,7 +95,7 @@ resources:
   edition_or_term: arXiv 1601.00670 (JASA 2017)
   access: free
   use: Sections 1-4 (ELBO, mean-field VI, CAVI) and the stochastic VI section.
-  why: Concise rigorous tutorial on VI; one sitting.
+  why: Concise rigorous tutorial on VI.
   verified: true
 - id: bayesian-workflow
   role: secondary

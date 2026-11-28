@@ -27,9 +27,9 @@ resources:
   title: 'Stanford CS224W: Machine Learning with Graphs'
   by: Jure Leskovec (Stanford); Fall 2026 guest instructor Charilaos Kanatsoulis
   url: https://cs224w.stanford.edu/
-  edition_or_term: Fall 2026 (Tue/Thu in person); public 2021 lecture recordings
+  edition_or_term: Fall 2026 (in person); public 2021 lecture recordings
   access: free
-  use: Lectures are the 2021 recordings, which predate graph transformers; graph transformers and geometric deep learning come only from the GraphGPS paper and the GDL course in this node. Watch the 2021 lectures (traditional graph features, node embeddings/node2vec, PageRank, label propagation, GNN design space, GCN/GraphSAGE/GAT, theory of GNNs/expressivity, heterogeneous and knowledge graphs, scaling, graph generative models); use the current course site for slides and the Colab assignments; do Colabs 0-4.
+  use: Lectures are the 2021 recordings, which predate graph transformers; graph transformers and geometric deep learning come only from the GraphGPS paper and the GDL course in this node. Watch the 2021 lectures (traditional graph features, node embeddings/node2vec, PageRank, label propagation, GNN design space, GCN/GraphSAGE/GAT, theory of GNNs/expressivity, heterogeneous and knowledge graphs, scaling, graph generative models); use the current course site for slides and the Colab assignments; do Colabs 0-5 (the Fall 2026 page lists Colabs 0 to 5).
   why: 'The standard graph ML course: complete public lecture set (2021), current slides and PyG-based Colab assignments.'
   verified: true
   course:
@@ -76,8 +76,8 @@ resources:
   url: https://graph-neural-networks.github.io/
   edition_or_term: Springer 2022; chapters freely downloadable online
   access: free
-  use: Chapters on spectral GNNs, expressive power of GNNs, graph transformers-era topics, scalability, robustness, and applications; consult by topic.
-  why: Broad, more recent survey-style coverage than Hamilton (expressiveness, scalability, self-supervision, graph transformers).
+  use: Ch. 5 (expressive power of GNNs), 6 (scalability), 7 (interpretability), 8 (adversarial robustness), 15-16 (dynamic and heterogeneous GNNs), 18 (self-supervised learning) and the application chapters; consult by topic.
+  why: Broad, more recent survey-style coverage than Hamilton (expressiveness, scalability, robustness, self-supervision). It has no graph-transformer chapter; see the graph-transformers paper item.
   verified: true
 - id: udl-ch13
   role: secondary
@@ -163,5 +163,4 @@ split_proposal: null
 prereq_changes: null
 open_questions:
 - 'CS224W assignment/Colab availability for Fall 2026: page says slides and assignments will be posted as the course progresses; I found only one Colab link.'
-- Exact chapter numbers in the GDL proto-book and Hamilton ch. 8-9 not re-checked against PDFs.
 last_verified: 2026-11-18

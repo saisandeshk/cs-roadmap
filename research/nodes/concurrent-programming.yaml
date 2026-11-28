@@ -31,7 +31,7 @@ resources:
   url: https://github.com/kaist-cp/cs431
   edition_or_term: Spring 2024 (per repository README)
   access: free
-  use: 'Watch the lecture playlist (English subtitles) in order: Rust refresher, lock-based concurrency (API and implementations, spinlocks/queue locks), behavior-oriented concurrency, lock-free concurrency (concepts, Treiber stack, queues, hash tables), linearizability/specification, safe memory reclamation (hazard pointers, epochs). Do the Rust homework templates (docs at kaist-cp.github.io/cs431 may be Pages-only).'
+  use: 'Watch the lecture playlist (English subtitles) in order: Rust refresher, lock-based concurrency (API and implementations, spinlocks/queue locks), behavior-oriented concurrency, lock-free concurrency (concepts, Treiber stack, queues, hash tables), linearizability/specification, safe memory reclamation (hazard pointers, epochs). Do the Rust homework templates in the repository; the code documentation is at kaist-cp.github.io/cs431/cs431/.'
   why: A rare public, recent course that covers memory models, lock implementations and lock-free structures with real code and proofs-lite; Rust gives compiler-checked data-race freedom and exact atomics. Course text is AMP + Rust Atomics and Locks, the same as chosen here.
   verified: true
   course:
@@ -130,15 +130,13 @@ considered:
 - title: 'Rust nomicon: atomics'
   url: https://doc.rust-lang.org/nomicon/atomics.html
   reason: Short but terse; Rust Atomics and Locks is better.
-- title: Java Concurrency in Practice / Go concurrency material
-  url: https://pages.cs.wisc.edu/~remzi/OSTEP/
-  reason: Language-specific; not pursued since primary path is language-agnostic.
+- title: Java Concurrency in Practice (Goetz et al.)
+  url: https://jcip.net/
+  reason: Language-specific (Java); not pursued since the primary path is language-agnostic.
 notes: 'OSTEP threads homeworks are assigned in operating-systems (removed here to avoid duplication). The perfbook entry overlaps G11 memory-systems; left as is (cross-group). Chosen route: AMP 2e for theory, KAIST CS431 as the course (it assigns AMP and Rust Atomics and Locks), Rust Atomics and Locks for hands-on atomics. The node assumes basic threads/locks from computer-systems (CS:APP ch. 12) and OSTEP ch. 26-34; this node adds memory models, lock-free design and async I/O. Level is ''advanced'' because the course requires Rust and proofs-style reasoning. Concern: CS431 requires Rust fluency; if the owner has not done the Rust node, use the Rust Book first (G1).'
 split_proposal: null
 prereq_changes: null
 open_questions:
 - KAIST CS431 latest term beyond Spring 2024 unverified; YouTube playlist term not stated (title only verified).
-- kaist-cp.github.io/cs431 returned 404 at the root, so the homework doc site URL is unconfirmed; assignments are in the GitHub repo.
-- Rust Atomics and Locks canonical URL redirects marabos.nl to mara.nl.
 - 'Note: www.1024cores.net (Dmitry Vyukov''s lock-free site) now resolves to an unrelated gambling page; do not link.'
 last_verified: 2026-11-18

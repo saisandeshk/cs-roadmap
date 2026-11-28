@@ -20,8 +20,8 @@ resources:
   edition_or_term: 2nd edition (Packt, Feb 2024; based on the 6.1 LTS kernel)
   access: paid
   use: The LKM framework chapters as the bridge into driver work.
-  why: The only recent book that teaches kernel internals and module development against a modern LTS kernel, so code and APIs still compile; Love's classic is a decade behind. Covers the scope's architecture, scheduler, memory management and modules; weaker on VFS and device drivers (use the course and Bootlin for those).
-  verified: false
+  why: The only recent book that teaches kernel internals and module development against a modern LTS kernel, so code and APIs still compile; Love's classic is a decade behind. Covers the LKM framework and kernel APIs that driver code builds on; weaker on drivers themselves (use the Bootlin course, the UPB labs and the driver-api docs for those).
+  verified: true
 - id: bootlin-kernel
   role: primary-course
   kind: course
@@ -48,7 +48,7 @@ resources:
   edition_or_term: kernel 5.10 snapshot; rolling master
   access: free
   use: Labs on character device drivers, I/O access and interrupts, deferred work, block device drivers, memory mapping and the device model.
-  why: Free, complete lecture and lab set that spans the node scope (scheduler to VFS to drivers) with QEMU-based setup and skeletons; tests are included. Written for Linux 5.10, so APIs are a few years behind current LTS.
+  why: Free, complete lab set with QEMU-based setup and skeletons; tests are included; its driver labs (character and block devices, interrupts, deferred work, memory mapping, device model) match this node's scope. Written for Linux 5.10, so APIs are a few years behind current LTS.
   verified: true
   course:
     latest_term: rolling (kernel 5.10.14 base; no term)
@@ -75,7 +75,7 @@ resources:
   url: https://sysprog21.github.io/lkmpg/
   edition_or_term: updated 2026-09-07; QEMU-based dev environment
   access: free
-  use: 'Do all examples on a QEMU/VM: hello world, module params, character device, /proc and sysfs, system-call hooking caveats, blocking processes and waitqueues, sleep/interrupt handlers, tasklets/workqueues, crypto and IO ports.'
+  use: 'Do the examples on a QEMU/VM: hello world and module parameters, character devices, /proc, sysfs and debugfs, blocking and completions, synchronization, deferred work (tasklets, work queues), interrupt handlers, memory-mapped I/O and DMA, GPIO, PCI, USB and block drivers, and the device model and device tree.'
   why: 'Hidden gem: continuously maintained for recent kernels with a ready QEMU environment; the best free, runnable, modern module tutorial and a lighter on-ramp than the labs.'
   verified: true
 considered: []

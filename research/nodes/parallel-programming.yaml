@@ -100,7 +100,7 @@ resources:
   url: https://github.com/stanford-cs149/asst1
   edition_or_term: current GitHub repos (asst1, asst2, asst3)
   access: free
-  use: 'asst1 (threads and ISPC/SIMD Mandelbrot, prefix-sum/SAXPY analysis), asst2 (task system: spawn threads, thread pool spinning, then sleeping), asst3 (CUDA renderer: skip or defer to the GPU node). Run on any multi-core Linux machine.'
+  use: 'asst1 (threads, SIMD intrinsics and ISPC Mandelbrot, sqrt, SAXPY and k-means performance analysis), asst2 (task system: spawn threads, thread pool spinning, then sleeping), asst3 (CUDA SAXPY, prefix sum and circle renderer: skip or defer to the GPU node). Run on any multi-core Linux machine.'
   why: Named, graded-by-speedup exercises that exercise exactly the node's skills.
   verified: true
 considered:
@@ -124,7 +124,7 @@ split_proposal: null
 prereq_changes: null
 open_questions:
 - 'Elsevier lists a 3rd edition (new author, reordered chapters: Pthreads, OpenMP, MPI, GPU with OpenMP, CUDA) dated 2026-12-28; re-evaluate when it ships.'
-- ppc-exercises.cs.aalto.fi (self-study exercises) was unreachable from this environment; autograder access not verified.
+- ppc-exercises.cs.aalto.fi is live and lists an open self-study course (Open 2026); signing in and submitting solutions was not tested.
 - 'CS149 Fall 2023 YouTube playlist: page title verified (Stanford CS149 Parallel Computing 2023), per-lecture playback not tested.'
 - CMU 15-418 Fall 2026 YouTube links (35 unique on the schedule page) could not be played (YouTube rate-limiting); marked public because they are linked anonymously from the public schedule; some lectures have no video.
 - CME 213, Georgia Tech URLs in considered were copied from cs-video-courses and not opened.

@@ -30,7 +30,7 @@ resources:
   url: https://inst.eecs.berkeley.edu/~cs188/
   edition_or_term: Fall 2026 (current); Spring 2026 for public recordings
   access: free
-  use: Watch the Spring 2026 lecture playlist in order (intro/agents, uninformed + A* + local search, CSPs, games, MDPs, RL, Bayes nets and inference, HMMs/particle filters, ML); do HW0-HW-series from the course site; do Projects 1-5 (see practice entries).
+  use: Watch the Spring 2026 lecture playlist in order (intro/agents, uninformed + A* + local search, CSPs, games, MDPs, RL, Bayes nets and inference, HMMs/particle filters, ML); do the homework series (HW0-HW10) from the course site; do Projects 1-5 (see practice entries).
   why: 'The canonical intro-AI course: complete public lectures, slides, written homework and autograded Pacman projects, kept current every semester.'
   verified: true
   course:

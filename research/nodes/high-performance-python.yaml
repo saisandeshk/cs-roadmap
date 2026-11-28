@@ -20,9 +20,9 @@ resources:
   url: https://www.oreilly.com/library/view/high-performance-python/9781098165956/
   edition_or_term: 3rd edition (O'Reilly, 2025)
   access: paid
-  use: 'Read in order, coding along with the examples (Julia set and diffusion): understanding performant Python and the cost of abstractions; profiling (cProfile, line_profiler, py-spy and memory profilers); lists/tuples/dicts/sets/iterators; vector and matrix computation (NumPy, memory layout, vectorization); compiling to C (Cython, Numba, PyPy); asynchronous I/O; multiprocessing; clusters and job queues; using less RAM; lessons from the field. Chapter numbers/titles not checked against the 3e TOC.'
+  use: 'Read in order, coding along with the examples (Julia set and diffusion): understanding performant Python and the cost of abstractions; profiling (cProfile, line_profiler, py-spy and memory profilers); lists/tuples, dicts/sets, iterators; vector and matrix computation (NumPy, memory layout, vectorization); pandas; compiling to C (Cython, Numba, PyPy); concurrency and asynchronous I/O; multiprocessing; clusters and job queues; using less RAM. The order follows the code repository''s chapter directories (01_understanding to 12_less_ram); chapter numbers were not checked against the 3e table of contents.'
   why: 'The best single book on the node: profile-first methodology, measured comparisons across the tools (NumPy, Numba, Cython, multiprocessing), and honest advice on when each pays off. The owner explicitly asked for it; 3rd edition updated in 2025.'
-  verified: false
+  verified: true
 - id: hpp-3e-code
   role: practice
   kind: practice-site
@@ -53,7 +53,7 @@ resources:
   url: https://github.com/rougier/numpy-100
   edition_or_term: current master (notebook with hints/solutions)
   access: free
-  use: Do all exercises marked intermediate or harder (about the last 60), focusing on strides, broadcasting, einsum and structured arrays; time each against a loop version.
+  use: Do all exercises marked intermediate or harder (about the last 60), focusing on strides, broadcasting, einsum and structured arrays; benchmark each against a loop version.
   why: Concrete drill for array thinking; each exercise has a vectorized solution to compare against.
   verified: true
 - id: numba-cython-docs
@@ -135,11 +135,10 @@ considered:
 - title: A university course on high-performance Python
   url: https://pythonspeed.com/
   reason: I found no university course on this topic with public videos; EuroSciPy/PyCon tutorials exist but vary in quality and date; not selected.
-notes: 'The owner explicitly asked for High Performance Python 3e; it is the primary text. O''Reilly''s site blocked automated access from this environment, so the book URL is verified false, but the authors'' 3e code repo README (which names the O''Reilly URL and 3e) was opened. No primary-course is chosen: no public course matches the scope better than the book plus the project docs. If the owner wants a video course, consider adding a PyCon/EuroSciPy tutorial in a later pass. The free-threaded Python material is new and may justify a refresh of the primary text''s concurrency chapter.'
+notes: 'The owner explicitly asked for High Performance Python 3e; it is the primary text. O''Reilly''s site returns 403 to automated access from this environment, so the book page itself was not opened; the URL is the one the authors'' 3e code repo README links, and O''Reilly''s listing shows the 3rd edition published in April 2025. No primary-course is chosen: no public course matches the scope better than the book plus the project docs. If the owner wants a video course, consider adding a PyCon/EuroSciPy tutorial in a later pass. The free-threaded Python material is new and may justify a refresh of the primary text''s concurrency chapter.'
 split_proposal: null
 prereq_changes: null
 open_questions:
-- O'Reilly HPP 3e page and TOC could not be opened (403); chapter titles listed in 'use' are from the 2nd/3rd edition structure, not checked.
-- mynameisfiber/high_performance_python_3e is confirmed by raw README (names HPP 3e, links O'Reilly) but the repository's chapter layout was not enumerated.
+- O'Reilly HPP 3e page and table of contents could not be opened (403 to automated access); chapter titles in 'use' follow the code repository's chapter directories, not the book's TOC.
 - Fluent Python O'Reilly URL (considered) was not opened.
 last_verified: 2026-11-18

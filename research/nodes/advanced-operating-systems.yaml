@@ -80,7 +80,7 @@ resources:
   url: https://people.eecs.berkeley.edu/~kubitron/courses/cs262a-F25/
   edition_or_term: Fall 2025
   access: free
-  use: 'Use the posted Reading #N handouts as an alternate reading list (topic split not checked); the course page is frame-based (notes.html has announcements and reading links).'
+  use: 'Use the posted Reading #N handouts (Readings 1 to 23 in Fall 2025) as an alternate reading list; the course page is frame-based (notes.html has announcements and reading links).'
   why: A second, Berkeley-style paper list with public handouts (about 23 reading handouts in Fall 2025); overlaps with 15-712.
   verified: true
   course:

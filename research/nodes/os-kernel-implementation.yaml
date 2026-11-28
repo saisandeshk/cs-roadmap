@@ -19,7 +19,7 @@ resources:
   url: https://mit-pdos.github.io/xv6-riscv-book/
   edition_or_term: rev5 (RISC-V), also as PDF with the source booklet
   access: free
-  use: 'Read all chapters: 1 interfaces, 2 organization, 3 page tables, 4 traps and syscalls, 5 page faults, 6 interrupts and drivers, 7 locking, 8 scheduling, 9 sleep/wakeup, 10 file system, 11 summary. Read each chapter alongside the matching source files (kernel/*.c) in the xv6-riscv repo.'
+  use: 'Read all chapters: 1 interfaces, 2 organization, 3 page tables, 4 traps and syscalls, 5 page faults, 6 interrupts and drivers, 7 locking, 8 scheduling, 9 sleep/wakeup, 10 file system, 11 logging, 12 concurrency revisited, 13 summary. Read each chapter alongside the matching source files (kernel/*.c) in the xv6-riscv repo.'
   why: A code-level commentary on a ~10k-line kernel; short enough to read entirely and designed for exactly the labs in this node.
   verified: true
 - id: mit-6-1810
@@ -69,7 +69,7 @@ resources:
   title: Writing an OS in Rust
   by: Philipp Oppermann
   url: https://os.phil-opp.com/
-  edition_or_term: 2nd edition blog series (x86_64); a 3rd edition is in progress
+  edition_or_term: 2nd edition blog series (x86_64)
   access: free
   use: Bare-bones kernel to paging, heap allocation, interrupts, async/await multitasking in Rust on x86_64.
   why: Best modern from-scratch kernel tutorial for an x86_64 + Rust learner; contrasts with xv6's C/RISC-V and shows what memory-safe kernel code looks like.

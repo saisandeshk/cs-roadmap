@@ -33,7 +33,7 @@ resources:
   edition_or_term: 'YouTube; part of Neural Networks: Zero to Hero (https://karpathy.ai/zero-to-hero.html)'
   access: free
   use: 'Watch and code along: bigram baseline, self-attention math trick, single head, multi-head, feed-forward, residuals, LayerNorm, training a character-level GPT on TinyShakespeare. Optionally the tokenizer lecture (https://youtu.be/zduSFxRajkE) and the GPT-2 reproduction (see dl-engineering).'
-  why: 'The best ''implement it yourself'' walkthrough: every component of a decoder transformer built and trained in one sitting.'
+  why: 'The best ''implement it yourself'' walkthrough: every component of a decoder transformer built and trained from an empty file.'
   verified: true
 - id: udl-ch12
   role: secondary
@@ -44,7 +44,7 @@ resources:
   edition_or_term: MIT Press 2023; free PDF (site lists update 09 Feb 2026)
   access: free
   use: Read Ch. 12 first or alongside as the short, diagram-led overview of self-attention, multi-head attention and the encoder/decoder variants; do the chapter notebooks.
-  why: 'Much shorter than D2L, with diagrams that make tensor shapes explicit: the quickest on-ramp before the longer D2L chapters.'
+  why: 'Much shorter than D2L, with diagrams that make tensor shapes explicit: the most direct on-ramp before the longer D2L chapters.'
   verified: true
 - id: annotated-transformer
   role: secondary
@@ -52,7 +52,7 @@ resources:
   title: The Annotated Transformer
   by: Alexander Rush and contributors (Harvard NLP)
   url: https://nlp.seas.harvard.edu/annotated-transformer/
-  edition_or_term: Updated PyTorch version of the 2018 original (exact update year not checked)
+  edition_or_term: v2022 update (Austin Huang, Suraj Subramanian, Jonathan Sum, Khalid Almubarak, Stella Biderman) of the 2018 original by Sasha Rush
   access: free
   use: 'Read alongside the original paper: the line-by-line PyTorch implementation of the encoder-decoder transformer (attention, multi-head, positional encoding, label smoothing, training loop, translation example).'
   why: Encoder-decoder (seq2seq) variant and training mechanics that Karpathy's decoder-only build skips; it is the reference code walkthrough.
@@ -88,7 +88,7 @@ resources:
   edition_or_term: Blog post (2018)
   access: free
   use: Read first if the math is unclear; visual walk-through of self-attention, multi-head, positional encoding, and the encoder-decoder flow.
-  why: Most widely used visual intuition; low effort.
+  why: Most widely used visual intuition, with no math prerequisites beyond linear algebra basics.
   verified: true
 - id: positional-variants
   role: reference

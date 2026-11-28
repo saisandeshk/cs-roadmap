@@ -41,7 +41,7 @@ resources:
   edition_or_term: current slides/labs release (rolling; checked 2026-11-18)
   access: free
   use: Slides (debugging-slides.pdf) for GDB/strace/ltrace, valgrind, perf, ftrace/trace-cmd, kernel oops and profiling, LTTng, eBPF; do the practical labs (BeaglePlay or STM32MP1 board version, or adapt to a local Linux VM). Skip embedded-board-specific parts.
-  why: 'Tool tour with free slides and labs: gdb, strace, valgrind, perf, ftrace/trace-cmd, eBPF tools and kernel debugging (CC-BY-SA). Not a primary course: it is a 3-day paid embedded-Linux training whose free materials target STM32MP1/BeaglePlay boards and do not teach the USE method or disk/network analysis methodology.'
+  why: 'Tool tour with free slides and labs: gdb, strace, valgrind, perf, ftrace/trace-cmd, eBPF tools and kernel debugging (CC-BY-SA). Not a primary course: it is a paid embedded-Linux training whose free materials target STM32MP1/BeaglePlay boards and do not teach the USE method or disk/network analysis methodology.'
   verified: true
   course:
     latest_term: rolling release (page lists 2026 sessions; slide date not checked)
@@ -111,7 +111,7 @@ resources:
   by: Julia Evans
   url: https://wizardzines.com/zines/perf/
   edition_or_term: Wizard Zines (release year not confirmed)
-  access: mixed
+  access: free
   use: Read the zine (or her free blog post 'How does perf work?') as a gentle introduction before attacking the book's perf and BPF chapters.
   why: Fills the intuition gap on how sampling profilers and tracing work, in an accessible format.
   verified: true
@@ -136,6 +136,5 @@ split_proposal: null
 prereq_changes: null
 open_questions:
 - Bootlin slide date/version not confirmed.
-- GitHub blob URLs for bcc/bpftrace tutorials returned 403 to curl; the same files were opened via raw.githubusercontent.com (content matched).
 - Learning eBPF book page (O'Reilly) is blocked from this environment.
 last_verified: 2026-11-18

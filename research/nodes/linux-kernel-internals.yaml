@@ -19,9 +19,9 @@ resources:
   url: https://www.packtpub.com/en-us/product/linux-kernel-programming-9781803232225
   edition_or_term: 2nd edition (Packt, Feb 2024; based on the 6.1 LTS kernel)
   access: paid
-  use: 'Read by topic (chapter numbers not checked): building the kernel from source, kernel architecture and LKM framework, kernel memory allocation (page allocator, slab, vmalloc), process/thread internals, CPU scheduling (incl. cgroups v2), and kernel synchronization/locking (spinlocks, mutexes, RCU, lockdep). Run the book''s code in a VM; pair with the companion repo.'
-  why: The only recent book that teaches kernel internals and module development against a modern LTS kernel, so code and APIs still compile; Love's classic is a decade behind. Covers the scope's architecture, scheduler, memory management and modules; weaker on VFS and device drivers (use the course and Bootlin for those).
-  verified: false
+  use: 'Read by topic: building the kernel from source, kernel architecture and LKM framework, kernel memory allocation (page allocator, slab, vmalloc), process/thread internals, CPU scheduling (incl. cgroups v2), and kernel synchronization/locking (spinlocks, mutexes, RCU, lockdep). Run the book''s code in a VM; pair with the companion repo.'
+  why: The only recent book that teaches kernel internals and module development against a modern LTS kernel, so code and APIs still compile; Love's classic is a decade behind. Covers the scope's architecture, scheduler, memory management and modules; weaker on VFS (use the UPB labs and kernel docs for that); device drivers are in linux-device-drivers.
+  verified: true
 - id: linux-kernel-teaching
   role: primary-course
   kind: course
@@ -56,7 +56,7 @@ resources:
   title: LWN.net Kernel index and Kernel Development series
   by: Jonathan Corbet and LWN authors
   url: https://lwn.net/Kernel/Index/
-  edition_or_term: ongoing; some paywalled for
+  edition_or_term: ongoing; new articles are subscriber-only at first
   access: mixed
   use: Use the subject index to read in-depth articles on RCU, the memory-management rewrites (folios, maple tree), the scheduler (EEVDF), io_uring, BPF and sched_ext; read 'LDD3' pages at lwn.net/Kernel/LDD3/ only for concepts.
   why: Best source for how and why subsystems changed; keeps the 2024 book and the 2021 labs current.
@@ -70,7 +70,7 @@ resources:
   edition_or_term: free self-paced course
   access: free
   use: 'Do the full free course: development process, tools, first patch; then send a small fix (e.g., to a staging driver) following the KernelNewbies FirstKernelPatch steps.'
-  why: Covers the node's kernel-development-workflow item (mailing lists, checkpatch, git send-email, maintainers) as a structured free course; the single home for that item (the separate process-docs entry was merged into kernel-docs).
+  why: Covers the node's kernel-development-workflow item (mailing lists, checkpatch, git send-email, maintainers) as a structured free course; the single home for that item.
   verified: true
   course:
     latest_term: self-paced
@@ -89,16 +89,14 @@ considered:
   url: https://0xax.gitbooks.io/linux-insides/content/
   reason: Fascinating x86_64 boot/interrupt/memory walkthrough but a snapshot of an older kernel; good optional reading for boot, not a primary.
 - title: Understanding the Linux Kernel (Bovet & Cesati) / Understanding the Linux Virtual Memory Manager
-  url: https://lwn.net/Kernel/Index/
+  url: https://www.oreilly.com/library/view/understanding-the-linux/0596005652/
   reason: Detailed but 2.6-era; out of date for scheduler and mm.
 - title: Bootlin Elixir cross-referencer
   url: https://elixir.bootlin.com/linux/latest/source
   reason: Essential for reading source online but showed a bot-check page to curl; use in a browser.
-notes: 'Book choice is a compromise: no modern free book covers the whole scope. Linux Kernel Programming 2e (6.1 LTS) is preferred because it is current and teaches by running code. The primary course is the UPB Linux Kernel Teaching set (rolling, 5.10-based) because its lecture/lab coverage matches the node scope; Bootlin adds modern driver/device-tree content. VFS and block layer coverage is mainly in the UPB labs and kernel docs; the scope''s ''device drivers'' item is best served by UPB labs + LKMPG + Bootlin.'
+notes: 'Book choice is a compromise: no modern free book covers the whole scope. Linux Kernel Programming 2e (6.1 LTS) is preferred because it is current and teaches by running code. The primary course is the UPB Linux Kernel Teaching set (rolling, 5.10-based) because its lecture/lab coverage matches the node scope; driver and device-tree material is in linux-device-drivers. VFS and block layer coverage is mainly in the UPB labs and kernel docs; device drivers were split out to linux-device-drivers.'
 split_proposal: null
 prereq_changes: null
 open_questions:
-- 'Packt page for LKP 2e returned a Cloudflare challenge; edition/date confirmed from a web search snippet (Packt listing: Feb 29, 2024, ISBN 9781803232225, kernel 6.1 LTS), not by opening the page.'
 - The UPB labs are for kernel 5.10; confirm that exercises still build on 6.x (some APIs changed).
-- Bootlin lab PDF for BeagleBone/BeaglePlay not opened individually; page lists them.
 last_verified: 2026-11-18

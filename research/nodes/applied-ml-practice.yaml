@@ -27,13 +27,13 @@ resources:
   title: Machine learning in Python with scikit-learn (Inria MOOC)
   by: Inria Learning Lab (Lemaitre, Grisel, Esteve et al.)
   url: https://inria.github.io/scikit-learn-mooc/
-  edition_or_term: Self-paced, continuously updated.
+  edition_or_term: Continuously updated.
   access: free
-  use: Skip Modules 1-2 (Module 1 is done in scientific-python; pipeline basics already seen), then do Module 3 Selecting the best model (cross-validation, validation/learning curves), Module 4 Hyperparameter tuning (grid/random search, nested CV), Module 5-7 (linear models, decision trees, ensembles) selectively, Module 8 Evaluating model performance (metrics, baselines). Appendix modules (feature selection, interpretation) when finished.
+  use: Skip Module 1 (done in scientific-python), then do Module 2 Selecting the best model (cross-validation, validation/learning curves), Module 3 Hyperparameter tuning (grid/random search, nested CV), Modules 4-6 (linear models, decision trees, ensembles) selectively, Module 7 Evaluating model performance (metrics, baselines). Appendix modules (feature selection, interpretation) when finished.
   why: 'Best structured hands-on course on methodology: every module has exercises, quizzes and solutions and stresses what can go wrong (leakage, over-tuning).'
   verified: true
   course:
-    latest_term: Self-paced, continuously updated (FUN MOOC 41026)
+    latest_term: Continuously updated (FUN MOOC 41026)
     latest_url: https://www.fun-mooc.fr/en/courses/machine-learning-python-scikit-learn/
     videos: public
     assignments: public
@@ -90,7 +90,7 @@ resources:
   url: https://experimentguide.com/
   edition_or_term: Cambridge University Press 2020
   access: paid
-  use: Ch. 1-3 (A/B testing fundamentals, end-to-end example, Twyman's law and trustworthiness), Ch. 6-7 (metrics), Ch. 17-19 (statistical foundations, variance reduction, A/A tests), Ch. 21 (sample ratio mismatch). Chapter numbers from memory of the 2020 edition; check against the table of contents.
+  use: Ch. 1-3 (A/B testing fundamentals, end-to-end example, Twyman's law and trustworthiness), Ch. 6-7 (metrics), Ch. 17-19 (statistical foundations, variance reduction, A/A tests), Ch. 21 (sample ratio mismatch).
   why: 'Experiment design chapter of the scope: what offline evaluation cannot tell you and how online A/B tests are run and trusted.'
   verified: true
 - id: kaggle-ml
@@ -99,7 +99,7 @@ resources:
   title: 'Kaggle Learn: Intermediate Machine Learning and Feature Engineering'
   by: Kaggle
   url: https://www.kaggle.com/learn/intermediate-machine-learning
-  edition_or_term: Self-paced micro-courses (also https://www.kaggle.com/learn/feature-engineering and https://www.kaggle.com/learn/data-cleaning)
+  edition_or_term: Micro-courses (also https://www.kaggle.com/learn/feature-engineering and https://www.kaggle.com/learn/data-cleaning)
   access: free
   use: 'Intermediate ML: missing values, categorical variables, pipelines, cross-validation, XGBoost, data leakage; Feature Engineering: mutual information, clustering/PCA features, target encoding. Do all exercises.'
   why: Short autograded notebooks that drill leakage, pipelines, CV and feature engineering on real data.
@@ -112,7 +112,7 @@ resources:
   url: https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset
   edition_or_term: UCI Bike Sharing dataset (or a Kaggle playground competition of your choice)
   access: free
-  use: Frame the task, build a baseline, use time-aware splits, choose metrics, do slice-based error analysis, check calibration, and write a one-page evaluation report; the owner's ai-atlas classical-ml route uses this dataset.
+  use: Frame the task, build a baseline, use time-aware splits, choose metrics, do slice-based error analysis, check calibration, and write a one-page evaluation report.
   why: Evaluation skills are only learned by making and fixing mistakes on a real split-sensitive dataset.
   verified: true
 - id: pyrcz-applied-ml-workflows
@@ -150,13 +150,10 @@ considered:
 - title: Interpretable Machine Learning (Molnar)
   url: https://christophm.github.io/interpretable-ml-book/
   reason: Strong for error analysis/interpretation but not opened during this research.
-- title: Hands-On ML ch. 3 evaluation metrics
-  url: https://github.com/ageron/handson-mlp
-  reason: Metrics covered by sklearn guide; kept as part of Ch. 3 optional reading.
 notes: No single book covers evaluation + experimentation; the route combines the scikit-learn guide (authoritative), the Inria MOOC (exercises), Raschka's review (statistics of comparison), and Kohavi (online experiments). Experiment design beyond A/B testing (causal designs) is in causal-inference.
 split_proposal: null
 prereq_changes: null
 open_questions:
 - Interpretable ML book page opened (200) but content not reviewed; kept only in considered.
-- Kohavi chapter numbers recalled from memory, not checked against the book's TOC (publisher/Amazon-only).
+- Kohavi ch. 1-18 were checked against the Cambridge contents listing; ch. 19 (A/A test) and 21 (sample ratio mismatch) were not seen there (second contents page).
 last_verified: '2026-11-28'

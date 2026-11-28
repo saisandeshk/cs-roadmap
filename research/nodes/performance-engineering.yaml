@@ -32,7 +32,7 @@ resources:
   url: https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/
   edition_or_term: OCW Fall 2018; MIT calendar lists 6.1060 for Spring 2026
   access: free
-  use: 'Watch lectures 1-17 in order: matrix-multiply case study, Bentley''s rules, bit hacks, architecture and vectorization, C to assembly, multicore programming, races and parallelism, analysis of multithreaded algorithms (work/span), compilers, measurement and timing, storage allocation, caching and cache-oblivious algorithms, nondeterministic programming, synchronization without locks. L18-L23 (DSLs/autotuning, Leiserchess, TSP tuning, graph optimization, dynamic languages) are optional case studies. Do HW1-HW9 and Projects 1-3 (OCW ''Assignments'' and ''Projects'' pages).'
+  use: 'Watch lectures 1-17 in order: matrix-multiply case study, Bentley''s rules, bit hacks, architecture and vectorization, C to assembly, multicore programming, races and parallelism, analysis of multithreaded algorithms (work/span), compilers, measurement and timing, storage allocation, caching and cache-oblivious algorithms, nondeterministic programming, synchronization without locks. L18-L23 (DSLs/autotuning, Leiserchess, TSP tuning, graph optimization, dynamic languages) are optional case studies. Do HW1-HW10 and Projects 1-4 (OCW ''Assignments'' and ''Projects'' pages).'
   why: Only complete public course that teaches work/span, cache-efficient algorithms, vectorization, bit hacks and measurement together; the 2018 offering has all lecture videos, slides, assignments and project writeups free on OCW.
   verified: true
   course:
@@ -128,7 +128,7 @@ resources:
   url: https://www.computerenhance.com/
   edition_or_term: 2023-ongoing
   access: mixed
-  use: Use the first parts (8086 decoding, then 'repetition testing', page faults, cache and ALU-bound loops) if the owner wants a bottom-up assembly-level path; skip the 8086 decoder homework if short on time.
+  use: Use the first parts (8086 decoding, then 'repetition testing', page faults, cache and ALU-bound loops) if the owner wants a bottom-up assembly-level path; the 8086 decoder homework can be skipped.
   why: Hidden-gem video series that builds intuition for CPU cost models from the ground up, in a different style from the university courses; some content is free, some part of a paid course (access mixed, not verified in detail).
   verified: true
 considered:
@@ -144,7 +144,7 @@ considered:
 - title: Brendan Gregg, Systems Performance 2e
   url: https://www.brendangregg.com/systems-performance-2nd-edition-book.html
   reason: System-level observability, placed in performance-analysis.
-notes: Primary text is a free, evolving book (Algorithmica) rather than a printed one; the alternative is Bakhvalov's book as primary-text, which I kept as secondary because the node scope is algorithm/data-structure-level optimization (cache-efficient algorithms, SIMD, bit hacks, work/span) rather than purely PMU-driven tuning. MIT 6.172's official site no longer exists in public form for the current 6.1060; OCW Fall 2018 is the newest public run with videos. Cilk (OpenCilk) is used for parallelism in 6.172; Project 1-3 use Linux machines with perf/Cachegrind. If forced to choose one practice resource, use Performance Ninja.
+notes: Primary text is a free, evolving book (Algorithmica) rather than a printed one; the alternative is Bakhvalov's book as primary-text, which I kept as secondary because the node scope is algorithm/data-structure-level optimization (cache-efficient algorithms, SIMD, bit hacks, work/span) rather than purely PMU-driven tuning. MIT 6.172's official site no longer exists in public form for the current 6.1060; OCW Fall 2018 is the newest public run with videos. Cilk (OpenCilk) is used for parallelism in 6.172; Projects 1-4 use Linux machines with perf/Cachegrind. If forced to choose one practice resource, use Performance Ninja.
 split_proposal: null
 prereq_changes: null
 open_questions:

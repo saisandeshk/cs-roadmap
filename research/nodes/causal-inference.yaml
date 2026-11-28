@@ -20,7 +20,7 @@ resources:
   url: https://miguelhernan.org/whatifbook
   edition_or_term: Chapman & Hall/CRC 2020; free PDF, author notes the online text may be silently revised (use latest)
   access: free
-  use: 'Part I Causal inference without models (ch. 1-9: definition of causal effect, randomized experiments, observational studies, effect modification, interaction, graphs, confounding, selection bias, measurement bias); Part II with models (ch. 10-15: why model, IP weighting, standardization, outcome regression, instrumental variables ch. 16, causal survival analysis) as needed; Part III is longitudinal/g-methods (optional).'
+  use: 'Part I Causal inference without models (ch. 1-10: definition of causal effect, randomized experiments, observational studies, effect modification, interaction, graphs, confounding, selection bias, measurement bias, random variability); Part II with models (ch. 11-18: why model, IP weighting and marginal structural models, standardization and the parametric g-formula, G-estimation, outcome regression and propensity scores, instrumental variables in ch. 16, causal survival analysis) as needed; Part III (ch. 19-23: time-varying treatments, g-methods, target trial emulation, mediation) is optional.'
   why: 'The most careful treatment of identification: potential outcomes, DAGs, confounding and selection bias, with free code in R/Stata/Python; it is the canonical text across epidemiology, statistics and ML.'
   verified: true
 - id: neal-course
@@ -138,6 +138,5 @@ split_proposal: null
 prereq_changes: null
 open_questions:
 - Newer causal inference course runs with public videos (e.g. Stanford STATS 361, Harvard/Berkeley courses) were not found; stats361 pages timed out.
-- Hernan-Robins book chapter numbers recalled from the book's structure; verify against the current PDF.
 - Mixtape second edition is still marked work in progress.
 last_verified: 2026-11-18
