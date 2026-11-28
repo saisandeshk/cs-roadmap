@@ -28,13 +28,13 @@ resources:
   title: MLOps Zoomcamp
   by: DataTalks.Club (Alexey Grigorev et al.)
   url: https://github.com/DataTalksClub/mlops-zoomcamp
-  edition_or_term: 2025 cohort was the latest live run; page states no live cohort planned in 2026; self-paced
+  edition_or_term: 2025 cohort was the latest live run; page states no live cohort planned in 2026; usable as self-study
   access: free
   use: Module 1 Introduction, 2 Experiment tracking and model management (MLflow), 3 Orchestration and ML pipelines, 4 Model deployment (batch, web service, streaming), 5 Model monitoring (Evidently), 6 Best practices (testing, CI/CD, IaC); then the end-to-end capstone project.
   why: Free, hands-on, tool-based path through the full lifecycle with recorded videos and a capstone; complements the conceptual book. Tools are standard (MLflow, Docker, Prefect/Airflow-style orchestration, Evidently).
   verified: true
   course:
-    latest_term: 2025 cohort (self-paced afterwards)
+    latest_term: 2025 cohort (self-study afterwards)
     latest_url: https://github.com/DataTalksClub/mlops-zoomcamp
     videos: public
     assignments: public
@@ -112,7 +112,7 @@ resources:
   why: Fills the monitoring and drift gap in depth (the scope's weakest area elsewhere); free videos with code.
   verified: true
   course:
-    latest_term: self-paced open course (current)
+    latest_term: open course for self-study (current)
     latest_url: https://www.evidentlyai.com/ml-observability-course
     videos: public
     assignments: public
@@ -147,7 +147,7 @@ resources:
   url: https://fullstackdeeplearning.com/course/2022/
   edition_or_term: 2022 (videos on site); LLM Bootcamp 2023 also available
   access: free
-  use: Lectures 2 (development infrastructure and tooling), 3 (troubleshooting and testing), 4 (data management), 5 (deployment), 6 (continual learning), with labs 4-8 (experiment management, data annotation, web deployment, model monitoring).
+  use: Lectures 2 (development infrastructure and tooling), 3 (troubleshooting and testing), 4 (data management), 5 (deployment), 6 (continual learning), with labs 4-8 (experiment management, troubleshooting and testing, data annotation, web deployment, model monitoring).
   why: Public lecture videos and labs for the deep-learning side of the lifecycle; useful alternative to Zoomcamp if you prefer a lecture format. Tools partly dated.
   verified: true
   course:
@@ -180,5 +180,5 @@ split_proposal: null
 prereq_changes: null
 open_questions:
 - O'Reilly page for Designing Machine Learning Systems returned 403, so edition and date were taken from search results and the author's page (listing it as O'Reilly 2022).
-- 'MLOps Zoomcamp homework checking: homework is submitted by form in live cohorts; self-paced autograding not confirmed.'
+- 'MLOps Zoomcamp homework checking: homework is submitted by form in live cohorts; autograding for self-study users not confirmed.'
 last_verified: 2026-11-18

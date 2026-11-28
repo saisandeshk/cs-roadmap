@@ -123,7 +123,7 @@ resources:
   edition_or_term: active 2026
   access: free
   use: Training (checkpoints, storage, fault tolerance, hanging diagnosis), Orchestration (SLURM), and the BLOOM/IDEFICS training chronicles.
-  why: Practitioner view of how multi-week runs fail and recover.
+  why: Practitioner view of how long training runs fail and recover.
   verified: true
 - id: picotron-4d
   role: practice
@@ -177,7 +177,7 @@ considered:
 - title: Megatron-LM / Megatron Core and DeepSpeed repos
   url: https://github.com/NVIDIA/Megatron-LM
   reason: Production frameworks to read after the minimal implementations; large codebases.
-notes: Same primary-text as the previous node by design (the Playbook spans both); owner may prefer to anchor it once. CMU 15-442 is slides plus a public lab (no lecture videos found), so the primary-course is weaker than CS336 lectures 7-8 (public video, primary in the previous node); CS336 lecture 8 and the Playbook carry the conceptual load. UCSD CSE 234 (Winter 2025) is the alternative if its recordings are confirmed. Reviewer's lab split (parts 1-5 / 6-9) was adjusted to the actual README (parts 1, 7-9 DP/ZeRO in the previous node; parts 2-6 tensor parallel here). Practice requires multiple GPUs for realism; the CMU MPI lab and the planning exercise do not.
+notes: 'Same primary-text as the previous node by design (the Playbook spans both); owner may prefer to anchor it once. CMU 15-442 is slides plus a public lab (no lecture videos found), so the primary-course is weaker than CS336 lectures 7-8 (public video, primary in the previous node); CS336 lecture 8 and the Playbook carry the conceptual load. UCSD CSE 234 (Winter 2025) is the alternative if its recordings are confirmed. CMU Lab 2 is split by its README: parts 1 and 7-9 (data parallel, ZeRO) are in the previous node; parts 2-6 (tensor parallel) are here. Practice requires multiple GPUs for realism; the CMU MPI lab and the planning exercise do not.'
 split_proposal: null
 prereq_changes: null
 open_questions:

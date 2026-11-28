@@ -30,7 +30,7 @@ resources:
   url: https://cs336.stanford.edu/
   edition_or_term: Spring 2026
   access: free
-  use: 'Lecture 2 (PyTorch, resource accounting: FLOPs and memory by hand), Lecture 5 (GPUs, TPUs), Lecture 10 (Inference) for the performance-model view; Assignment 2 sections on benchmarking and profiling the Transformer (roofline-style questions, mixed precision, memory profiling).'
+  use: 'Lecture 2 (PyTorch, resource accounting: FLOPs and memory by hand), Lecture 5 (GPUs, TPUs), Lecture 10 (Inference) for the performance-model view; Assignment 2 sections on benchmarking and profiling the Transformer (model sizing, end-to-end benchmarking, Nsight Systems profiling, mixed precision, memory profiling).'
   why: The only public course that makes students do the napkin math (params, FLOPs, activation memory, MFU) and then check it against a profiler on their own Transformer.
   verified: true
   course:

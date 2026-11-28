@@ -24,12 +24,12 @@ resources:
 - id: cs336-kernels
   role: primary-course
   kind: course
-  title: Stanford CS336 Language Modeling from Scratch (Kernels, Triton, XLA lecture + Assignment 2 FlashAttention-2 in Triton)
+  title: Stanford CS336 Language Modeling from Scratch (Kernels and Triton lecture + Assignment 2 FlashAttention-2 in Triton)
   by: Percy Liang, Tatsunori Hashimoto (Stanford)
   url: https://cs336.stanford.edu/
   edition_or_term: Spring 2026
   access: free
-  use: Lecture 6 (Kernels, Triton, XLA; the XLA portion is reused in ml-compilers; Lecture 5 is the anchor in ml-performance-modeling); Assignment 2 part on writing FlashAttention-2 forward in pure PyTorch, then Triton (with autograd function and tests).
+  use: 'Lecture 6 (Kernels, Triton: benchmarking and profiling, then Triton GeLU, softmax and matmul kernels; Lecture 5 is the anchor in ml-performance-modeling); Assignment 2 part on writing FlashAttention-2 forward in pure PyTorch, then Triton (with autograd function and tests).'
   why: Public lecture + graded assignment that ends in a real fused Triton kernel with a test suite; the only mainstream course that does this.
   verified: true
   course:
@@ -111,7 +111,7 @@ resources:
   title: 'Newer tile DSLs: Helion, TileLang, cuTile Python'
   by: PyTorch (Helion); TileLang community; NVIDIA (cuTile)
   url: https://helionlang.com/
-  edition_or_term: Helion docs; TileLang 0.1.15 docs (https://tilelang.com/); cuTile Python (https://docs.nvidia.com/cuda/cutile-python/)
+  edition_or_term: Helion docs; TileLang 0.1.16 docs (https://tilelang.com/); cuTile Python (https://docs.nvidia.com/cuda/cutile-python/)
   access: free
   use: Skim each landing page and one GEMM or attention example to see how each differs from Triton (autotuning-first, scheduling-first, tile-based vendor DSL).
   why: The DSL landscape is changing quickly; these three are the ones most likely to matter after Triton and CuTe DSL.
@@ -158,6 +158,5 @@ notes: Triton is the primary DSL because of ecosystem reach (PyTorch, vLLM, Flas
 split_proposal: null
 prereq_changes: null
 open_questions:
-- Which CS336 Spring 2026 lecture number covers 'Kernels, Triton, XLA' is taken from the course schedule fetched via WebFetch summary (lecture 6, Apr 15); the lecture materials page is JS-rendered so I did not open the lecture viewer itself.
 - Per-DSL maturity changes quickly (Gluon, cuTile, Helion not studied in depth).
 last_verified: 2026-11-18

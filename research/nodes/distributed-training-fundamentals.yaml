@@ -177,7 +177,7 @@ considered:
 - title: UCSD CSE 234 Data Systems for ML (Winter 2025, Hao Zhang), parallelization lectures 11-14
   url: https://haoailab.com/cse234-w25/
   reason: Strong lectures (Megatron, GPipe, Alpa, collectives) with recordings on UCSD podcast; access to those recordings unconfirmed. Newer 2026 run (CSE 291A/DSC 291) exists.
-- title: MIT 6.5940 Fall 2026 lectures 19-20 Distributed Training
+- title: MIT 6.5940 Fall 2026 lectures 19 and 22 Distributed Training
   url: https://hanlab.mit.edu/courses/2026-fall-65940
   reason: useful intro, not deep enough to be primary.
 - title: CMU 15-442 Spring 2026 (ML parallelization, ZeRO lectures)

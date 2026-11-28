@@ -113,7 +113,7 @@ resources:
   edition_or_term: ThunderKittens 2.0 (Jan 2026, Blackwell support with MXFP8/NVFP4)
   access: free
   use: Work through kernels/gemm/educational_h100 (successively faster H100 GEMMs) and compare with your own wgmma kernel; paper arXiv 2410.20399.
-  why: Tile-based abstraction makes tensor-core kernels short enough to read in one sitting; good contrast to CuTe.
+  why: Tile-based abstraction makes tensor-core kernels short enough to read in full; good contrast to CuTe.
   verified: true
 - id: leetgpu-gemm
   role: practice

@@ -31,7 +31,7 @@ resources:
   url: https://dlsyscourse.org/
   edition_or_term: Fall 2026
   access: free
-  use: Lectures 3-5 (manual NNs, automatic differentiation, AD implementation), 7-9 (NN library abstractions and implementation), 10-13 (hardware acceleration, NDArray, CUDA backend); homeworks HW0-HW4 build the Needle library (autodiff, modules/optimizers, NDArray with CPU/CUDA backends, convolutions/RNNs); HW4 extra is for the graduate section.
+  use: Lectures 3-5 (manual NNs, automatic differentiation, AD implementation), 7-9 (NN library abstractions and implementation), 10 and 12-13 (hardware acceleration, NDArray, CUDA backend); homeworks HW0-HW4 build the Needle library (autodiff, modules/optimizers, NDArray with CPU/CUDA backends, convolutions/RNNs); HW4 extra is for the graduate section.
   why: 'The canonical build-a-framework-from-scratch course: autodiff, NDArray, CPU/GPU backends, and training of real models, ending with a working PyTorch-like library.'
   verified: true
   course:
@@ -169,5 +169,5 @@ prereq_changes: null
 open_questions:
 - Whether Fall 2026 lecture recordings are posted publicly (page says all lectures recorded; public ones appear to be the 2022 version).
 - Whether mugrade accepts public-course users in 2026.
-- micrograd GitHub and Tensor-Puzzles repos returned 403 to curl; the Zero to Hero page was used instead.
+- The micrograd GitHub repo returned 403 to curl; the Zero to Hero page was used instead.
 last_verified: 2026-11-18

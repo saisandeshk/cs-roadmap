@@ -40,7 +40,7 @@ resources:
   edition_or_term: SIAM textbook, free online with Julia, MATLAB and Python editions (https://fncbook.com/); Python edition opened
   access: free
   use: Chapter 1 only (floating-point numbers, conditioning, stability of algorithms); run the code and do the exercises.
-  why: Only free text that covers the whole scope (floating point, conditioning, numerical linear algebra, iterative/Krylov methods, ODE solvers) with runnable code in Python and exercises.
+  why: Free, rigorous treatment of floating-point numbers, conditioning and the stability of algorithms, with runnable Python code and exercises; the rest of the book (linear systems, least squares, ODEs, Krylov methods) belongs to numerical-methods.
   verified: true
 - id: higham-asna
   role: reference

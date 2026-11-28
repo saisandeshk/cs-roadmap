@@ -50,7 +50,7 @@ resources:
   url: https://hanlab.mit.edu/courses/2026-fall-65940
   edition_or_term: Fall 2026
   access: free
-  use: Lecture 13 (LLM Quantization and Deployment, Oct 27) and Lecture 15 (Long Context LLM, Nov 3) as the video track beside CS336 L10; the Nov 24 guest lecture 'Efficient Inference in Production' once its video is posted (no video link as of 2026-11-18).
+  use: Lecture 13 (LLM Quantization and Deployment, Oct 27) and Lecture 15 (Long Context LLM, Nov 3) as the video track beside CS336 L10; the Nov 24 guest lecture 'Efficient Inference in Production' once its video is posted (no video link as of 2026-11-28).
   why: Second public-video source on serving-side topics (weight/KV quantization, long-context KV handling, deployment) that the single CS336 lecture does not cover.
   verified: true
   course:
@@ -127,7 +127,7 @@ resources:
   title: 'FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving'
   by: Zihao Ye et al.
   url: https://arxiv.org/abs/2501.01005
-  edition_or_term: MLSys 2025; docs 0.7.4 at https://docs.flashinfer.ai/
+  edition_or_term: MLSys 2025; docs 0.7.6 at https://docs.flashinfer.ai/
   access: free
   use: Sections on block-sparse KV layout, load-balanced scheduling for variable-length batches, and JIT customization.
   why: The attention-kernel layer that vLLM, SGLang and others now share.

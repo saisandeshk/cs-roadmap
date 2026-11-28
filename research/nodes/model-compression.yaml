@@ -30,7 +30,7 @@ resources:
   url: https://hanlab.mit.edu/courses/2026-fall-65940
   edition_or_term: Fall 2026
   access: free
-  use: 'Lectures 2-9 (pruning and sparsity I-II, quantization I-II, NAS I-II, knowledge distillation), 10-11 (MCUNet, TinyEngine), 12-15 (Transformer/LLM, LLM quantization and deployment, post-training, long context); Fall 2026 labs: Lab 2 Pruning, Lab 4 Quantization, Lab 5 LLM deployment on laptop; plus the Fall 2024 Lab 4 LLM compression (see mit-labs for both numberings).'
+  use: 'Lectures 3-9 (pruning and sparsity I-II, quantization I-II, NAS I-II, knowledge distillation), 10-11 (MCUNet, TinyEngine), 12-15 (Transformer/LLM, LLM quantization and deployment, post-training, long context); Fall 2026 labs: Lab 2 Pruning, Lab 4 Quantization, Lab 5 LLM deployment on laptop; plus the Fall 2024 Lab 4 LLM compression (see mit-labs for both numberings).'
   why: The reference course on efficient ML by the authors of Deep Compression, AWQ, SmoothQuant and TinyEngine; public lecture videos and Colab labs. Fall 2026 run is in progress (lecture videos linked on the page); the Fall 2024 videos are also public.
   verified: true
   course:

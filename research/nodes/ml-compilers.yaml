@@ -82,7 +82,7 @@ resources:
   url: https://openxla.org/xla/architecture
   edition_or_term: current docs
   access: free
-  use: XLA architecture page (HLO, passes, fusion, buffer assignment, GPU/TPU backends) and the StableHLO spec overview (https://openxla.org/stablehlo); also the XLA portion of CS336 lecture 6 (Kernels, Triton, XLA; public video at https://www.youtube.com/playlist?list=PLoROMvodv4rMqXOcazWaTUHhq-yembLCV).
+  use: XLA architecture page (HLO, passes, fusion, buffer assignment, GPU/TPU backends) and the StableHLO spec overview (https://openxla.org/stablehlo).
   why: The reference for the whole-program, graph-first approach (JAX/TF/TPU); complements the Python-tracing approach of torch.compile.
   verified: true
 - id: mlir-toy
