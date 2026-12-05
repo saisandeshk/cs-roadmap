@@ -118,13 +118,13 @@ resources:
 - id: pyrcz-applied-ml-workflows
   role: secondary
   kind: website
-  title: 'Applied Machine Learning in Python: training, feature and model-checking chapters'
+  title: 'Applied Machine Learning in Python: training, workflow and feature chapters'
   by: Michael J. Pyrcz (The University of Texas at Austin)
   url: https://geostatsguy.github.io/MachineLearningDemos_Book/MachineLearning_training_tuning.html
   edition_or_term: 2024 e-book, updated since
   access: free
-  use: Training and Tuning, Workflow Construction and Coding, Feature Transformations, Feature Ranking, Feature Imputation and Model Checking, each with its notebook from the MachineLearningDemos repository.
-  why: Covers the steps around the model (preparing and ranking features, imputing missing values, checking a fitted model) with runnable code and plots, complementing the scikit-learn guide's API-level view. Free.
+  use: Training and Tuning (splits, fair train/test splits, regression and classification metrics), Workflow Construction and Coding, Feature Transformations, Feature Ranking and Feature Imputation, each with its notebook from the MachineLearningDemos repository.
+  why: Covers the steps around the model (fair splits and metrics, preparing and ranking features, imputing missing values) with runnable code and plots, complementing the scikit-learn guide's API-level view. Free.
   verified: true
 - id: d2l-classifiers-shift
   role: secondary

@@ -64,7 +64,7 @@ llm-inference-and-serving, model-parallelism.
 - Site: every path published (`site/config.yaml: publish_paths: all`).
 - **ml-fundamentals / applied-ml-practice:** Pyrcz, *Applied Machine Learning in Python: A Hands-on Guide with Code*
   (https://geostatsguy.github.io/MachineLearningDemos_Book/intro.html, free e-book with notebooks) as a secondary
-  resource: method walkthroughs in ml-fundamentals; training, feature and model-checking chapters in applied-ml-practice.
+  resource: method walkthroughs in ml-fundamentals; training, workflow and feature chapters in applied-ml-practice (its Model Checking chapter is about geostatistical simulations, so it is not used).
 - **c-programming:** King, *C Programming: A Modern Approach* (2nd ed.) is now the primary text (best for learning C,
   exercises and projects every chapter); Gustedt, *Modern C* (C23) moves to secondary for C11-C23 and precise semantics.
 
